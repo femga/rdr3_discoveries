@@ -5,9 +5,9 @@ Citizen.CreateThread(function()
 
 	local moonshine_interior_id = 77313
 	local imaps_for_moonshine_interior_id_77313 = {
-		0xCB28C7F6,
-		0x0FE8850C,
-		0x8BE643CA,
+		0xCB28C7F6, -- mp006_area03_supp
+		0x0FE8850C, -- mp006_a3supp_moonshine01
+		0x8BE643CA, -- mp006_a3supp_moonshine01_plug
 	}
 	local interior_sets_for_moonshine_interior = {
 		"mp006_mshine_band2",
