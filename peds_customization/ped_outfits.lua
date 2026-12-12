@@ -46,14 +46,14 @@ local ped_non_requested_outfits = {
 	0x334DAFB2, 	-- player_zero_mask_002
 	0x346F63AA, 	-- player_zero_mask_002
 	0x9C41BF79, 	-- player_zero_bandolier_000
-	0x53436C97,
+	0x53436C97,	-- meta_wearable_boot_archibald
 	0x897D096D, 	-- player_zero_cardholdout_000
 	0x9F204EAA, 	-- cs_moneybag_ms1_01
 	0x1D4FBB2D, 	-- player_zero_badge_000
-	0xB5F15852,
+	0xB5F15852,	-- meta_wearable_fish_bag
 	0x227B481C, 	-- player_zero_gloves_000_full
 	0xA7404E48,	-- player_zero_holster_belt_001
-	0xC21D2125,
+	0xC21D2125,	-- meta_wearable_guarma_throw
 	0x2514B2B9, 	-- player_zero_hat_000
 	0x05A94693,	-- player_zero_hat_024
 	0xB2A7CB98, 	-- player_zero_hat_017
@@ -77,7 +77,7 @@ local ped_non_requested_outfits = {
 	0x7D70EEA3,	-- player_zero_mask_001
 	0xBE61FA14, 	-- player_zero_mask_002
 	0x6E961736,	-- player_zero_mask_002_winter
-	0x37EB21AA,
+	0x37EB21AA,	-- meta_wearable_mask_scarecrow
 	0xF02B2C96,	-- meta_wearable_money_bag
 	0xE6E93016,	-- meta_wearable_component_mp_moneybags_male
 	0x327A1C4C,	-- player_zero_quiver_000
@@ -90,8 +90,8 @@ local ped_non_requested_outfits = {
 	0x354A6644,	-- player_zero_holster_front_cup_000
 	0x2FF2BBB0,	-- player_zero_holster_cup_000_c0
 	0x4970C1AB,	-- player_zero_holster_cup_000_c0
-	0x7F053CB7,
-	0x3CB9E954,
+	0x7F053CB7,	-- meta_wearable_secondary_tomahawk_holster
+	0x3CB9E954,	-- meta_wearable_secondary_knife_holster
 	0x9EF4CEFA,	-- player_zero_tal_alligator_tooth_000
 	0xB5DD13B8,	-- player_zero_tal_bear_claw_000
 	0x7943D997,	-- player_zero_tal_boar_tusk_000
