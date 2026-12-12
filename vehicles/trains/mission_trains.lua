@@ -101,7 +101,7 @@
 
 local mission_trains = {
 
-	0x005E03AD,
+	0x005E03AD, -- mud3b_config
 	0x0392C83A,
 	0x0660E567,
 	0x0941ADB7,		-- net_fetch_train_vip_rescue_00
@@ -116,7 +116,7 @@ local mission_trains = {
 	0x1C9936BB,
 	0x1EEC5C2A,
 	0x1EF82A51,
-	0x25E5D8FF,
+	0x25E5D8FF, -- train_robbery4_config
 	0x26509FBB,		-- dummy_engine_config
 	0x29C81ACB,
 	0x2D1A6F0C,
@@ -127,7 +127,7 @@ local mission_trains = {
 	0x3ADC4DA9,
 	0x3D72571D,		-- gunslinger3_config
 	0x3EDA466D,		-- handcart_config
-	0x41436136,
+	0x41436136, -- train_robbery3_config
 	0x487B2BE7,		-- winter4_config
 	0x4A73E49C,
 	0x4C9CCB22,
@@ -146,14 +146,14 @@ local mission_trains = {
 	0x8864D73A,
 	0x8D0766BC,
 	0x8EAC625C,		-- appleseed_config
-	0x90CB53CA,
+	0x90CB53CA, -- trolley_config_2
 	0x9296570E,
 	0x96563327,
 	0x98427740,
 	0x9897FF51,
 	0x998A0CBC,
 	0x9CBE6FEC,
-	0x9E096E46,
+	0x9E096E46, -- trolley_config_1
 	0xA3BF0BEB,		-- net_fetch_train_kidnapped_buyer_00
 	0xA8B1CEB7,
 	0xA91041A2,
@@ -172,8 +172,8 @@ local mission_trains = {
 	0xD42DD3EE,
 	0xD5DF2D82,
 	0xD8CF6395,
-	0xD92B16AE,
-	0xD93C36C2,
+	0xD92B16AE, -- nbd1_train_config
+	0xD93C36C2, -- braithwaites2_config
 	0xDA2EDE2F,
 	0xDC9DD041,
 	0xDD920DAF,

@@ -6,6 +6,7 @@
 
 local animpostfx = {
 
+	"1P_BandanaLow",
 	"1P_GlassesDark",
 	"1P_HatDark",
 	"1P_MaskDark",
@@ -14,6 +15,7 @@ local animpostfx = {
 	"BlackFadeOut_03Sec",
 	"BlackFadeOut_04Sec",
 	"BlackFadeOut_Sick",
+	"Blackout01",
 	"CameraTakePicture",
 	"CameraTakePictureAdv",
 	"CameraTakePictureStudio",
@@ -46,6 +48,8 @@ local animpostfx = {
 	"ChapterTitle_Outro05",
 	"ChapterTitle_Outro08",
 	"ChapterTitle_Outro09",
+	"CheatFilm01",
+	"CheatPlatinum01",
 	"ConsumeFortGeneric01",
 	"ConsumeGeneric01",
 	"Cutscene_MAR6_Train",
@@ -91,6 +95,7 @@ local animpostfx = {
 	"DirectionalHit01",
 	"EagleEye",
 	"EagleEyeEmpty",
+	"EagleEyeTrail",
 	"FastTravelOverlay01",
 	"GunslingerFill",
 	"KillCam",
@@ -218,6 +223,8 @@ local animpostfx = {
 	"MP_Trans_WinLose04",
 	"MP_Trans_WinLose_Pulse",
 	"MP_VibrationAlt",
+	"ODR3_Ext01",
+	"ODR3_Ext02",
 	"ODR3_FadeIn",
 	"ODR3_FadeOut",
 	"ODR3_Injured01Loop",
@@ -232,6 +239,7 @@ local animpostfx = {
 	"PauseMenuIn",
 	"PauseMenuMP",
 	"PedKill",
+	"PedKnockout",
 	"PhotoMode_Bounds",
 	"PhotoMode_FilterGame01",
 	"PhotoMode_FilterGame02",
@@ -413,7 +421,6 @@ local animpostfx = {
 	-- fake hashnames for unknown animpostfx hashes, but they work as well
 
 	"l_0031b5e0ie",			-- fake hashname for animpostfx hash 0x99BC067A
-	"l_0246ddb1et",			-- fake hashname for animpostfx hash 0x9AFCA251
 	"l_00074543df",			-- fake hashname for animpostfx hash 0x7C67F9D4
 	"l_0041f835uh",			-- fake hashname for animpostfx hash 0xCBF5B3B1
 	"l_0009ec35bj",			-- fake hashname for animpostfx hash 0x5EB22163
@@ -428,7 +435,6 @@ local animpostfx = {
 	"l_0072f228yv",			-- fake hashname for animpostfx hash 0x6C37BF6F
 	"l_0016e3c1gk",			-- fake hashname for animpostfx hash 0x54F73312
 	"l_006ee5c2ae",			-- fake hashname for animpostfx hash 0x29398035
-	"l_00f4f158bj",			-- fake hashname for animpostfx hash 0x79244C29
 	"l_006718c9mj",			-- fake hashname for animpostfx hash 0xBF5822F3
 	"l_007f1ffdvp",			-- fake hashname for animpostfx hash 0xB0E6A811
 	"l_00765285ol",			-- fake hashname for animpostfx hash 0xD6436211
@@ -439,7 +445,6 @@ local animpostfx = {
 	"l_006a2182ju",			-- fake hashname for animpostfx hash 0x73B82070
 	"l_00029adfjs",			-- fake hashname for animpostfx hash 0x6017A122
 	"l_00a24a3fla",			-- fake hashname for animpostfx hash 0xB4667D1B
-	"l_0064ab49vk",			-- fake hashname for animpostfx hash 0x93686084
 	"l_00167798of",			-- fake hashname for animpostfx hash 0xED5EDDCD
 	"l_007da16dgf",			-- fake hashname for animpostfx hash 0xB9780019
 	"l_003c8d4fmv",			-- fake hashname for animpostfx hash 0x035ADCF0
@@ -465,8 +470,6 @@ local animpostfx = {
 	"l_0064a093bi",			-- fake hashname for animpostfx hash 0x2C6D2EF9
 	"l_001cf6f3jy",			-- fake hashname for animpostfx hash 0x45B89295
 	"l_0026b817ml",			-- fake hashname for animpostfx hash 0x32FF82A8
-	"l_0106f4e4jn",			-- fake hashname for animpostfx hash 0xB58DC917
-	"l_002c1843ls",			-- fake hashname for animpostfx hash 0xC1ABC141
 	"l_00cbc8c6ee",			-- fake hashname for animpostfx hash 0x405609BF
 	"l_0034b485un",			-- fake hashname for animpostfx hash 0xBBD109DF
 	"l_0034b485uo",			-- fake hashname for animpostfx hash 0x1200B641
@@ -483,8 +486,6 @@ local animpostfx = {
 	"l_00bc1659ly",			-- fake hashname for animpostfx hash 0x587F0F3E
 	"l_00c61769ar",			-- fake hashname for animpostfx hash 0x708472EB
 	"l_00e81774pg",			-- fake hashname for animpostfx hash 0x4B6A5B23
-	"l_0020b128tw",			-- fake hashname for animpostfx hash 0xDC5FFF24
-	"l_003ead6bvz",			-- fake hashname for animpostfx hash 0x5973794D
 	"l_0010742crm",			-- fake hashname for animpostfx hash 0x23F543BA
 	"l_00bcdc3esw",			-- fake hashname for animpostfx hash 0xFB924DE7
 	"l_000d676ebf",			-- fake hashname for animpostfx hash 0xAD1345E5
@@ -492,7 +493,6 @@ local animpostfx = {
 	"l_006d48b6ph",			-- fake hashname for animpostfx hash 0xEA822F5A
 	"l_006e9c48mw",			-- fake hashname for animpostfx hash 0x9A26CB99
 	"l_001a2fddln",			-- fake hashname for animpostfx hash 0x0280B3A8
-	"l_00036b1bhp",			-- fake hashname for animpostfx hash 0x4B979F4C
 	"l_002e3896nw",			-- fake hashname for animpostfx hash 0x4A3F8C4C
 	"l_0024e3b2wi",			-- fake hashname for animpostfx hash 0xE03D361E
 	"l_00250aa8zq",			-- fake hashname for animpostfx hash 0xC3BA9EBA

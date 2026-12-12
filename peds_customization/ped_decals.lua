@@ -312,10 +312,10 @@ local ped_decals = {
     "l_000570aaww",     -- fake hashname for ped decals hash 0xE5E61734
     "l_0005eb4aes",     -- fake hashname for ped decals hash 0xE4B308DB
     "l_0005f317az",     -- fake hashname for ped decals hash 0xFCA39FC5
-    "l_0005f7abrp",     -- fake hashname for ped decals hash 0x3BF26E1C
+    "PD_Victim_Dead_Scalped", -- 0x3BF26E1C
     "l_0005fd50le",     -- fake hashname for ped decals hash 0x88C50F58
     "l_00062917ss",     -- fake hashname for ped decals hash 0xB38539FA
-    "l_000651bfoz",     -- fake hashname for ped decals hash 0x3AE1E645
+    "PD_Victim_Dead_Scalped1", -- 0x3AE1E645
     "l_000668c8lm",     -- fake hashname for ped decals hash 0x2E9B6C56
     "l_0006721dsp",     -- fake hashname for ped decals hash 0x4F304634
     "l_000690d0rk",     -- fake hashname for ped decals hash 0xDBA25D69
@@ -383,7 +383,7 @@ local ped_decals = {
     "l_000d485csb",     -- fake hashname for ped decals hash 0x101F8190
     "l_000d485csc",     -- fake hashname for ped decals hash 0xC9E17515
     "l_000d5d20ul",     -- fake hashname for ped decals hash 0x675BC67C
-    "l_000d5ddeiq",     -- fake hashname for ped decals hash 0x16ECCA54
+    "PD_Small_carcass_Med", -- 0x16ECCA54
     "l_000dc25czf",     -- fake hashname for ped decals hash 0xED900207
     "l_000dc25czg",     -- fake hashname for ped decals hash 0x6C55FF91
     "l_000dc25czh",     -- fake hashname for ped decals hash 0x0F23C52E
@@ -445,8 +445,8 @@ local ped_decals = {
     "l_001462afpz",     -- fake hashname for ped decals hash 0xD43FAB36
     "l_00146fa4st",     -- fake hashname for ped decals hash 0xD73D4A39
     "l_001475b6fb",     -- fake hashname for ped decals hash 0x153A9734
-    "l_00147da2lf",     -- fake hashname for ped decals hash 0x27DE403E
-    "l_00147da2lg",     -- fake hashname for ped decals hash 0x1F8C2F9A
+    "PD_Victim_Dead_Scalped2", -- 0x27DE403E
+    "PD_Victim_Dead_Scalped3", -- 0x1F8C2F9A
     "l_00149f8cnj",     -- fake hashname for ped decals hash 0xCF0F7834
     "l_0014fb3dil",     -- fake hashname for ped decals hash 0xA42BC772
     "l_00150f89iq",     -- fake hashname for ped decals hash 0x7688BCE6
@@ -463,8 +463,8 @@ local ped_decals = {
     "l_001639f6vf",     -- fake hashname for ped decals hash 0x8F1B2C3F
     "l_00164b40nk",     -- fake hashname for ped decals hash 0x232A7DC0
     "l_00168cf4na",     -- fake hashname for ped decals hash 0x02A08A4D
-    "l_00169af0zy",     -- fake hashname for ped decals hash 0x98D9D1D6
-    "l_00169af0zz",     -- fake hashname for ped decals hash 0x19CF53BF
+    "CC_DUSTY_full_Body_B", -- 0x98D9D1D6
+    "CC_DUSTY_full_Body_C", -- 0x19CF53BF
     "l_00169f15vz",     -- fake hashname for ped decals hash 0x45A93831
     "l_0016b026mk",     -- fake hashname for ped decals hash 0x3E4FD68B
     "l_0016c8c1ae",     -- fake hashname for ped decals hash 0x19EFBCF0
@@ -479,7 +479,7 @@ local ped_decals = {
     "l_0017e3f9bp",     -- fake hashname for ped decals hash 0x0F12B925
     "l_00180bcayy",     -- fake hashname for ped decals hash 0xF1173456
     "l_00181dadrz",     -- fake hashname for ped decals hash 0x8271CB45
-    "l_00182c3ejs",     -- fake hashname for ped decals hash 0x7D1C50B7
+    "PD_Animal_attack_right_face", -- 0x7D1C50B7
     "l_0018a5c8oq",     -- fake hashname for ped decals hash 0x5A5D42CB
     "l_0018cd39iz",     -- fake hashname for ped decals hash 0xE42FD9EE
     "l_0018d7ecte",     -- fake hashname for ped decals hash 0x690466E0
@@ -503,9 +503,9 @@ local ped_decals = {
     "l_001a2c25wm",     -- fake hashname for ped decals hash 0x021ED4ED
     "l_001a2c25wn",     -- fake hashname for ped decals hash 0xEFE43078
     "l_001a2c25wo",     -- fake hashname for ped decals hash 0x2F98AFE0
-    "l_001a8f46ki",     -- fake hashname for ped decals hash 0x52A80975
-    "l_001a8f46kj",     -- fake hashname for ped decals hash 0x5BAA1B31
-    "l_001a8f46kk",     -- fake hashname for ped decals hash 0x6DF8BFCE
+    "PD_LimbLoss_L_Foot1", -- 0x52A80975
+    "PD_LimbLoss_L_Foot2", -- 0x5BAA1B31
+    "PD_LimbLoss_L_Foot3", -- 0x6DF8BFCE
     "l_001aa0c7uy",     -- fake hashname for ped decals hash 0x70E9B07D
     "l_001aa0c7uz",     -- fake hashname for ped decals hash 0x64A417F2
     "l_001ab7dblp",     -- fake hashname for ped decals hash 0x31547E67
@@ -516,7 +516,7 @@ local ped_decals = {
     "l_001b685dly",     -- fake hashname for ped decals hash 0xFF140B47
     "l_001b735boz",     -- fake hashname for ped decals hash 0x7F9BD045
     "l_001c5ce4kj",     -- fake hashname for ped decals hash 0xADB36DF8
-    "l_001ca347se",     -- fake hashname for ped decals hash 0xC0336CFF
+    "PD_Coyote_Shot_Arrow", -- 0xC0336CFF
     "l_001cec97dl",     -- fake hashname for ped decals hash 0xCDA04340
     "l_001db200ag",     -- fake hashname for ped decals hash 0xC56CE401
     "l_001dbcdeqj",     -- fake hashname for ped decals hash 0xAD52C0F2
@@ -557,7 +557,7 @@ local ped_decals = {
     "l_0021e7d6he",     -- fake hashname for ped decals hash 0x72E97C01
     "l_0021e7d6hk",     -- fake hashname for ped decals hash 0x813E98A7
     "l_00224422df",     -- fake hashname for ped decals hash 0x9E86EBA3
-    "l_002287b6jp",     -- fake hashname for ped decals hash 0xEB6D27C8
+    "PD_Animal_attack_left_face1", -- 0xEB6D27C8
     "l_002287b6jq",     -- fake hashname for ped decals hash 0x6A86A5F1
     "l_0022a1a8ub",     -- fake hashname for ped decals hash 0x58D6CA4E
     "l_0022a1a8uc",     -- fake hashname for ped decals hash 0x6AAE6DFD
@@ -570,7 +570,7 @@ local ped_decals = {
     "l_0023d291jw",     -- fake hashname for ped decals hash 0xE8B7C4D6
     "l_0023d291jy",     -- fake hashname for ped decals hash 0x07E70338
     "l_0023fb2cwv",     -- fake hashname for ped decals hash 0x504A817F
-    "l_002408f8kf",     -- fake hashname for ped decals hash 0x05440479
+    "PD_Deer_Shot_Arrow", -- 0x05440479
     "l_00243880tc",     -- fake hashname for ped decals hash 0x82C97A35
     "l_0024a33awy",     -- fake hashname for ped decals hash 0x063E9C30
     "l_0024ad93ac",     -- fake hashname for ped decals hash 0x59B6DD8B
@@ -593,7 +593,7 @@ local ped_decals = {
     "l_0026fa53fg",     -- fake hashname for ped decals hash 0x60C5F4A3
     "l_0026fa53fh",     -- fake hashname for ped decals hash 0x3754A1C1
     "l_0026fa53fi",     -- fake hashname for ped decals hash 0xDE49EFC1
-    "l_00271ee9ot",     -- fake hashname for ped decals hash 0x23662DB1
+    "PD_Blood_Spray_Front_V2", -- 0x23662DB1
     "l_00271f95ii",     -- fake hashname for ped decals hash 0x24638848
     "l_00278ac4tf",     -- fake hashname for ped decals hash 0x05309AC7
     "l_00278ac4tg",     -- fake hashname for ped decals hash 0x37ED003F
@@ -601,7 +601,7 @@ local ped_decals = {
     "l_00278ac4ti",     -- fake hashname for ped decals hash 0x5BF9C858
     "l_0027e4e8fa",     -- fake hashname for ped decals hash 0x30EED05F
     "l_0027fdb7go",     -- fake hashname for ped decals hash 0x9ECA6130
-    "l_00281767fa",     -- fake hashname for ped decals hash 0xCB6FF715
+    "PD_Face_Splatter4", -- 0xCB6FF715
     "l_00284800vl",     -- fake hashname for ped decals hash 0x662AE39C
     "l_00293306rl",     -- fake hashname for ped decals hash 0xBD06B3D8
     "l_002953a7fu",     -- fake hashname for ped decals hash 0x5FC31CD5
@@ -612,7 +612,7 @@ local ped_decals = {
     "l_002a3f72es",     -- fake hashname for ped decals hash 0x01A11DF7
     "l_002b1cd6yq",     -- fake hashname for ped decals hash 0x1ACF3843
     "l_002b3bb6ce",     -- fake hashname for ped decals hash 0x91D2A9D3
-    "l_002b6adbbj",     -- fake hashname for ped decals hash 0xE47AAEF6
+    "PD_Small_carcass_Hvy", -- 0xE47AAEF6
     "l_002b9912tq",     -- fake hashname for ped decals hash 0x0E56EC95
     "l_002c238ctl",     -- fake hashname for ped decals hash 0xA3F7FCDA
     "l_002d0671dk",     -- fake hashname for ped decals hash 0x5F360199
@@ -628,11 +628,11 @@ local ped_decals = {
     "l_003083fasm",     -- fake hashname for ped decals hash 0xEEB88542
     "l_00309418pa",     -- fake hashname for ped decals hash 0x16B806A2
     "l_0030d46bjh",     -- fake hashname for ped decals hash 0xAF8AE433
-    "l_00312e5aei",     -- fake hashname for ped decals hash 0xCD02E9DC
+    "PD_Large_carcass_Lit", -- 0xCD02E9DC
     "l_00318dabhp",     -- fake hashname for ped decals hash 0x5109DDFD
-    "l_00319a27ub",     -- fake hashname for ped decals hash 0xDDA71B83
-    "l_00319a27uc",     -- fake hashname for ped decals hash 0xEF64BEFE
-    "l_00319a27ud",     -- fake hashname for ped decals hash 0xB62ACC8B
+    "PD_Face_Splatter1", -- 0xDDA71B83
+    "PD_Face_Splatter2", -- 0xEF64BEFE
+    "PD_Face_Splatter3", -- 0xB62ACC8B
     "l_0032643byh",     -- fake hashname for ped decals hash 0xED42EF7A
     "l_003267eate",     -- fake hashname for ped decals hash 0x5C356217
     "l_00328d7csc",     -- fake hashname for ped decals hash 0x3A907331
@@ -677,8 +677,8 @@ local ped_decals = {
     "l_003c3cf8rq",     -- fake hashname for ped decals hash 0x99FDCEBA
     "l_003c698eur",     -- fake hashname for ped decals hash 0xF558FAF6
     "l_003c89bfei",     -- fake hashname for ped decals hash 0xE4A13F28
-    "l_003c8fefou",     -- fake hashname for ped decals hash 0x5AC96DEA
-    "l_003c8fefov",     -- fake hashname for ped decals hash 0x47174686
+    "PD_Ex_Large_aged_carcass_Lit_Hot2", -- 0x5AC96DEA
+    "PD_Ex_Large_aged_carcass_Lit_Hot3", -- 0x47174686
     "l_003e0e91jt",     -- fake hashname for ped decals hash 0xA64C4D95
     "l_003e40cbad",     -- fake hashname for ped decals hash 0xF08EDCDA
     "l_003eab12wg",     -- fake hashname for ped decals hash 0xB61C2954
@@ -750,7 +750,7 @@ local ped_decals = {
     "l_004ee069kl",     -- fake hashname for ped decals hash 0x47C47F75
     "l_004efbb3pz",     -- fake hashname for ped decals hash 0xB3EB9F43
     "l_004f128esm",     -- fake hashname for ped decals hash 0x0670A815
-    "l_00503f93nn",     -- fake hashname for ped decals hash 0xE9045388
+    "PD_Large_carcass_Hvy", -- 0xE9045388
     "l_00510d5cqa",     -- fake hashname for ped decals hash 0xA7E15FF5
     "l_00514225bj",     -- fake hashname for ped decals hash 0xDA43709E
     "l_00515794ya",     -- fake hashname for ped decals hash 0x93212EA1
@@ -791,8 +791,8 @@ local ped_decals = {
     "l_005b4c79pq",     -- fake hashname for ped decals hash 0x328B39CB
     "l_005b9e56dy",     -- fake hashname for ped decals hash 0x38FD197E
     "l_005bfeabpb",     -- fake hashname for ped decals hash 0x0CFC39C4
-    "l_005cb667bt",     -- fake hashname for ped decals hash 0x73B55139
-    "l_005cb667bu",     -- fake hashname for ped decals hash 0x65EEB5AC
+    "PD_Ex_Large_aged_carcass_Med_Hot2", -- 0x73B55139
+    "PD_Ex_Large_aged_carcass_Med_Hot3", -- 0x65EEB5AC
     "l_005d17a1bh",     -- fake hashname for ped decals hash 0x49732FD3
     "l_005d5ac1zn",     -- fake hashname for ped decals hash 0xF4BD592A
     "l_005e1399il",     -- fake hashname for ped decals hash 0xA6DA23AD
@@ -802,7 +802,7 @@ local ped_decals = {
     "l_005e8402pn",     -- fake hashname for ped decals hash 0xD48313BF
     "l_005eaa11qc",     -- fake hashname for ped decals hash 0xD8E2CFDB
     "l_005ec2a5kh",     -- fake hashname for ped decals hash 0x442FD5D6
-    "l_005ef9efph",     -- fake hashname for ped decals hash 0x4D1A87F0
+    "PD_Small_carcass_Lit", -- 0x4D1A87F0
     "l_00607bafef",     -- fake hashname for ped decals hash 0x61B5B126
     "l_0060bc79wy",     -- fake hashname for ped decals hash 0x1BA90146
     "l_0061757ane",     -- fake hashname for ped decals hash 0x69CFCE0B
@@ -810,7 +810,7 @@ local ped_decals = {
     "l_00628e56ts",     -- fake hashname for ped decals hash 0x4BA8B5DD
     "l_0064c756af",     -- fake hashname for ped decals hash 0x94ABEB42
     "l_00652d09ki",     -- fake hashname for ped decals hash 0x653AEE03
-    "l_00661db5eo",     -- fake hashname for ped decals hash 0xE50D2474
+    "PD_Mud_Right", -- 0xE50D2474
     "l_0066c5f3mw",     -- fake hashname for ped decals hash 0xAA9F4D4A
     "l_00671c65zs",     -- fake hashname for ped decals hash 0xCAEF06C3
     "l_00679bdbks",     -- fake hashname for ped decals hash 0x44238D10
@@ -830,9 +830,9 @@ local ped_decals = {
     "l_006a409ecl",     -- fake hashname for ped decals hash 0x13AA9C8F
     "l_006a9a03vg",     -- fake hashname for ped decals hash 0xFB78F1AB
     "l_006aa211et",     -- fake hashname for ped decals hash 0xB9738D19
-    "l_006aec5fua",     -- fake hashname for ped decals hash 0x2161FCCC
-    "l_006aec5fub",     -- fake hashname for ped decals hash 0xB3AA215E
-    "l_006aec5fuc",     -- fake hashname for ped decals hash 0xFDE735D7
+    "PD_Deer_Shot_1", -- 0x2161FCCC
+    "PD_Deer_Shot_2", -- 0xB3AA215E
+    "PD_Deer_Shot_3", -- 0xFDE735D7
     "l_006b54dbbn",     -- fake hashname for ped decals hash 0x02DDE27B
     "l_006b744cnn",     -- fake hashname for ped decals hash 0x1850ABC6
     "l_006b744cno",     -- fake hashname for ped decals hash 0x06CA08B9
@@ -906,12 +906,12 @@ local ped_decals = {
     "l_00818d21en",     -- fake hashname for ped decals hash 0x2870BDCE
     "l_0081f29ckc",     -- fake hashname for ped decals hash 0x725A660D
     "l_00829559yf",     -- fake hashname for ped decals hash 0xD683A20E
-    "l_00832da4ly",     -- fake hashname for ped decals hash 0x62B5D07E
+    "PD_Mud_Feet", -- 0x62B5D07E
     "l_0083ae29ic",     -- fake hashname for ped decals hash 0x0980BE6A
-    "l_0083c186de",     -- fake hashname for ped decals hash 0x3F51CF98
-    "l_0083c186df",     -- fake hashname for ped decals hash 0x6A8225FC
-    "l_0083c186dg",     -- fake hashname for ped decals hash 0x5B0386FF
-    "l_0084ac57ut",     -- fake hashname for ped decals hash 0x621AC4B6
+    "PD_Victim_Dead_Arrow_Wounds2", -- 0x3F51CF98
+    "PD_Victim_Dead_Arrow_Wounds3", -- 0x6A8225FC
+    "PD_Victim_Dead_Arrow_Wounds4", -- 0x5B0386FF
+    "PD_Mud2_Javier_Melee", -- 0x621AC4B6
     "l_0084e51ere",     -- fake hashname for ped decals hash 0x6EFADAAD
     "l_0084e51erf",     -- fake hashname for ped decals hash 0x80BC7E30
     "l_0084e51erg",     -- fake hashname for ped decals hash 0x18342D21
@@ -927,8 +927,8 @@ local ped_decals = {
     "l_008aebb9ew",     -- fake hashname for ped decals hash 0x349E53FE
     "l_008b4245pm",     -- fake hashname for ped decals hash 0x62CE3C6F
     "l_008bef8bon",     -- fake hashname for ped decals hash 0x457D6EA5
-    "l_008c14f1wb",     -- fake hashname for ped decals hash 0x07552ECB
-    "l_008c14f1wc",     -- fake hashname for ped decals hash 0xF4328886
+    "CC_DUSTY_full_Body_D", -- 0x07552ECB
+    "CC_DUSTY_full_Body_E", -- 0xF4328886
     "l_008d9b04va",     -- fake hashname for ped decals hash 0x7946CC07
     "l_008e0c45nk",     -- fake hashname for ped decals hash 0x29498A38
     "l_008eb912ke",     -- fake hashname for ped decals hash 0xB1FDDB2A
@@ -951,7 +951,7 @@ local ped_decals = {
     "l_0097489bjq",     -- fake hashname for ped decals hash 0x6FE31B2C
     "l_0097489bjr",     -- fake hashname for ped decals hash 0x957A665A
     "l_0097489bjs",     -- fake hashname for ped decals hash 0xAEE6992E
-    "l_00978835eh",     -- fake hashname for ped decals hash 0xAE3806E3
+    "PD_Large_carcass_Med", -- 0xAE3806E3
     "l_00991346hv",     -- fake hashname for ped decals hash 0xEE54903F
     "l_009993ddcm",     -- fake hashname for ped decals hash 0x90C456E0
     "l_0099ee13zf",     -- fake hashname for ped decals hash 0x26A67B9F
@@ -963,8 +963,8 @@ local ped_decals = {
     "l_009b2225oh",     -- fake hashname for ped decals hash 0x2301D536
     "l_009b9c58pj",     -- fake hashname for ped decals hash 0xCAE72FDC
     "l_009be806eq",     -- fake hashname for ped decals hash 0x12073FB9
-    "l_009bff97hf",     -- fake hashname for ped decals hash 0x3789ED41
-    "l_009bff97hg",     -- fake hashname for ped decals hash 0x2A21D271
+    "PD_Ex_Large_aged_carcass_Hvy_Hot2", -- 0x3789ED41
+    "PD_Ex_Large_aged_carcass_Hvy_Hot3", -- 0x2A21D271
     "l_009cd51bts",     -- fake hashname for ped decals hash 0x9E7DC5BA
     "l_009ce167qy",     -- fake hashname for ped decals hash 0x82793555
     "l_009d6560cu",     -- fake hashname for ped decals hash 0xE5759C10
@@ -1040,7 +1040,7 @@ local ped_decals = {
     "l_00bda64arw",     -- fake hashname for ped decals hash 0x385491EA
     "l_00be1f62na",     -- fake hashname for ped decals hash 0x627AC2ED
     "l_00be62faiu",     -- fake hashname for ped decals hash 0x2053E665
-    "l_00bf1a70vh",     -- fake hashname for ped decals hash 0x9DF42A30
+    "PD_Animal_attack_right_face_Enemy", -- 0x9DF42A30
     "l_00bf6bc9fp",     -- fake hashname for ped decals hash 0xAD4D95BF
     "l_00c04cb2mz",     -- fake hashname for ped decals hash 0xE1E53B0B
     "l_00c0763dzd",     -- fake hashname for ped decals hash 0x67E3057D
@@ -1054,7 +1054,7 @@ local ped_decals = {
     "l_00c782c6gu",     -- fake hashname for ped decals hash 0x3C68AEB9
     "l_00c782c6gv",     -- fake hashname for ped decals hash 0x8BB2CD4C
     "l_00c81ea1tz",     -- fake hashname for ped decals hash 0xD02852FD
-    "l_00c91005ce",     -- fake hashname for ped decals hash 0xCAD95FC2
+    "PD_Animal_attack_body_back", -- 0xCAD95FC2
     "l_00ca6736av",     -- fake hashname for ped decals hash 0x5A87687E
     "l_00ca6736aw",     -- fake hashname for ped decals hash 0x2CC58CFB
     "l_00ca6736ay",     -- fake hashname for ped decals hash 0xC336B9CF
@@ -1079,7 +1079,7 @@ local ped_decals = {
     "l_00d15d7bqg",     -- fake hashname for ped decals hash 0xB865776C
     "l_00d3ba00ec",     -- fake hashname for ped decals hash 0xAE59465C
     "l_00d469a5zb",     -- fake hashname for ped decals hash 0xBC9FC083
-    "l_00d4c0a9sm",     -- fake hashname for ped decals hash 0x2E45779A
+    "PD_Throat_Slash", -- 0x2E45779A
     "l_00d56830jo",     -- fake hashname for ped decals hash 0xACAF3B37
     "l_00d5ddb1sy",     -- fake hashname for ped decals hash 0x81316327
     "l_00d60ce1ne",     -- fake hashname for ped decals hash 0x4DD144B7
@@ -1091,7 +1091,7 @@ local ped_decals = {
     "l_00ddaf82ge",     -- fake hashname for ped decals hash 0xA86F8441
     "l_00df6a1cew",     -- fake hashname for ped decals hash 0x8D32F6F9
     "l_00df8776zh",     -- fake hashname for ped decals hash 0x535B8E94
-    "l_00dfc14cvv",     -- fake hashname for ped decals hash 0x332C27C5
+    "PD_Wolf_Shot_Arrow", -- 0x332C27C5
     "l_00e292fcyk",     -- fake hashname for ped decals hash 0xFEECE960
     "l_00e4294bzj",     -- fake hashname for ped decals hash 0xDEA40472
     "l_00e43e1fqj",     -- fake hashname for ped decals hash 0xD00DB30A
@@ -1100,8 +1100,8 @@ local ped_decals = {
     "l_00e6522cmh",     -- fake hashname for ped decals hash 0x62706633
     "l_00e751f6zy",     -- fake hashname for ped decals hash 0x4D6D0391
     "l_00e8d1cfuv",     -- fake hashname for ped decals hash 0x766708C6
-    "l_00e90adahq",     -- fake hashname for ped decals hash 0x86A125DD
-    "l_00e90adahw",     -- fake hashname for ped decals hash 0xEB6A6F6E
+    "PD_Mud_Arm_L", -- 0x86A125DD
+    "PD_Mud_Arm_R", -- 0xEB6A6F6E
     "l_00ed5c17uh",     -- fake hashname for ped decals hash 0x3FF15CA3
     "l_00ef9a27lq",     -- fake hashname for ped decals hash 0x5BA3B949
     "l_00efd7a8vs",     -- fake hashname for ped decals hash 0x54E10462
@@ -1109,7 +1109,7 @@ local ped_decals = {
     "l_00f0e6c1yo",     -- fake hashname for ped decals hash 0xF2A5C63C
     "l_00f0e6c1yp",     -- fake hashname for ped decals hash 0x010762FF
     "l_00f22417lr",     -- fake hashname for ped decals hash 0x109012C8
-    "l_00f30f59za",     -- fake hashname for ped decals hash 0x6A6CD1F7
+    "PD_Animal_attack_left_arm", -- 0x6A6CD1F7
     "l_00f342b2ql",     -- fake hashname for ped decals hash 0xC6AC0669
     "l_00fa87fdnl",     -- fake hashname for ped decals hash 0x578C7596
     "l_00fb817buy",     -- fake hashname for ped decals hash 0x6A178F36
@@ -1125,9 +1125,9 @@ local ped_decals = {
     "l_01054a8dfw",     -- fake hashname for ped decals hash 0xCD3A2AC2
     "l_0109dd54ml",     -- fake hashname for ped decals hash 0x7BA1A669
     "l_010a4502le",     -- fake hashname for ped decals hash 0x48E74864
-    "l_010f0a3fio",     -- fake hashname for ped decals hash 0x3DE4C02F
-    "l_010f0a3fip",     -- fake hashname for ped decals hash 0xF018A498
-    "l_010f0a3fiq",     -- fake hashname for ped decals hash 0x22670934
+    "PD_Ram_Shot_1", -- 0x3DE4C02F
+    "PD_Ram_Shot_2", -- 0xF018A498
+    "PD_Ram_Shot_3", -- 0x22670934
     "l_0110f2afaf",     -- fake hashname for ped decals hash 0xC9BAD441
     "l_01111096nr",     -- fake hashname for ped decals hash 0xEFB730DA
     "l_011111c0bp",     -- fake hashname for ped decals hash 0xE99FD257
@@ -1138,7 +1138,7 @@ local ped_decals = {
     "l_01261b9cgt",     -- fake hashname for ped decals hash 0xBCCE3E4A
     "l_01267bceiz",     -- fake hashname for ped decals hash 0x5F408B11
     "l_0129055bdn",     -- fake hashname for ped decals hash 0x9AD85177
-    "l_0129055bdo",     -- fake hashname for ped decals hash 0xACFB75BD
+    "PD_Animal_attack_right_face2", -- 0xACFB75BD
     "l_0129b122uu",     -- fake hashname for ped decals hash 0x0B7EB480
     "l_012ae0c2wa",     -- fake hashname for ped decals hash 0xCF505F42
     "l_012b41d7pj",     -- fake hashname for ped decals hash 0x5CAC1D8D
