@@ -3926,8 +3926,8 @@ local metaped_outfits = {
 	    {0xC79A332E},
 	    {0xB4320C5E},
 	    {0x0E5A66C5}, -- re_slumambush_sd_bronte_01
-	    {0xDB3F8090},
-	    {0x4AD65FC0},
+	    {0xDB3F8090}, -- re_slumambush_sd_bronte_02
+	    {0x4AD65FC0}, -- re_slumambush_sd_bronte_03
 	},
 	["g_m_m_unicornwallgoons_01"] = {
 	    {0xAB2419BF}, -- cs_winter4_01

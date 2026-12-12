@@ -29,7 +29,7 @@ local markers = {
 	0x664669A6,   --modelName 	s_racefinish01x
 	0xE03A92AE,   --modelName  	p_canoepole01x
 	0x751F27D6,   --modelName  	p_buoy01x
-	0x8C5F9CEE,   --modelName  	0xD9F7183F
+	0x8C5F9CEE,   --modelName  	s_mp_finishline01x
 
 	0x51C90974,   --modelName 	UNKNOWN
 	0xCCA89E07,   --modelName  	UNKNOWN
