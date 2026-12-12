@@ -39,30 +39,31 @@
 
 local explosion_vfxTags = {
 
-	0x01A00532, -- exp_water_spout
-	0x0B096860, -- exp_sht_steam
-	0x146DC46B, -- scr_exp_outlaw2_fortwall_mp, exp_grd_smoke_post
-	0x1FDD8CC7, -- exp_grd_dynamite, exp_grd_smoke_post
-	0x2FDA2B4A, -- exp_grd_dynamite, exp_grd_smoke_post, exp_air_dynamite
-	0x316B7BA9, -- exp_tracking_arrow
-	0x3795856F,
-	0x3EDF47EC, -- exp_bullet
-	0x59B3C676, -- exp_incendiary_bullet
-	0x5D3481D8, -- exp_dynamite_crates, exp_grd_smoke_post
-	0x61BEF304, -- exp_sht_flame
-	0x702BD2BF, -- scr_utopia2_exp_ground
-	0x741CEF07, -- exp_grd_dynamite_volatile, exp_grd_smoke_post_volatile, exp_air_dynamite_volatile
-	0x7ADE335A, -- exp_poison_bottle
-	0x7DD07579, -- exp_lightning_strike
-	0x7DF5D791, -- exp_grd_dynamite, exp_grd_smoke_post
-	0x8DD5A8E5, -- exp_grd_lantern
-	0x93FCC9C7, -- exp_grd_cannon, exp_grd_smoke_post
-	0x9AE5CE85, -- exp_grd_dynamite, exp_air_dynamite
-	0xA0BF61B1, -- exp_air_firebottle_volatile
-	0xC22E127D, -- scr_disc_cave_explosion
-	0xD06E43B6, -- exp_grd_dynamite_placed, exp_grd_smoke_post_small
-	0xE03C5FDF, -- exp_grd_moonshine
-	0xE958B916, -- exp_air_firebottle
-	0xF01E6471, -- scr_poisoned_well_exp
-	0xF36AD9AC, -- scr_trn4_wall_dynamite
+	0x01A00532, -- EXP_VFXTAG_DIR_WATER_SPOUT (exp_water_spout)
+	0x0B096860, -- EXP_VFXTAG_DIR_STEAM (exp_sht_steam)
+	0x146DC46B, -- EXP_VFXTAG_DYNAMITE_OUTLAW (scr_exp_outlaw2_fortwall_mp, exp_grd_smoke_post)
+	0x1FDD8CC7, -- EXP_VFXTAG_VEHICLE (exp_grd_dynamite, exp_grd_smoke_post)
+	0x2FDA2B4A, -- EXP_VFXTAG_DYNAMITE (exp_grd_dynamite, exp_grd_smoke_post, exp_air_dynamite)
+	0x316B7BA9, -- EXP_VFXTAG_TRACKING_ARROW (exp_tracking_arrow)
+	0x3795856F, -- EXP_VFXTAG_FIRE_ARROW
+	0x3EDF47EC, -- EXP_VFXTAG_DYNAMITE_REVENGE (scr_exp_revenge1_barricade_mp)
+	0x4A602D1B, -- EXP_VFXTAG_BULLET (exp_bullet)
+	0x59B3C676, -- EXP_VFXTAG_PHOSPHOROUS_BULLET (exp_incendiary_bullet)
+	0x5D3481D8, -- EXP_VFXTAG_DYNAMITE_STACK (exp_dynamite_crates, exp_grd_smoke_post)
+	0x61BEF304, -- EXP_VFXTAG_DIR_FLAME (exp_sht_flame)
+	0x702BD2BF, -- EXP_VFXTAG_RIVER_BLAST (scr_utopia2_exp_ground)
+	0x741CEF07, -- EXP_VFXTAG_DYNAMITE_VOLATILE (exp_grd_dynamite_volatile, exp_grd_smoke_post_volatile, exp_air_dynamite_volatile)
+	0x7ADE335A, -- EXP_VFXTAG_POISON_BOTTLE (exp_poison_bottle)
+	0x7DD07579, -- EXP_VFXTAG_LIGHTNING (exp_lightning_strike)
+	0x7DF5D791, -- EXP_VFXTAG_TRAIN (exp_grd_dynamite, exp_grd_smoke_post)
+	0x8DD5A8E5, -- EXP_VFXTAG_LANTERN (exp_grd_lantern)
+	0x93FCC9C7, -- EXP_VFXTAG_CANNONBALL (exp_grd_cannon, exp_grd_smoke_post)
+	0x9AE5CE85, -- EXP_VFXTAG_BOAT (exp_grd_dynamite, exp_air_dynamite)
+	0xA0BF61B1, -- EXP_VFXTAG_FIRE_BOTTLE_VOLATILE (exp_air_firebottle_volatile)
+	0xC22E127D, -- EXP_VFXTAG_DISC_POWDERKEG (scr_disc_cave_explosion)
+	0xD06E43B6, -- EXP_VFXTAG_PLACED_DYNAMITE (exp_grd_dynamite_placed, exp_grd_smoke_post_small)
+	0xE03C5FDF, -- EXP_VFXTAG_MOONSHINE (exp_grd_moonshine)
+	0xE958B916, -- EXP_VFXTAG_FIRE_BOTTLE (exp_air_firebottle)
+	0xF01E6471, -- EXP_VFXTAG_POISONED_WELL (scr_poisoned_well_exp)
+	0xF36AD9AC, -- EXP_VFXTAG_TRN4_DYNAMITE (scr_trn4_wall_dynamite)
 }
