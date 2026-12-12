@@ -20475,6 +20475,25 @@ local object_list = {
     [-2058527672]       = "mp009_s_interact_lanternskull01x"                            , -- hex_hash: 0x854D5C48 -- unknown | unknown
     [-1584338]          = "mp009_s_mp_medicinebox01x"                                   , -- hex_hash: 0xFFE7D32E -- unknown | unknown
     [-550148180]        = "mp009_s_mp_pickup_jewelrybag01x"                             , -- hex_hash: 0xDF3567AC -- unknown | unknown
+    [1999372460]        = "ROPE_THIN_4"                                                 , -- hex_hash: 0x772C00AC -- unknown | unknown
+    [975373770]         = "ROPE_DEFAULT_32"                                             , -- hex_hash: 0x3A2305CA -- unknown | unknown
+    [-1624436991]       = "ROPE_THIN_WIRE_32"                                           , -- hex_hash: 0x9F2D0F01 -- unknown | unknown
+    [-1803445130]       = "ROPE_VINE"                                                   , -- hex_hash: 0x94819C76 -- unknown | unknown
+    [-500752805]        = "PHYSICS_ROPE_FISHING_LINE_2"                                 , -- hex_hash: 0xE2271E5B -- unknown | unknown
+    [-702701581]        = "ROPE_THIN"                                                   , -- hex_hash: 0xD61D9FF3 -- unknown | unknown
+    [635281789]         = "ROPE_REINS_ROPE"                                             , -- hex_hash: 0x25DDA17D -- unknown | unknown
+    [1593975187]        = "ROPE_CHAIN"                                                  , -- hex_hash: 0x5F022193 -- unknown | unknown
+    [1135289530]        = "ROPE_HANG_LIGHT"                                             , -- hex_hash: 0x43AB24BA -- unknown | unknown
+    [-1390530930]       = "ROPE_CLOTHSLINE"                                             , -- hex_hash: 0xAD1E2E8E -- unknown | unknown
+    [27669602]          = "ROPE_THIN_4_MP"                                              , -- hex_hash: 0x01A63462 -- unknown | unknown
+    [1351762018]        = "ROPE_DEFAULT_WIRE"                                           , -- hex_hash: 0x50924062 -- unknown | unknown
+    [-2016361687]       = "ROPE_LOGWAGON"                                               , -- hex_hash: 0x87D0C329 -- unknown | unknown
+    [903558461]         = "ROPE_DEFAULT"                                                , -- hex_hash: 0x35DB353D -- unknown | unknown
+    [2070958219]        = "ROPE_CHAIN_THICK"                                            , -- hex_hash: 0x7B70508B -- unknown | unknown
+    [189709545]         = "ROPE_REINS"                                                  , -- hex_hash: 0x0B4EBCE9 -- unknown | unknown
+    [1648552106]        = "ROPE_BALLOON"                                                , -- hex_hash: 0x6242E8AA -- unknown | unknown
+    [911110587]         = "ROPE_LASSO_DLC"                                              , -- hex_hash: 0x364E71BB -- unknown | unknown
+    [-950558374]        = "ROPE_FISHING_LINE"                                           , -- hex_hash: 0xC757A15A -- unknown | unknown
 
     -- ====================================================================================================
     -- ====================================================================================================
@@ -20494,7 +20513,6 @@ local object_list = {
     -- hex_hash: 0xA3EA007C -- dec_hash: -1544945540
     -- hex_hash: 0xBAD68087 -- dec_hash: -1160347513
     -- hex_hash: 0xC2D60095 -- dec_hash: -1026162539
-    -- hex_hash: 0x772C00AC -- dec_hash: 1999372460
     -- hex_hash: 0x5A3E80B7 -- dec_hash: 1514045623
     -- hex_hash: 0x666F00CA -- dec_hash: 1718550730
     -- hex_hash: 0x52B180D2 -- dec_hash: 1387364562
@@ -20579,7 +20597,6 @@ local object_list = {
     -- hex_hash: 0xB9D08599 -- dec_hash: -1177516647
     -- hex_hash: 0xEB7705B1 -- dec_hash: -344521295
     -- hex_hash: 0x628685B2 -- dec_hash: 1652983218
-    -- hex_hash: 0x3A2305CA -- dec_hash: 975373770
     -- hex_hash: 0x269F05E9 -- dec_hash: 647955945
     -- hex_hash: 0xEAB905ED -- dec_hash: -356973075
     -- hex_hash: 0xBB1085F9 -- dec_hash: -1156545031
@@ -20705,7 +20722,6 @@ local object_list = {
     -- hex_hash: 0x96580EEC -- dec_hash: -1772613908
     -- hex_hash: 0x02808EEF -- dec_hash: 41979631
     -- hex_hash: 0x58598F00 -- dec_hash: 1482264320
-    -- hex_hash: 0x9F2D0F01 -- dec_hash: -1624436991
     -- hex_hash: 0xC76D8F24 -- dec_hash: -949121244
     -- hex_hash: 0x01F50F32 -- dec_hash: 32837426
     -- hex_hash: 0x93F78F4B -- dec_hash: -1812492469
@@ -20923,7 +20939,6 @@ local object_list = {
     -- hex_hash: 0x30029C3B -- dec_hash: 805477435
     -- hex_hash: 0x14469C72 -- dec_hash: 340171890
     -- hex_hash: 0xF8579C75 -- dec_hash: -128476043
-    -- hex_hash: 0x94819C76 -- dec_hash: -1803445130
     -- hex_hash: 0x11C81C7E -- dec_hash: 298327166
     -- hex_hash: 0x6FF69C89 -- dec_hash: 1878432905
     -- hex_hash: 0xCBA19CA3 -- dec_hash: -878601053
@@ -20953,7 +20968,6 @@ local object_list = {
     -- hex_hash: 0x00629DF4 -- dec_hash: 6462964
     -- hex_hash: 0x63129E07 -- dec_hash: 1662164487
     -- hex_hash: 0x3C6D9E1A -- dec_hash: 1013816858
-    -- hex_hash: 0xE2271E5B -- dec_hash: -500752805
     -- hex_hash: 0x02319E5C -- dec_hash: 36806236
     -- hex_hash: 0x3F841E5E -- dec_hash: 1065623134
     -- hex_hash: 0xE33D1E69 -- dec_hash: -482533783
@@ -20989,7 +21003,6 @@ local object_list = {
     -- hex_hash: 0x90329FC6 -- dec_hash: -1875730490
     -- hex_hash: 0xA38B9FE7 -- dec_hash: -1551130649
     -- hex_hash: 0x4A661FE8 -- dec_hash: 1248206824
-    -- hex_hash: 0xD61D9FF3 -- dec_hash: -702701581
     -- hex_hash: 0x43BD202C -- dec_hash: 1136468012
     -- hex_hash: 0x88E42041 -- dec_hash: -1998315455
     -- hex_hash: 0x6CEFA04B -- dec_hash: 1827643467
@@ -21011,10 +21024,8 @@ local object_list = {
     -- hex_hash: 0x74C42150 -- dec_hash: 1959010640
     -- hex_hash: 0xF87AA170 -- dec_hash: -126181008
     -- hex_hash: 0x989C2179 -- dec_hash: -1734598279
-    -- hex_hash: 0x25DDA17D -- dec_hash: 635281789
     -- hex_hash: 0x95C02184 -- dec_hash: -1782570620
     -- hex_hash: 0x7B3EA185 -- dec_hash: 2067702149
-    -- hex_hash: 0x5F022193 -- dec_hash: 1593975187
     -- hex_hash: 0xB40A2198 -- dec_hash: -1274404456
     -- hex_hash: 0xCBF221A2 -- dec_hash: -873324126
     -- hex_hash: 0xD3BDA1B0 -- dec_hash: -742547024
@@ -21059,7 +21070,6 @@ local object_list = {
     -- hex_hash: 0xC9FCA466 -- dec_hash: -906189722
     -- hex_hash: 0xC33AA475 -- dec_hash: -1019566987
     -- hex_hash: 0x9D51A49B -- dec_hash: -1655593829
-    -- hex_hash: 0x43AB24BA -- dec_hash: 1135289530
     -- hex_hash: 0xD16E24C2 -- dec_hash: -781310782
     -- hex_hash: 0x2E26A4CB -- dec_hash: 774284491
     -- hex_hash: 0xD1A5A4CF -- dec_hash: -777673521
@@ -21230,7 +21240,6 @@ local object_list = {
     -- hex_hash: 0xD0A2AE48 -- dec_hash: -794644920
     -- hex_hash: 0xA2842E5F -- dec_hash: -1568395681
     -- hex_hash: 0xA5ACAE7E -- dec_hash: -1515409794
-    -- hex_hash: 0xAD1E2E8E -- dec_hash: -1390530930
     -- hex_hash: 0xFC21AE9D -- dec_hash: -64901475
     -- hex_hash: 0xB0332EA1 -- dec_hash: -1338823007
     -- hex_hash: 0x5C11AEA4 -- dec_hash: 1544662692
@@ -21340,7 +21349,6 @@ local object_list = {
     -- hex_hash: 0x735EB45A -- dec_hash: 1935586394
     -- hex_hash: 0x1903B45B -- dec_hash: 419673179
     -- hex_hash: 0xA0803460 -- dec_hash: -1602210720
-    -- hex_hash: 0x01A63462 -- dec_hash: 27669602
     -- hex_hash: 0x44BE347D -- dec_hash: 1153315965
     -- hex_hash: 0x0997B48A -- dec_hash: 160937098
     -- hex_hash: 0x0BC8B491 -- dec_hash: 197702801
@@ -21553,7 +21561,6 @@ local object_list = {
     -- hex_hash: 0x5C93C04C -- dec_hash: 1553186892
     -- hex_hash: 0x5A9AC058 -- dec_hash: 1520091224
     -- hex_hash: 0x4570405B -- dec_hash: 1164984411
-    -- hex_hash: 0x50924062 -- dec_hash: 1351762018
     -- hex_hash: 0xC0E84065 -- dec_hash: -1058520987
     -- hex_hash: 0x70F5C080 -- dec_hash: 1895153792
     -- hex_hash: 0xA1A0C081 -- dec_hash: -1583300479
@@ -21599,7 +21606,6 @@ local object_list = {
     -- hex_hash: 0x093E42F7 -- dec_hash: 155075319
     -- hex_hash: 0x1473C303 -- dec_hash: 343130883
     -- hex_hash: 0xBEA1C320 -- dec_hash: -1096695008
-    -- hex_hash: 0x87D0C329 -- dec_hash: -2016361687
     -- hex_hash: 0xF69FC32A -- dec_hash: -157301974
     -- hex_hash: 0xEE14432F -- dec_hash: -300661969
     -- hex_hash: 0xA962433B -- dec_hash: -1453178053
@@ -21853,7 +21859,6 @@ local object_list = {
     -- hex_hash: 0x796C40DC -- dec_hash: 2037137628
     -- hex_hash: 0x387ECE51 -- dec_hash: 947834449
     -- hex_hash: 0x79684E2C -- dec_hash: 2036878892
-    -- hex_hash: 0x35DB353D -- dec_hash: 903558461
     -- hex_hash: 0xF6F8C8E8 -- dec_hash: -151467800
     -- hex_hash: 0xD359FA03 -- dec_hash: -749078013
     -- hex_hash: 0x364B4E67 -- dec_hash: 910904935
@@ -21917,7 +21922,6 @@ local object_list = {
     -- hex_hash: 0x23DE5078 -- dec_hash: 601772152
     -- hex_hash: 0x7786D07F -- dec_hash: 2005323903
     -- hex_hash: 0x30735083 -- dec_hash: 812863619
-    -- hex_hash: 0x7B70508B -- dec_hash: 2070958219
     -- hex_hash: 0x1F97508E -- dec_hash: 530010254
     -- hex_hash: 0x34A5508F -- dec_hash: 883249295
     -- hex_hash: 0x861DD091 -- dec_hash: -2044866415
@@ -22466,7 +22470,6 @@ local object_list = {
     -- hex_hash: 0x4E72C077 -- dec_hash: 1316143223
     -- hex_hash: 0xE21F58F0 -- dec_hash: -501262096
     -- hex_hash: 0x4E4FAF78 -- dec_hash: 1313845112
-    -- hex_hash: 0x0B4EBCE9 -- dec_hash: 189709545
     -- hex_hash: 0xE0496152 -- dec_hash: -532061870
     -- hex_hash: 0x0E956154 -- dec_hash: 244670804
     -- hex_hash: 0xAF606159 -- dec_hash: -1352638119
@@ -22709,7 +22712,6 @@ local object_list = {
     -- hex_hash: 0x3838B1C2 -- dec_hash: 943239618
     -- hex_hash: 0x38DC0387 -- dec_hash: 953942919
     -- hex_hash: 0xD68CE884 -- dec_hash: -695408508
-    -- hex_hash: 0x6242E8AA -- dec_hash: 1648552106
     -- hex_hash: 0x3831F6EE -- dec_hash: 942798574
     -- hex_hash: 0x380E08D0 -- dec_hash: 940443856
     -- hex_hash: 0xA1BEE8CB -- dec_hash: -1581324085
@@ -22730,7 +22732,6 @@ local object_list = {
     -- hex_hash: 0xA2F69700 -- dec_hash: -1560897792
     -- hex_hash: 0x365F5C31 -- dec_hash: 912219185
     -- hex_hash: 0xA3C8E94A -- dec_hash: -1547114166
-    -- hex_hash: 0x364E71BB -- dec_hash: 911110587
     -- hex_hash: 0x35F3004D -- dec_hash: 905117773
     -- hex_hash: 0x35E74722 -- dec_hash: 904349474
     -- hex_hash: 0x35ABFF17 -- dec_hash: 900464407
@@ -23153,7 +23154,6 @@ local object_list = {
     -- hex_hash: 0x3D88F710 -- dec_hash: 1032386320
     -- hex_hash: 0xB6081463 -- dec_hash: -1240984477
     -- hex_hash: 0x68BAF71B -- dec_hash: 1757083419
-    -- hex_hash: 0xC757A15A -- dec_hash: -950558374
     -- hex_hash: 0x63667725 -- dec_hash: 1667659557
     -- hex_hash: 0xF9067575 -- dec_hash: -117017227
     -- hex_hash: 0xDC29F72E -- dec_hash: -601229522
