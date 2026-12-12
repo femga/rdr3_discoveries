@@ -3045,7 +3045,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_redwood_05",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 8.52514600,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -3064,7 +3064,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_redwood_05_lg",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 12.18286000,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -3083,7 +3083,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_redwood_05_md",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.98046800,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -3102,7 +3102,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_redwood_05_mf",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.98046800,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -3899,7 +3899,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_man01x_longtable",
 			offsetPosition = {x = -0.01767206, y = -0.05355072, z = 0.06766599,},
-			fxName = "l_0006213bzg",   -- fake hashname for fxName hash 0x51D75714
+			fxName = "dst_shop_ceramics",
 			fxType = 4,
 			boneTag = 14878,
 		},
@@ -4104,21 +4104,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_plate02x_sd",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 64460,
 		},
 		{
 			entity_extension_name = "p_group_plate02x_sd",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 64461,
 		},
 		{
 			entity_extension_name = "p_group_plate02x_sd",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 64462,
 		},
@@ -16251,7 +16251,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_moonshiner_still01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 50935,
 		},
@@ -16277,7 +16277,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_moonshiner_still02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 51783,
 		},
@@ -16324,7 +16324,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_moonshiner_still03x",
 			offsetPosition = {x = 0.00478363, y = 0.03632498, z = -0.23935600,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 6545,
 		},
@@ -21283,7 +21283,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "lof_outpost_int_main",
 			offsetPosition = {x = -1.48132300, y = 1.95703100, z = -0.02874756,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -25780,7 +25780,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_01a",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 11.27164000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25799,7 +25799,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_02",
 			offsetPosition = {x = 0.01348877, y = 1.00274700, z = 10.66275000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25818,7 +25818,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_02_sm_a",
 			offsetPosition = {x = -0.31750490, y = 0.30658720, z = 11.56836000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25837,7 +25837,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_03",
 			offsetPosition = {x = -0.36224370, y = 0.02950287, z = 9.03838800,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25868,7 +25868,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_03_script",
 			offsetPosition = {x = -0.42846680, y = 0.02947998, z = 9.03838800,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25911,7 +25911,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_04a",
 			offsetPosition = {x = 0.31622320, y = -0.01699829, z = 11.27310000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25930,7 +25930,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_05",
 			offsetPosition = {x = 0.00000000, y = -0.00653839, z = 9.54884100,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25949,7 +25949,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_05_sm_a",
 			offsetPosition = {x = 0.15734860, y = 0.19937130, z = 8.27115700,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25968,7 +25968,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_05a",
 			offsetPosition = {x = 0.02661133, y = 0.00320435, z = 8.01588900,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -25987,7 +25987,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_07",
 			offsetPosition = {x = -0.01849365, y = 0.30657960, z = 11.56836000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -26006,7 +26006,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_baldcypress_grave",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.76268700,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27590,7 +27590,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_magnolia_aa_sim",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 4.80559100,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 34332,
 		},
@@ -27609,7 +27609,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_bamboo_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 4.11719500,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 34530,
 		},
@@ -27628,7 +27628,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_bamboo_01_crt",
 			offsetPosition = {x = 0.00012207, y = 0.60125740, z = 4.24617300,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 17640,
 		},
@@ -27647,7 +27647,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_banana_01_lg",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.39625400,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27666,7 +27666,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_banana_01_md_crt",
 			offsetPosition = {x = 0.16333010, y = 1.19667100, z = 5.08542500,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 14772,
 		},
@@ -27692,7 +27692,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_banyan_01",
 			offsetPosition = {x = 0.76782230, y = -0.28765490, z = 9.98913400,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27711,7 +27711,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_magnolia_01",
 			offsetPosition = {x = 0.04602051, y = 0.22790530, z = 5.06959900,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 44215,
 		},
@@ -27730,7 +27730,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_magnolia_02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 8.25233900,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 19012,
 		},
@@ -27770,7 +27770,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_magnolia_02_lg",
 			offsetPosition = {x = 0.00018311, y = 0.00000000, z = 15.55277000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27808,7 +27808,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_magnolia_02_vine",
 			offsetPosition = {x = 1.97204600, y = 0.58928680, z = 15.14095000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 26090,
 		},
@@ -27827,7 +27827,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_magnolia_03",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 4.76003000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27846,7 +27846,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_magnolia_03_crt",
 			offsetPosition = {x = 0.29125980, y = 2.76089500, z = 6.76427200,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27865,7 +27865,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_magnolia_04",
 			offsetPosition = {x = 1.26660200, y = 0.28211980, z = 3.74095600,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27891,7 +27891,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_mangrove_02",
 			offsetPosition = {x = -0.32305910, y = 1.12029700, z = 11.24601000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27917,7 +27917,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_mangrove_03",
 			offsetPosition = {x = -0.18273930, y = 0.10882570, z = 10.69074000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27943,7 +27943,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_fan_03a",
 			offsetPosition = {x = 0.10577390, y = 0.00924683, z = 8.62970900,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -27983,7 +27983,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_fan_04b",
 			offsetPosition = {x = 0.02383423, y = 0.12068180, z = 9.21472500,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -28016,7 +28016,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_fan_06",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 5.07648700,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -28049,7 +28049,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_fan_bea_03b",
 			offsetPosition = {x = 3.69789100, y = 0.00000000, z = 10.20920000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -28082,7 +28082,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_fan_low_ba",
 			offsetPosition = {x = -1.25183100, y = 0.33427620, z = 5.81256500,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -28108,7 +28108,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_s_01a",
 			offsetPosition = {x = 0.19758610, y = -0.33392330, z = 6.16035500,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -28141,7 +28141,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_s_01d",
 			offsetPosition = {x = 1.18693500, y = 0.17141720, z = 9.54521600,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -28174,7 +28174,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_s_01e",
 			offsetPosition = {x = 0.44209290, y = -0.24322510, z = 14.16270000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -28207,7 +28207,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_palm_s_01f",
 			offsetPosition = {x = 3.73094200, y = -0.45275880, z = 24.00533000,},
-			fxName = "l_00490d72yj",   -- fake hashname for fxName hash 0x8C02CF33
+			fxName = "col_leaves_ficus",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -29924,14 +29924,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "val_vfx_smoke_helper_001",
 			offsetPosition = {x = -32.07605000, y = 2.84594700, z = 3.88362100,},
-			fxName = "l_0086c142zy",   -- fake hashname for fxName hash 0x171D74A5
+			fxName = "amb_smoke_chimney01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "val_vfx_smoke_helper_001",
 			offsetPosition = {x = 31.45398000, y = -15.75739000, z = -0.20063780,},
-			fxName = "l_0086c142zy",   -- fake hashname for fxName hash 0x171D74A5
+			fxName = "amb_smoke_chimney01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -29952,7 +29952,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "val_vfx_smoke_helper_001",
 			offsetPosition = {x = 1.69238300, y = 18.60498000, z = 3.09782400,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -29985,7 +29985,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "val_vfx_smoke_helper_002",
 			offsetPosition = {x = 20.71393000, y = -2.88537600, z = 1.21183800,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -30009,7 +30009,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "val_vfx_smoke_helper_004",
 			offsetPosition = {x = -0.01272583, y = 0.01666260, z = 0.83470150,},
-			fxName = "l_0086c142zy",   -- fake hashname for fxName hash 0x171D74A5
+			fxName = "amb_smoke_chimney01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -30059,7 +30059,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "val_vfx_smoke_helper_007",
 			offsetPosition = {x = 2.61993400, y = -2.10986300, z = 5.23742700,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -30083,7 +30083,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "val_vfx_smoke_helper_009",
 			offsetPosition = {x = 0.06127929, y = 0.20214840, z = -0.70953370,},
-			fxName = "l_0086c142zy",   -- fake hashname for fxName hash 0x171D74A5
+			fxName = "amb_smoke_chimney01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -30107,7 +30107,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "val_vfx_smoke_helper_011",
 			offsetPosition = {x = -0.47213740, y = 0.01153564, z = -0.12437440,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -33870,7 +33870,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_debrispile01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 55253,
 		},
@@ -33903,35 +33903,35 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_debrispile02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 51675,
 		},
 		{
 			entity_extension_name = "p_debrispile02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 51679,
 		},
 		{
 			entity_extension_name = "p_debrispile02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 51677,
 		},
 		{
 			entity_extension_name = "p_debrispile02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 51678,
 		},
 		{
 			entity_extension_name = "p_debrispile02x",
 			offsetPosition = {x = -0.00491333, y = -0.03929138, z = 0.00628200,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 51676,
 		},
@@ -33971,14 +33971,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_debrispile03x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 15391,
 		},
 		{
 			entity_extension_name = "p_debrispile03x",
 			offsetPosition = {x = 0.00952148, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 15392,
 		},
@@ -33997,7 +33997,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_debrispile04x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 42325,
 		},
@@ -34016,7 +34016,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_debrispile05x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 55061,
 		},
@@ -34054,21 +34054,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_debrispile07x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 31775,
 		},
 		{
 			entity_extension_name = "p_debrispile07x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 31776,
 		},
 		{
 			entity_extension_name = "p_debrispile07x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 31777,
 		},
@@ -34108,7 +34108,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_debrispile08x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 55077,
 		},
@@ -37641,7 +37641,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_poplar_aa_sim",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.35558000,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37653,7 +37653,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_poplar_ab_sim",
 			offsetPosition = {x = 0.15124510, y = -0.11108400, z = 0.49052400,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37665,7 +37665,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_poplar_ac_sim",
 			offsetPosition = {x = 0.00421143, y = -0.00439453, z = 0.71411300,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37677,7 +37677,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_poplar_ad_sim",
 			offsetPosition = {x = 0.20727540, y = -0.59777830, z = 0.80567000,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37720,7 +37720,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_birch_04",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 8.00915500,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37732,14 +37732,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_birch_04_lg",
 			offsetPosition = {x = 0.12335210, y = 0.00244141, z = 12.52597000,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "p_tree_birch_04_lg",
 			offsetPosition = {x = 0.23052980, y = -0.05554199, z = 12.50851000,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37758,7 +37758,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_willow_01",
 			offsetPosition = {x = 0.12011720, y = 0.08300782, z = 7.45367300,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37777,14 +37777,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_willow_02",
 			offsetPosition = {x = -0.00381470, y = 0.77661130, z = 5.56268300,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "p_tree_willow_02",
 			offsetPosition = {x = 0.09327698, y = 0.77661130, z = 5.56268300,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37796,7 +37796,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "rdr2_tree_gimlet",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.97191800,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -37808,7 +37808,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "rdr2_tree_riverbirch",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 5.32478100,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -38420,21 +38420,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_cangoods01x",
 			offsetPosition = {x = 0.00045824, y = 0.00076580, z = 0.06352806,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 6182,
 		},
 		{
 			entity_extension_name = "p_cangoods01x",
 			offsetPosition = {x = -0.00087500, y = -0.00017452, z = 0.06352806,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 53630,
 		},
 		{
 			entity_extension_name = "p_cangoods01x",
 			offsetPosition = {x = 0.00089073, y = 0.00000000, z = 0.06352806,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 53637,
 		},
@@ -39019,7 +39019,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_n_grocery_canister05x",
 			offsetPosition = {x = 0.01880646, y = -0.01531219, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 47236,
 		},
@@ -39199,7 +39199,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_n_grocery_cpot01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 39352,
 		},
@@ -39716,7 +39716,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_n_grocery_jug01x",
 			offsetPosition = {x = 0.01661682, y = -0.00173187, z = 0.12763200,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 56860,
 		},
@@ -39728,7 +39728,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_n_grocery_lantern01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 31504,
 		},
@@ -40305,21 +40305,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_w_tra_crate07x",
 			offsetPosition = {x = 0.00038147, y = -0.01789093, z = 0.05799301,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 3573,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_crate07x",
 			offsetPosition = {x = -0.01171875, y = -0.00588226, z = 0.05799400,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 3575,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_crate07x",
 			offsetPosition = {x = -0.01171875, y = -0.00588226, z = 0.05799299,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 3574,
 		},
@@ -40386,7 +40386,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_w_tra_cup01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = -0.00116100,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 4453,
 		},
@@ -40398,14 +40398,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_w_tra_floursack01x",
 			offsetPosition = {x = 0.00762415, y = -0.00083160, z = 0.05792800,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 53244,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_floursack01x",
 			offsetPosition = {x = 0.01997089, y = -0.00089264, z = 0.05799301,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 15405,
 		},
@@ -40476,42 +40476,42 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_w_tra_hprops01x",
 			offsetPosition = {x = -0.00475311, y = 0.01210022, z = -0.13589300,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 9583,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_hprops01x",
 			offsetPosition = {x = 0.01026154, y = -0.04926300, z = -0.17016100,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 47208,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_hprops01x",
 			offsetPosition = {x = -0.04772186, y = -0.01039886, z = -0.13708800,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 9584,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_hprops01x",
 			offsetPosition = {x = 0.00041962, y = -0.03376770, z = -0.17739400,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 47209,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_hprops01x",
 			offsetPosition = {x = -0.01134491, y = -0.00146484, z = -0.15051000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 11018,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_hprops01x",
 			offsetPosition = {x = 0.00118256, y = 0.00067139, z = -0.15064800,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 11019,
 		},
@@ -40608,14 +40608,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_w_tra_letterbundle01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 8265,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_letterbundle01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 13409,
 		},
@@ -40665,14 +40665,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_w_tra_sack02x",
 			offsetPosition = {x = 0.00170898, y = -0.00575256, z = 0.16900600,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 54159,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_sack02x",
 			offsetPosition = {x = 0.00769043, y = -0.00907898, z = 0.16887200,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 54158,
 		},
@@ -40828,14 +40828,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_w_tra_washtub01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 52378,
 		},
 		{
 			entity_extension_name = "p_grp_w_tra_washtub01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 52379,
 		},
@@ -42310,7 +42310,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_int_windowdisplay01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 9938,
 		},
@@ -42353,14 +42353,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_lagrasprops01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 24671,
 		},
 		{
 			entity_extension_name = "p_lagrasprops01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 24672,
 		},
@@ -42410,7 +42410,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_peagrouplrg",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -42661,42 +42661,42 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_rhodesgroup03x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29607,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup03x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29608,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup03x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29609,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup03x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29610,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup03x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29611,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup03x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29682,
 		},
@@ -42841,14 +42841,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_rhodesgroup04x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 58877,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup04x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 58878,
 		},
@@ -42924,49 +42924,49 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_rhodesgroup08x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 62788,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup08x",
 			offsetPosition = {x = 0.00000000, y = 0.01623535, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 62789,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup08x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 62790,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup08x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 62791,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup08x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 62792,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup08x",
 			offsetPosition = {x = -0.01733398, y = 0.00244141, z = 0.00354004,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 62793,
 		},
 		{
 			entity_extension_name = "p_rhodesgroup08x",
 			offsetPosition = {x = -0.01000977, y = -0.00066376, z = 0.00621009,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 62794,
 		},
@@ -43363,7 +43363,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_stableprops02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 64907,
 		},
@@ -43679,70 +43679,70 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = 0.11206060, y = 0.02734375, z = 0.18985000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = 0.05444336, y = 0.15991210, z = 0.06352999,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = 0.11572270, y = 0.01672363, z = 0.06352999,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = 0.06225586, y = 0.14697270, z = 0.19072700,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = -0.11523440, y = -0.01855469, z = 0.06459000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = -0.00170898, y = 0.00122070, z = 0.19072700,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = -0.11499020, y = -0.01843262, z = 0.19046000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = -0.09252930, y = 0.09313965, z = 0.19072700,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = -0.09228516, y = 0.09191990, z = 0.06352999,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
 		{
 			entity_extension_name = "p_sto_can01x",
 			offsetPosition = {x = -0.00067139, y = 0.00021744, z = 0.06352999,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41594,
 		},
@@ -43824,7 +43824,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sto_can03x",
 			offsetPosition = {x = -0.00067139, y = 0.00021744, z = 0.06352999,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 41370,
 		},
@@ -43968,7 +43968,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sto_gardenset01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -44041,7 +44041,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sto_goods04x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.05224600,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 52611,
 		},
@@ -44053,7 +44053,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sto_goods05x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.05224598,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 54409,
 		},
@@ -44858,7 +44858,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sto_tinstack05x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 18211,
 		},
@@ -44877,7 +44877,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sto_tinstack06x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 18195,
 		},
@@ -45028,7 +45028,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_strawbgroup02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 6551,
 		},
@@ -45347,7 +45347,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tin_salve01x_group01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 53698,
 		},
@@ -45600,7 +45600,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_canapricots01x_group01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 56282,
 		},
@@ -45612,7 +45612,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_cancorn01x_group01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 40828,
 		},
@@ -45624,7 +45624,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_cancorn01x_group02",
 			offsetPosition = {x = 0.00997162, y = 0.00114059, z = 0.10903200,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 4958,
 		},
@@ -45636,7 +45636,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_cankidney01x_group01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 64560,
 		},
@@ -45648,7 +45648,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_canpeas01x_group01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 43738,
 		},
@@ -45667,7 +45667,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_canpeas01xgroup",
 			offsetPosition = {x = 0.00000000, y = 0.00024414, z = -0.02759500,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 57992,
 		},
@@ -45788,7 +45788,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_cornedbeef01x_group01",
 			offsetPosition = {x = -0.05297804, y = -0.07104492, z = 0.13078300,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 19459,
 		},
@@ -45807,7 +45807,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_cornedbeef01x_group02",
 			offsetPosition = {x = -0.12426520, y = -0.03716278, z = 0.13453000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 48756,
 		},
@@ -45826,7 +45826,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_crackers01x_group01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 43009,
 		},
@@ -45850,7 +45850,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_crackersgroup",
 			offsetPosition = {x = -0.00274658, y = -0.04006576, z = -0.00620500,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 23681,
 		},
@@ -45874,35 +45874,35 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_crickettin01group",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 44120,
 		},
 		{
 			entity_extension_name = "s_crickettin01group",
 			offsetPosition = {x = -0.01000977, y = -0.01116943, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 44121,
 		},
 		{
 			entity_extension_name = "s_crickettin01group",
 			offsetPosition = {x = -0.01000214, y = -0.00078201, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 44122,
 		},
 		{
 			entity_extension_name = "s_crickettin01group",
 			offsetPosition = {x = 0.00102234, y = -0.00394058, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 44123,
 		},
 		{
 			entity_extension_name = "s_crickettin01group",
 			offsetPosition = {x = 0.02540588, y = 0.01917648, z = 0.03388701,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 44119,
 		},
@@ -46021,14 +46021,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_shavingsoap1x_group01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 49325,
 		},
 		{
 			entity_extension_name = "s_shavingsoap1x_group01",
 			offsetPosition = {x = -0.04017830, y = 0.00000000, z = -0.00134300,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 49326,
 		},
@@ -46040,14 +46040,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_shavingsoap1x_group02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 40972,
 		},
 		{
 			entity_extension_name = "s_shavingsoap1x_group02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 40971,
 		},
@@ -47473,7 +47473,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "j_07p_vfx_helper_001",
 			offsetPosition = {x = 127.52140000, y = -10.86255000, z = 13.19995000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -47590,7 +47590,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "j_07p_vfx_helper_002",
 			offsetPosition = {x = 106.51450000, y = -10.86255000, z = 18.38834000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -47756,14 +47756,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "j_07p_vfx_helper_003",
 			offsetPosition = {x = 8.14392100, y = 23.46594000, z = 1.31259200,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "j_07p_vfx_helper_003",
 			offsetPosition = {x = -6.68737800, y = 174.06520000, z = 59.52008000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -47817,7 +47817,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_angel_oak",
 			offsetPosition = {x = 1.76702900, y = 1.00311300, z = 13.76292000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47843,7 +47843,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_blue_oak_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 10.35052000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47869,7 +47869,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_cottonwood_01",
 			offsetPosition = {x = 1.55639700, y = 0.00000000, z = 10.77618000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47888,7 +47888,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_cottonwood_02",
 			offsetPosition = {x = 0.05706787, y = -0.10253910, z = 8.47541600,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47907,7 +47907,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_cottonwood_03",
 			offsetPosition = {x = 0.32470700, y = 0.06738281, z = 7.79830300,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47926,7 +47926,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_cottonwood_04",
 			offsetPosition = {x = -0.01965332, y = -0.49511720, z = 10.45332000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47945,7 +47945,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_engoak_01",
 			offsetPosition = {x = -0.48144530, y = 0.51531980, z = 7.46584300,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47964,7 +47964,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_engoak_01_lg",
 			offsetPosition = {x = -0.18273930, y = 0.10876460, z = 10.69074000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -47983,7 +47983,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_engoak_02",
 			offsetPosition = {x = 0.30712890, y = -0.02612305, z = 6.14261400,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48009,7 +48009,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_engoak_moss_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.24023400,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48028,7 +48028,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_engoak_nbx_01",
 			offsetPosition = {x = 0.30712890, y = -0.02600098, z = 6.14261400,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48089,7 +48089,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_hangingtree_moss",
 			offsetPosition = {x = 1.92010500, y = -0.55493160, z = 13.86425000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48122,7 +48122,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_hangingtreeoak01",
 			offsetPosition = {x = 1.92010500, y = -0.07080078, z = 13.86425000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48141,7 +48141,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_jacada_01",
 			offsetPosition = {x = 0.00000000, y = 0.11230470, z = 7.39542700,},
-			fxName = "l_006b711bvw",   -- fake hashname for fxName hash 0xDA27D29C
+			fxName = "col_leaves_birch",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48167,7 +48167,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_liveoak_01",
 			offsetPosition = {x = -0.75793460, y = 1.58837900, z = 9.91898700,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48207,7 +48207,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_liveoak_moss_01",
 			offsetPosition = {x = -0.48107910, y = 0.72473150, z = 9.91898700,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48226,7 +48226,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_oak_01",
 			offsetPosition = {x = -0.04229736, y = -0.20684820, z = 13.36902000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48273,7 +48273,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_oak_braith_03",
 			offsetPosition = {x = 2.96771200, y = -0.22570800, z = 15.96774000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48292,7 +48292,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_poor_joe_oak",
 			offsetPosition = {x = 0.00000000, y = 0.71411140, z = 11.57596000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48311,7 +48311,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_white_oak_01",
 			offsetPosition = {x = 0.09582519, y = 0.42333980, z = 8.89867900,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48330,7 +48330,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_white_oak_01_ch",
 			offsetPosition = {x = 0.09582519, y = 0.42333980, z = 8.89867900,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48349,7 +48349,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_white_oak_02",
 			offsetPosition = {x = 0.18798830, y = -0.02197266, z = 8.72907400,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48361,7 +48361,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "rdr2_tree_beech",
 			offsetPosition = {x = 0.54522710, y = 0.52380370, z = 6.97753300,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48373,7 +48373,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "rdr2_tree_brokentree",
 			offsetPosition = {x = 1.10858200, y = 0.00000000, z = 9.91993200,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48385,7 +48385,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "rdr2_tree_sycamore",
 			offsetPosition = {x = 0.52011110, y = -0.40795900, z = 11.83545000,},
-			fxName = "l_0034978brf",   -- fake hashname for fxName hash 0x74A2C902
+			fxName = "col_leaves_oak",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -48488,7 +48488,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "new_frn_rds_03a",
 			offsetPosition = {x = -2.28906200, y = -4.43042000, z = 0.55811690,},
-			fxName = "l_000f60d6sr",   -- fake hashname for fxName hash 0x6648F6D8
+			fxName = "amb_wind_litter_directed",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -49293,14 +49293,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_apple_01",
 			offsetPosition = {x = -0.13018800, y = 0.31398770, z = 2.22098300,},
-			fxName = "l_001f6737sk",   -- fake hashname for fxName hash amb_falling_leaves_birch
+			fxName = "amb_falling_leaves_birch",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "p_tree_apple_01",
 			offsetPosition = {x = -0.13018800, y = 0.31398770, z = 2.62875200,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -49326,7 +49326,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_hickory_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.60742300,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -49345,7 +49345,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_hickory_02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.15100100,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -49357,14 +49357,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_orange_01",
 			offsetPosition = {x = 0.26293950, y = -0.01470947, z = 2.19645300,},
-			fxName = "l_001f6737sk",   -- fake hashname for fxName hash amb_falling_leaves_birch
+			fxName = "amb_falling_leaves_birch",
 			fxType = 0,
 			boneTag = 46578,
 		},
 		{
 			entity_extension_name = "p_tree_orange_01",
 			offsetPosition = {x = 0.26293950, y = -0.01470947, z = 2.32727900,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 46578,
 		},
@@ -50206,7 +50206,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_plantpotnbx08x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00e59f3fay",   -- fake hashname for fxName hash 0xE38A3B72
+			fxName = "col_leaves",
 			fxType = 1,
 			boneTag = 28795,
 		},
@@ -52916,21 +52916,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_veh_pg_re_wagonlift1",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 53202,
 		},
 		{
 			entity_extension_name = "p_veh_pg_re_wagonlift1",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 53203,
 		},
 		{
 			entity_extension_name = "p_veh_pg_re_wagonlift1",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 53204,
 		},
@@ -54269,21 +54269,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_veh_rowboat02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 45767,
 		},
 		{
 			entity_extension_name = "p_veh_rowboat02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 45766,
 		},
 		{
 			entity_extension_name = "p_veh_rowboat02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 45763,
 		},
@@ -54337,28 +54337,28 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_veh_rowboatswamp01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34727,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34725,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34724,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34723,
 		},
@@ -54405,21 +54405,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_veh_rowboatswamp02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 5995,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 5996,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 5999,
 		},
@@ -58146,7 +58146,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_kerosenecan02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.02832000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -65878,7 +65878,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_maple_aa_sim",
 			offsetPosition = {x = -0.00942993, y = -0.73712160, z = 2.70457500,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -65890,7 +65890,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_maple_ab_sim",
 			offsetPosition = {x = 0.00000000, y = -0.78149410, z = 4.08292800,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -65902,7 +65902,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_maple_ac_sim",
 			offsetPosition = {x = 0.03350830, y = -0.12786860, z = 3.18731400,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -65914,7 +65914,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_maple_ad_sim",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 2.52953300,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -65926,7 +65926,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_maple_ba_sim",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 1.61763400,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -65938,7 +65938,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_maple_bb_sim",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 1.12731500,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -65950,7 +65950,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sap_maple_bc_sim",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 1.61616300,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -65976,7 +65976,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_02",
 			offsetPosition = {x = 0.27844240, y = -0.06298828, z = 3.87439000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66009,7 +66009,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_03",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 6.28022500,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66042,7 +66042,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_03_lg",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 13.39759000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66082,7 +66082,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_03_lg_m",
 			offsetPosition = {x = 0.12500000, y = -0.01336670, z = 13.39759000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66122,7 +66122,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_03_md",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 8.61554600,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66155,7 +66155,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_03_md_bv",
 			offsetPosition = {x = 0.03601074, y = 0.22338870, z = 8.49544100,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66181,7 +66181,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_04_md",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 10.18619000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66214,7 +66214,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_04_md_m",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 10.40007000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66233,7 +66233,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_05_lg",
 			offsetPosition = {x = -0.43072510, y = -0.25378420, z = 14.12693000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66252,7 +66252,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_05_lg_ch",
 			offsetPosition = {x = -0.43072510, y = -0.25378420, z = 14.12693000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66271,7 +66271,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_05_lg_ch2",
 			offsetPosition = {x = -0.43072510, y = -0.25378420, z = 14.12693000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66297,7 +66297,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_05_lg_m",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 14.35763000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66316,7 +66316,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_bent_01",
 			offsetPosition = {x = -1.86645500, y = 0.00000000, z = 13.58600000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66335,7 +66335,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_bent_02",
 			offsetPosition = {x = -2.09301800, y = 0.23626710, z = 12.92817000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66354,7 +66354,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_bent_03",
 			offsetPosition = {x = -1.39679000, y = -0.08288574, z = 12.66357000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66366,7 +66366,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_s_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 1.21909200,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66378,7 +66378,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_s_02",
 			offsetPosition = {x = 0.21722410, y = 0.01184082, z = 1.92068600,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66390,7 +66390,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_s_03",
 			offsetPosition = {x = -0.27905270, y = -0.16064450, z = 2.14429100,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66402,7 +66402,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_maple_s_04",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 2.51501500,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66421,7 +66421,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_mapleroot_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.69570600,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66447,7 +66447,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_mapleroot_02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.76791700,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66466,7 +66466,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_riv_maple_01",
 			offsetPosition = {x = 4.36407500, y = -0.00659180, z = 9.73774800,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -66485,7 +66485,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_riv_maple_04",
 			offsetPosition = {x = 7.04156500, y = 0.00000000, z = 12.42348000,},
-			fxName = "l_002046f3gv",   -- fake hashname for fxName hash 0x3079C463
+			fxName = "col_leaves_maple",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -75078,7 +75078,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_fireplacetools01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 43351,
 		},
@@ -75212,7 +75212,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_incenseburn01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -75377,7 +75377,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_pedestalstand01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -78377,7 +78377,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "new_exotic_leaves",
 			offsetPosition = {x = -0.02232800, y = 3.32371800, z = 1.82444000,},
-			fxName = "l_001e068btg",   -- fake hashname for fxName hash amb_insect_butterflys
+			fxName = "amb_insect_butterflys",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -78485,7 +78485,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_bugkiller01x",
 			offsetPosition = {x = 0.00000000, y = -0.21032700, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -78564,7 +78564,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_gardentool01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -78741,7 +78741,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_handpress01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -78777,7 +78777,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_hoofnippers01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 6512,
 		},
@@ -79016,7 +79016,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_sheepsheers01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 50033,
 		},
@@ -82734,7 +82734,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_gunsmithboxes01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34298,
 		},
@@ -83147,7 +83147,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_oilcanset02x",
 			offsetPosition = {x = -0.04623413, y = -0.01969600, z = -0.12857500,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 15755,
 		},
@@ -83166,7 +83166,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_oillampset01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 57292,
 		},
@@ -83223,7 +83223,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "eme_sal_shell",
 			offsetPosition = {x = -1.92749000, y = -3.28338600, z = -2.80325300,},
-			fxName = "l_002dc237ru",   -- fake hashname for fxName hash 0xE0563A7E
+			fxName = "amb_wind_dust",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -83378,7 +83378,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "cor_facta_vfx_helper",
 			offsetPosition = {x = 28.87137000, y = -18.99097000, z = -5.83398500,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -88738,7 +88738,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_bottle04x_sal_sd",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 38850,
 		},
@@ -90826,35 +90826,35 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "bra_tre_int_shell",
 			offsetPosition = {x = 0.27416990, y = -1.96484400, z = -0.54035950,},
-			fxName = "l_002dc237ru",   -- fake hashname for fxName hash 0xE0563A7E
+			fxName = "amb_wind_dust",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "bra_tre_int_shell",
 			offsetPosition = {x = -2.39526400, y = 0.28466800, z = -0.87703710,},
-			fxName = "l_002dc237ru",   -- fake hashname for fxName hash 0xE0563A7E
+			fxName = "amb_wind_dust",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "bra_tre_int_shell",
 			offsetPosition = {x = -2.20434600, y = 1.00048800, z = -0.56938170,},
-			fxName = "l_002dc237ru",   -- fake hashname for fxName hash 0xE0563A7E
+			fxName = "amb_wind_dust",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "bra_tre_int_shell",
 			offsetPosition = {x = 0.70239260, y = 2.17236300, z = -0.73549650,},
-			fxName = "l_002dc237ru",   -- fake hashname for fxName hash 0xE0563A7E
+			fxName = "amb_wind_dust",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "bra_tre_int_shell",
 			offsetPosition = {x = 0.42749020, y = 0.03027344, z = 0.79741670,},
-			fxName = "l_002dc237ru",   -- fake hashname for fxName hash 0xE0563A7E
+			fxName = "amb_wind_dust",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -91275,7 +91275,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.81005600,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91301,7 +91301,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 16.60622000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91332,7 +91332,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_04",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 2.41379500,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 16527,
 		},
@@ -91358,7 +91358,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_05",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 7.66413700,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91384,7 +91384,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_snow_01",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.97422800,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91410,7 +91410,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_snow_01a",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.28999300,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91443,7 +91443,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_snow_02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 8.47581800,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91693,7 +91693,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_douglasfir_snow_05",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 6.97197200,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91787,7 +91787,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_01",
 			offsetPosition = {x = -0.23718260, y = 0.15808100, z = 24.28243000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91813,7 +91813,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_02",
 			offsetPosition = {x = -0.63098150, y = -0.13073730, z = 18.13512000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91825,7 +91825,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_02_bv",
 			offsetPosition = {x = -0.78466800, y = 0.17553710, z = 17.33249000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91851,7 +91851,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_03",
 			offsetPosition = {x = 0.12268070, y = 0.34912110, z = 16.85311000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91877,7 +91877,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_04",
 			offsetPosition = {x = -0.23645020, y = -0.08349610, z = 17.03593000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91896,7 +91896,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_05",
 			offsetPosition = {x = -0.14202880, y = 0.05029297, z = 24.00155000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91915,7 +91915,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_06",
 			offsetPosition = {x = 0.25720210, y = 0.44042970, z = 21.24516000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91934,7 +91934,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_07",
 			offsetPosition = {x = 0.18487550, y = 0.06030274, z = 20.52559000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91953,7 +91953,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_07a",
 			offsetPosition = {x = 0.11779790, y = 0.22290040, z = 20.07054000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -91972,14 +91972,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_lodgepole_roots_01",
 			offsetPosition = {x = 0.12988280, y = 0.30657960, z = 15.46789000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "p_tree_lodgepole_roots_01",
 			offsetPosition = {x = 0.12988280, y = 0.30657960, z = 28.11080000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92152,7 +92152,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_longleafpine_01",
 			offsetPosition = {x = 0.25585940, y = 0.06103515, z = 14.89502000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92178,7 +92178,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_longleafpine_02",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 11.31029000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92204,7 +92204,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_longleafpine_03",
 			offsetPosition = {x = -0.13500980, y = 0.44274900, z = 15.99038000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92223,7 +92223,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_longleafpine_04",
 			offsetPosition = {x = -0.02319336, y = 0.05517578, z = 14.31034000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92242,7 +92242,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_01",
 			offsetPosition = {x = -0.36083990, y = -0.26977540, z = 10.64514000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92268,14 +92268,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_02",
 			offsetPosition = {x = 0.18884280, y = 0.28784180, z = 20.66171000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_02",
 			offsetPosition = {x = 0.18884280, y = 0.28784180, z = 9.49125500,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92294,7 +92294,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_03",
 			offsetPosition = {x = -0.20361330, y = -0.08862305, z = 13.89471000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92313,7 +92313,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_04",
 			offsetPosition = {x = -0.42944340, y = -0.18933110, z = 16.34499000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92332,7 +92332,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_05",
 			offsetPosition = {x = -0.09094238, y = -0.00146484, z = 12.31479000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92351,7 +92351,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_06",
 			offsetPosition = {x = -0.11938480, y = -0.20983890, z = 6.66552400,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92370,7 +92370,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_pine_ponderosa_07",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 2.14508400,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92389,7 +92389,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_01",
 			offsetPosition = {x = 0.25585940, y = 0.00384521, z = 19.52978000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92408,7 +92408,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_02",
 			offsetPosition = {x = -0.62182620, y = -0.18847660, z = 24.00362000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92434,14 +92434,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_03",
 			offsetPosition = {x = -0.28625490, y = -0.47949220, z = 23.33856000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "p_tree_whitepine_03",
 			offsetPosition = {x = -0.28625490, y = -0.47949220, z = 11.46526000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92460,7 +92460,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_04",
 			offsetPosition = {x = -1.29223600, y = 0.70263670, z = 18.28851000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92479,7 +92479,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_05",
 			offsetPosition = {x = 0.02368164, y = -0.54846190, z = 16.30416000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92498,7 +92498,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_07",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 18.96446000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92517,7 +92517,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_08",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.62989700,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92536,7 +92536,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_09",
 			offsetPosition = {x = -0.04101563, y = -0.10229490, z = 14.74513000,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92555,7 +92555,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tree_whitepine_10",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 9.02225700,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -92567,7 +92567,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "rdr2_tree_utahjuniper",
 			offsetPosition = {x = 0.00061035, y = 0.10321050, z = 3.65887400,},
-			fxName = "l_0050756bsb",   -- fake hashname for fxName hash 0x9F5E8ECC
+			fxName = "col_leaves_pine",
 			fxType = 1,
 			boneTag = 0,
 		},
@@ -97805,7 +97805,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "cor_factb_details01",
 			offsetPosition = {x = -5.44527100, y = -0.41921100, z = -3.19089500,},
-			fxName = "l_00572b23cl",   -- fake hashname for fxName hash 0x4B158981
+			fxName = "amb_machine_exhaust_thin",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -98637,21 +98637,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_rowboat_base02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 45767,
 		},
 		{
 			entity_extension_name = "p_rowboat_base02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 45766,
 		},
 		{
 			entity_extension_name = "p_rowboat_base02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 45763,
 		},
@@ -98698,28 +98698,28 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_veh_rowboatswamp_base01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34727,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp_base01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34725,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp_base01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34724,
 		},
 		{
 			entity_extension_name = "p_veh_rowboatswamp_base01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 34723,
 		},
@@ -99173,14 +99173,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_02",
 			offsetPosition = {x = -9.22241200, y = -44.53515000, z = -12.68747000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_02",
 			offsetPosition = {x = -27.87451000, y = 22.37842000, z = -31.91284000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -99192,21 +99192,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_03",
 			offsetPosition = {x = -136.52140000, y = -8.83447300, z = 0.90252680,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_03",
 			offsetPosition = {x = 4.13171400, y = -72.96826000, z = 15.89825000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_03",
 			offsetPosition = {x = 33.95276000, y = 74.81006000, z = 1.09564200,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -99218,21 +99218,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_04",
 			offsetPosition = {x = -16.55762000, y = -14.75293000, z = 15.22449000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_04",
 			offsetPosition = {x = -137.95860000, y = -62.42187000, z = 18.53638000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_04",
 			offsetPosition = {x = -137.95860000, y = 57.77686000, z = 13.45184000,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -99244,7 +99244,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "i_08_p_vfx_vfx_helper_05",
 			offsetPosition = {x = 19.11401000, y = 21.34619000, z = 1.09564200,},
-			fxName = "l_0121dfabnm",   -- fake hashname for fxName hash amb_mountain_cloud
+			fxName = "amb_mountain_cloud",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -102516,21 +102516,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_deskstand01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 43449,
 		},
 		{
 			entity_extension_name = "p_deskstand01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 22492,
 		},
 		{
 			entity_extension_name = "p_deskstand01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 42275,
 		},
@@ -104986,7 +104986,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_bakingsoda01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.05224601,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -105768,7 +105768,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_can01x",
 			offsetPosition = {x = -0.00067139, y = 0.00022125, z = 0.06352999,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -105780,7 +105780,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_can02x",
 			offsetPosition = {x = 0.00059891, y = 0.00021744, z = 0.06353100,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -105799,7 +105799,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_can03x",
 			offsetPosition = {x = 0.00060272, y = 0.00021744, z = 0.06332399,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -105835,7 +105835,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_can06x",
 			offsetPosition = {x = 0.00205994, y = 0.00016403, z = 0.05542600,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -112773,7 +112773,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_veh_gensm01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 65448,
 		},
@@ -112799,7 +112799,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_veh_gensm02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.03677200,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 26051,
 		},
@@ -119780,7 +119780,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_teatraycombo01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 8286,
 		},
@@ -119792,7 +119792,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_teatraycombo02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 8270,
 		},
@@ -119861,7 +119861,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "vfx_butterflies",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 1.80000000,},
-			fxName = "l_001e068btg",   -- fake hashname for fxName hash amb_insect_butterflys
+			fxName = "amb_insect_butterflys",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -119993,7 +119993,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "vfx_moths",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 1.40000000,},
-			fxName = "l_005c958cay",   -- fake hashname for fxName hash amb_insect_moths
+			fxName = "amb_insect_moths",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -120750,7 +120750,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tobaccotin03x",
 			offsetPosition = {x = -0.00555038, y = -0.00225500, z = 0.05600200,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -120951,7 +120951,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_biscuits02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -121474,7 +121474,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_meathooks02x",
 			offsetPosition = {x = -0.00545311, y = 0.00058746, z = -0.58350100,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 59228,
 		},
@@ -121505,7 +121505,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_moneycoinchanger01x",
 			offsetPosition = {x = 0.00000000, y = 0.08914900, z = 0.04229500,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -121784,7 +121784,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_package02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.01311400,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -122211,7 +122211,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tin_powder01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -122235,7 +122235,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_tin_tea01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 0,
 		},
@@ -122777,7 +122777,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_gamble_books02x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 6055,
 		},
@@ -122937,7 +122937,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_gamble_jarcoffee01x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 19958,
 		},
@@ -122956,7 +122956,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_group_gamble_jug01x",
 			offsetPosition = {x = 0.01755905, y = -0.00119019, z = 0.00204500,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 51149,
 		},
@@ -123358,7 +123358,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_a_tstation_package07x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 27843,
 		},
@@ -123509,7 +123509,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_grp_botphotosd_03x",
 			offsetPosition = {x = -0.22838200, y = -0.00504303, z = -0.02847900,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 20779,
 		},
@@ -123956,14 +123956,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_shadyprops05x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 10698,
 		},
 		{
 			entity_extension_name = "p_shadyprops05x",
 			offsetPosition = {x = 0.00000000, y = 0.00000000, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 10697,
 		},
@@ -126508,7 +126508,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "s_disc_ghosttrain",
 			offsetPosition = {x = -0.07970810, y = 5.50219700, z = 0.37463400,},
-			fxName = "l_003a4603hv",   -- fake hashname for fxName hash amb_ghost_train
+			fxName = "amb_ghost_train",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -136388,49 +136388,49 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "arm_05_generalbuilding08x",
 			offsetPosition = {x = -2.28222700, y = -2.17260700, z = 4.93150500,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "arm_05_generalbuilding08x",
 			offsetPosition = {x = -3.41503900, y = 1.38501000, z = 3.62249600,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "arm_05_generalbuilding08x",
 			offsetPosition = {x = 4.71289100, y = -0.90979010, z = 3.64676100,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "arm_05_generalbuilding08x",
 			offsetPosition = {x = 1.21435500, y = -2.15405300, z = 2.57284700,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "arm_05_generalbuilding08x",
 			offsetPosition = {x = -4.38964800, y = 2.52539100, z = 5.19877200,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "arm_05_generalbuilding08x",
 			offsetPosition = {x = -2.48730500, y = 2.88635200, z = 4.74447100,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "arm_05_generalbuilding08x",
 			offsetPosition = {x = 0.23339840, y = 2.86047400, z = 6.13932600,},
-			fxName = "l_00003444ts",   -- fake hashname for fxName hash 0xE55FE1C6
+			fxName = "amb_smoke_pipe_spread01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -137714,14 +137714,14 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_doc_botset13x",
 			offsetPosition = {x = -0.00830460, y = 0.01176500, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29913,
 		},
 		{
 			entity_extension_name = "p_doc_botset13x",
 			offsetPosition = {x = -0.00455856, y = 0.01176500, z = 0.00000000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 29916,
 		},
@@ -138484,21 +138484,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_docgroup06x",
 			offsetPosition = {x = -1.00204500, y = -0.01708889, z = 0.27773000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 14163,
 		},
 		{
 			entity_extension_name = "p_docgroup06x",
 			offsetPosition = {x = 0.00013351, y = -0.01706982, z = -0.10743000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 14188,
 		},
 		{
 			entity_extension_name = "p_docgroup06x",
 			offsetPosition = {x = -0.01396942, y = 0.00394011, z = -0.10743000,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 14187,
 		},
@@ -138749,21 +138749,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "p_docgroup10x",
 			offsetPosition = {x = -0.01977539, y = 0.01196337, z = 0.03704800,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 11876,
 		},
 		{
 			entity_extension_name = "p_docgroup10x",
 			offsetPosition = {x = 0.01516724, y = -0.02079773, z = 0.07019800,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 11872,
 		},
 		{
 			entity_extension_name = "p_docgroup10x",
 			offsetPosition = {x = -0.02609253, y = -0.01029873, z = -0.00826299,},
-			fxName = "l_00600942ed",   -- fake hashname for fxName hash 0x5C0C7D00
+			fxName = "dst_metal_canister",
 			fxType = 4,
 			boneTag = 11871,
 		},
@@ -140908,7 +140908,7 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "a_water_01_vfx_dak_wf_01",
 			offsetPosition = {x = -9.52803000, y = 5.67627000, z = 17.24698000,},
-			fxName = "l_002c8429an",   -- fake hashname for fxName hash 0x92BEF240
+			fxName = "amb_wf_dak_gp_02",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -140969,42 +140969,42 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "a_water_01_vfx_dk_helper_001",
 			offsetPosition = {x = 5.47045900, y = -0.89892580, z = 0.24451450,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_dk_helper_001",
 			offsetPosition = {x = 5.72876000, y = -2.29248100, z = 0.24451450,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_dk_helper_001",
 			offsetPosition = {x = 6.09948700, y = -3.34323100, z = 0.24451450,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_dk_helper_001",
 			offsetPosition = {x = 7.25537100, y = -4.35125700, z = 0.24451450,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_dk_helper_001",
 			offsetPosition = {x = 8.60534700, y = -5.41812100, z = 0.24451450,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_dk_helper_001",
 			offsetPosition = {x = 8.39941400, y = -4.51254300, z = 1.29761500,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -142419,35 +142419,35 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "a_water_01_vfx_lmr_01",
 			offsetPosition = {x = -10.26538000, y = -12.82471000, z = -1.92340100,},
-			fxName = "l_002c8429am",   -- fake hashname for fxName hash 0xA9701FA6
+			fxName = "amb_wf_dak_gp_01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_lmr_01",
 			offsetPosition = {x = -6.81152300, y = -4.27661100, z = -1.42974900,},
-			fxName = "l_002c8429am",   -- fake hashname for fxName hash 0xA9701FA6
+			fxName = "amb_wf_dak_gp_01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_lmr_01",
 			offsetPosition = {x = 3.38501000, y = -0.07568359, z = -1.24432400,},
-			fxName = "l_002c8429am",   -- fake hashname for fxName hash 0xA9701FA6
+			fxName = "amb_wf_dak_gp_01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_lmr_01",
 			offsetPosition = {x = -0.40429690, y = -0.72253420, z = -1.04205300,},
-			fxName = "l_002c8429am",   -- fake hashname for fxName hash 0xA9701FA6
+			fxName = "amb_wf_dak_gp_01",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_lmr_01",
 			offsetPosition = {x = -9.50463900, y = -8.73596200, z = -1.35699500,},
-			fxName = "l_002c8429am",   -- fake hashname for fxName hash 0xA9701FA6
+			fxName = "amb_wf_dak_gp_01",
 			fxType = 0,
 			boneTag = 0,
 		},
@@ -143198,21 +143198,21 @@ local entity_extensions__particleEffect = {
 		{
 			entity_extension_name = "a_water_01_vfx_rnk_004",
 			offsetPosition = {x = -3.13916000, y = -30.59717000, z = 1.48342900,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_rnk_004",
 			offsetPosition = {x = -1.62255900, y = -30.69952000, z = 1.48342900,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},
 		{
 			entity_extension_name = "a_water_01_vfx_rnk_004",
 			offsetPosition = {x = -0.21704100, y = -30.84943000, z = 1.48342900,},
-			fxName = "l_00938a84ug",   -- fake hashname for fxName hash amb_wf_close
+			fxName = "amb_wf_close",
 			fxType = 0,
 			boneTag = 0,
 		},

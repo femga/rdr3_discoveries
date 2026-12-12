@@ -18,7 +18,7 @@ end)
 
 <h3>Texture dictionary hashname (hash):</h3>
 
-<h2>l_016e22bcpp (0x7709A245)  (*<em>this is fake name but with the same hash and works as well</em>)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_hud/0x7709A245.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_hud/0x7709A245.zip">without bg</a>]</h4>
+<h2>toast_camp_requests (0x7709A245)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_hud/0x7709A245.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_hud/0x7709A245.zip">without bg</a>]</h4>
 
 Texture hashname | Texture hash | Texture example | Download image with<br> or without background
 ------------ | ---------------- | --------------- | -----------
