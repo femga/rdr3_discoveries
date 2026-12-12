@@ -33,7 +33,7 @@ ability_cards_icon_defence | 0x4AABF6FC | ![ability_cards_icon_defence](https://
 ability_cards_icon_recovery | 0xB87764AF | ![ability_cards_icon_recovery](https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0x1612AF72/ability_cards_icon_recovery.png) | [with bg](https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0x1612AF72/ability_cards_icon_recovery.png) / [without bg](https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0x1612AF72/ability_cards_icon_recovery.png)
  |  |
 
-<h2>l_00cda675ab (0x9C8BBB26)  (*<em>this is fake name but with the same hash and works as well</em>)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0x9C8BBB26.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0x9C8BBB26.zip">without bg</a>]</h4>
+<h2>TOAST_AWARDS_SET_S (0x9C8BBB26)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0x9C8BBB26.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0x9C8BBB26.zip">without bg</a>]</h4>
 
 Texture hashname | Texture hash | Texture example | Download image with<br> or without background
 ------------ | ---------------- | --------------- | -----------
@@ -58,7 +58,7 @@ awards_set_s_009 | 0xDE92C4BB | ![awards_set_s_009](https://femga.com:8080/image
 awards_set_s_010 | 0x79537B3A | ![awards_set_s_010](https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0x9C8BBB26/awards_set_s_010.png) | [with bg](https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0x9C8BBB26/awards_set_s_010.png) / [without bg](https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0x9C8BBB26/awards_set_s_010.png)
  |  |
 
-<h2>l_009399a8ze (0xE7611E61)  (*<em>this is fake name but with the same hash and works as well</em>)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0xE7611E61.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0xE7611E61.zip">without bg</a>]</h4>
+<h2>swatches_stable_mp (0xE7611E61)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0xE7611E61.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0xE7611E61.zip">without bg</a>]</h4>
 
 Texture hashname | Texture hash | Texture example | Download image with<br> or without background
 ------------ | ---------------- | --------------- | -----------
@@ -125,7 +125,7 @@ coach_bounty_hunter_livery_010_tint_003 | 0x71BCDEA5 | ![coach_bounty_hunter_liv
 coach_bounty_hunter_livery_010_tint_004 | 0x7F6E7A08 | ![coach_bounty_hunter_livery_010_tint_004](https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0xE7611E61/coach_bounty_hunter_livery_010_tint_004.png) | [with bg](https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0xE7611E61/coach_bounty_hunter_livery_010_tint_004.png) / [without bg](https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0xE7611E61/coach_bounty_hunter_livery_010_tint_004.png)
  |  |
 
-<h2>l_0055de9eni (0xE8E32ECB)  (*<em>this is fake name but with the same hash and works as well</em>)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0xE8E32ECB.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0xE8E32ECB.zip">without bg</a>]</h4>
+<h2>animal_map_dynamic (0xE8E32ECB)</h2><h4>[download full pack <a href="https://femga.com:8080/images/samples/ui_textures/ui_textures_mp/0xE8E32ECB.zip">with bg</a> / <a href="https://femga.com:8080/images/samples/ui_textures_no_bg/ui_textures_mp/0xE8E32ECB.zip">without bg</a>]</h4>
 
 Texture hashname | Texture hash | Texture example | Download image with<br> or without background
 ------------ | ---------------- | --------------- | -----------
