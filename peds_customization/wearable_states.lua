@@ -19,13 +19,13 @@
 local WEARABLE_STATES <const> = {
 
   male_mp = {
-    [0x00215112] = {
+    [`CLOTHING_M_R3_O3_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x00748171] = {
+    [`CLOTHING_M_R2_O3_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x010051C7] = {
+    [`CLOTHING_ITEM_M_HOT_TARGET_PANTS_000`] = {
       `BASE`,
       `UNDER_BOOTS`,
       `UNDER_CHAPS`,
@@ -38,16 +38,16 @@ local WEARABLE_STATES <const> = {
       `UNDER_GAUNTLET`,
       `UNDER_SLEEVE`,
     },
-    [0x015BDA7D] = {
+    [`CLOTHING_M_R2_O1_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x0190DD37] = {
+    [`CLOTHING_M_R3_O2_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x019D8A81] = {
+    [`CLOTHING_M_R2_O4_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x01C28D80] = {
+    [`CLOTHING_M_R05_L05_HAT_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R4_NECKTIE_239_TINT_016`] = {
@@ -56,12 +56,12 @@ local WEARABLE_STATES <const> = {
     [0x03420118] = {
       `BASE`,
     },
-    [0x0395F7F3] = {
+    [`CLOTHING_M_R1_O5_BOOTS_TINT_003`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0x03CC5161] = {
+    [`CLOTHING_M_R05_L15_COAT_001_TINT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -69,11 +69,11 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x04AC984D] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_008`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x04F54118] = {
+    [`CLOTHING_M_R05_L05_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
     [0x0544CC07] = {
@@ -81,40 +81,40 @@ local WEARABLE_STATES <const> = {
       `PONCHO_BULKY`,
       `PONCHO_VEST`,
     },
-    [0x0567DD7D] = {
+    [`CLOTHING_M_R04_L10_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x056B5F51] = {
+    [`CLOTHING_M_R3_O2_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x05B06B13] = {
+    [`CLOTHING_M_R1_RING_000_TINT_006`] = {
       `BASE`,
     },
     [0x05D4207A] = {
       `BASE`,
     },
-    [0x05D60E31] = {
+    [`CLOTHING_M_R2_O4_BRACELET_000_TINT_004`] = {
       `BASE`,
     },
-    [0x05EA521D] = {
+    [`CLOTHING_M_R05_L10_HAT_001_TINT_005`] = {
       `BASE`,
     },
-    [0x063D5611] = {
+    [`CLOTHING_M_R3_O1_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [0x06520827] = {
       `BASE`,
     },
-    [0x06599ED2] = {
+    [`CLOTHING_M_R3_O3_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x066DB023] = {
+    [`CLOTHING_M_R05_L05_PANTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0x0678DE0C] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_001_TINT_001`] = {
       `BASE`,
     },
-    [0x068BD98A] = {
+    [`CLOTHING_M_R04_L15_PANTS_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_404_TINT_005`] = {
@@ -124,34 +124,34 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [0x071BE602] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0x078E04E7] = {
+    [`CLOTHING_M_R2_O4_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x0798AA63] = {
+    [`CLOTHING_M_R04_L05_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x07AA8A4B] = {
+    [`CLOTHING_M_R2_O3_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x07B529F6] = {
+    [`CLOTHING_M_R1_O3_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x08673705] = {
+    [`CLOTHING_M_R05_L20_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x0939BB82] = {
+    [`CLOTHING_M_R04_L10_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x093BF64E] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_MOOSE_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x0A926155] = {
+    [`CLOTHING_M_R3_O2_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
     [0x0AB217E8] = {
@@ -167,44 +167,44 @@ local WEARABLE_STATES <const> = {
     [0x0C58F3B8] = {
       `BASE`,
     },
-    [0x0C6C767D] = {
+    [`CLOTHING_M_R04_L05_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x0CA54607] = {
+    [`CLOTHING_M_R05_L10_VEST_001_TINT_001`] = {
       `BASE`,
     },
-    [0x0CB57BC0] = {
+    [`CLOTHING_M_R3_O4_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x0CD10193] = {
+    [`CLOTHING_M_R2_O1_SPATS_000_TINT_002`] = {
       `BASE`,
     },
     [0x0CE3C5C8] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x0CE3D65B] = {
+    [`CLOTHING_M_R3_O3_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x0CF61EC2] = {
+    [`CLOTHING_M_R04_L05_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x0D2F1298] = {
+    [`CLOTHING_M_R04_L15_VEST_000_TINT_003`] = {
       `BASE`,
     },
-    [0x0EADEF95] = {
+    [`CLOTHING_M_R05_L05_SUSPENDERS_001_TINT_006`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x0EB22B92] = {
+    [`CLOTHING_M_R1_O3_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x0EB596C5] = {
+    [`CLOTHING_M_R04_L20_PANTS_000_TINT_001`] = {
       `BASE`,
     },
     [0x0EC8EC48] = {
@@ -231,43 +231,43 @@ local WEARABLE_STATES <const> = {
       `HEAD_028`,
       `UNDER_BANDANA`,
     },
-    [0x0ECBCB19] = {
+    [`CLOTHING_M_R3_O1_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x0EE2D8CC] = {
+    [`CLOTHING_M_R05_L15_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x0F68B722] = {
+    [`CLOTHING_M_R04_L15_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x0FBA296F] = {
+    [`CLOTHING_M_R05_L05_HAT_001_TINT_006`] = {
       `BASE`,
     },
-    [0x0FD979C8] = {
+    [`CLOTHING_M_R3_O2_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x0FD9CCA7] = {
+    [`CLOTHING_M_R1_O4_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
-    [0x102CB403] = {
+    [`CLOTHING_M_R05_TRINKET_000_TINT_006`] = {
       `BASE`,
     },
-    [0x102F20E6] = {
+    [`CLOTHING_M_R2_O3_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O3_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x105F0147] = {
+    [`CLOTHING_M_R1_O3_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x109E3991] = {
+    [`CLOTHING_M_R04_L15_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x10A7EFBB] = {
+    [`CLOTHING_M_R04_L10_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x10B87936] = {
+    [`CLOTHING_M_R2_O1_UPPR_000_TINT_002`] = {
       `BASE`,
     },
     [0x10BC92EB] = {
@@ -278,115 +278,115 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x114F9366] = {
+    [`CLOTHING_M_R1_O5_BOOTS_TINT_004`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0x1150DDB0] = {
+    [`CLOTHING_M_R05_L15_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
-    [0x119A96B4] = {
+    [`CLOTHING_M_R2_O3_SPATS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SOCKS_000_TINT_005`] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0x123BDDCB] = {
+    [`CLOTHING_M_R1_O3_SPURS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x1281AB3F] = {
+    [`CLOTHING_M_R2_O4_UPPR_000_TINT_004`] = {
       `BASE`,
     },
     [0x12D1D3F4] = {
       `BASE`,
       `UNDER_SPURS`,
     },
-    [0x12D463B0] = {
+    [`CLOTHING_M_R2_O2_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x12E51663] = {
+    [`CLOTHING_M_R2_O1_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x131D437B] = {
+    [`CLOTHING_M_R3_O2_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x1331FADE] = {
+    [`CLOTHING_M_R3_O2_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x1361FA68] = {
+    [`CLOTHING_M_R04_L10_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x1365015F] = {
+    [`CLOTHING_M_R1_O2_SPATS_000_TINT_006`] = {
       `BASE`,
     },
     [0x136985C4] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x136BA95C] = {
+    [`CLOTHING_M_R2_O4_BRACELET_000_TINT_003`] = {
       `BASE`,
     },
-    [0x1377C4A2] = {
+    [`CLOTHING_M_R1_O1_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_229_TINT_005`] = {
       `BASE`,
     },
-    [0x1395EFA0] = {
+    [`CLOTHING_M_R3_O1_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x13D694A9] = {
+    [`CLOTHING_M_R04_L10_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [0x13E26BEE] = {
       `BASE`,
     },
-    [0x13F53A09] = {
+    [`CLOTHING_M_R3_O3_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x143CDC7B] = {
+    [`CLOTHING_M_R05_L15_PANTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0x146C035C] = {
+    [`CLOTHING_ITEM_M_HOT_TARGET_HAT_001`] = {
       `BASE`,
     },
-    [0x14898202] = {
+    [`CLOTHING_M_R2_O3_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x14F78CE7] = {
+    [`CLOTHING_M_R04_L05_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x15298CA8] = {
+    [`CLOTHING_M_R3_O4_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x153FA04A] = {
+    [`CLOTHING_M_R2_O4_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0x15CB8E16] = {
+    [`CLOTHING_M_R1_O4_CLOAK_000_TINT_002`] = {
       `BASE`,
     },
-    [0x1606D4A2] = {
+    [`CLOTHING_M_R3_RING_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O2_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x169E4BBE] = {
+    [`CLOTHING_M_R2_O1_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x16D8F2FF] = {
+    [`CLOTHING_M_R2_O3_COAT_000_TINT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x16D90B8E] = {
+    [`CLOTHING_M_R04_L05_VEST_000_TINT_003`] = {
       `BASE`,
     },
-    [0x16F1960A] = {
+    [`CLOTHING_M_R3_O3_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x17343501] = {
+    [`CLOTHING_M_R05_L05_BOOTS_001_TINT_001`] = {
       `BASE`,
     },
     [0x178CBCFD] = {
@@ -395,7 +395,7 @@ local WEARABLE_STATES <const> = {
     [0x17920A1E] = {
       `BASE`,
     },
-    [0x179E4B08] = {
+    [`CLOTHING_M_R05_L10_JOURNALPOUCH_001_TINT_002`] = {
       `BASE`,
     },
     [0x17B1130A] = {
@@ -403,45 +403,45 @@ local WEARABLE_STATES <const> = {
       `UNDER_GAUNTLET`,
       `UNDER_SLEEVE`,
     },
-    [0x18015DB4] = {
+    [`CLOTHING_M_R2_O3_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x180A1CA2] = {
+    [`CLOTHING_M_R1_O1_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0x183A3144] = {
+    [`CLOTHING_M_R04_L20_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x184D9ADA] = {
+    [`CLOTHING_M_R04_L20_ACCS_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x189227AA] = {
+    [`CLOTHING_M_R1_O1_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x18CA08CD] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
-    [0x18CA4088] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_006`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x191F0FE6] = {
+    [`CLOTHING_M_R04_L05_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O1_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x19A58ECF] = {
+    [`CLOTHING_M_R1_O3_CLOAK_000_TINT_005`] = {
       `BASE`,
     },
-    [0x19CB5254] = {
+    [`CLOTHING_M_R2_O1_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x19E1847B] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_003_TINT_001`] = {
       `BASE`,
     },
-    [0x1A312F58] = {
+    [`CLOTHING_M_R2_O3_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
     [0x1A6E98DF] = {
@@ -466,77 +466,77 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x1B0DBAF1] = {
+    [`CLOTHING_M_R04_L05_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x1B3EFDA7] = {
+    [`CLOTHING_M_R04_L15_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x1BA86E1C] = {
+    [`CLOTHING_M_R05_L05_SPATS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x1C3C62B4] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_COAT_405_VAR_000`] = {
       `BASE`,
     },
-    [0x1C773248] = {
+    [`CLOTHING_M_R04_L20_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x1CCEE58D] = {
+    [`CLOTHING_M_R2_O2_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [0x1CE33549] = {
       `BASE`,
     },
-    [0x1D2911AF] = {
+    [`CLOTHING_M_R2_ACCS_COMPASS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x1D7E345A] = {
+    [`CLOTHING_M_R04_L20_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x1D8F49A6] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_001`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x1D958866] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_008_TINT_001`] = {
       `BASE`,
     },
-    [0x1D985381] = {
+    [`CLOTHING_M_R04_L15_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x1E08E51C] = {
+    [`CLOTHING_M_R04_L10_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x1E108CF0] = {
+    [`CLOTHING_M_R3_O3_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x1E32F416] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_312_DBL_TINT_002`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0x1E3AA477] = {
+    [`CLOTHING_M_R04_L20_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x1E4012EC] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_GATOR_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x1E5DB4F5] = {
+    [`CLOTHING_M_R04_L15_VEST_000_TINT_002`] = {
       `BASE`,
     },
-    [0x1E927833] = {
+    [`CLOTHING_M_R05_L15_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
     [0x1ED04B93] = {
       `BASE`,
     },
-    [0x1F5FA114] = {
+    [`CLOTHING_M_R3_O4_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x1F79CDC8] = {
+    [`CLOTHING_M_R1_O2_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x1FAD17A3] = {
+    [`CLOTHING_M_R1_O1_NECKERCHIEF_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SOCKS_000_TINT_004`] = {
@@ -549,18 +549,18 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_M_HAT_404_TINT_006`] = {
       `BASE`,
     },
-    [0x200A7968] = {
+    [`CLOTHING_M_R1_O3_SPURS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x20146469] = {
+    [`CLOTHING_M_R1_RING_001_TINT_003`] = {
       `BASE`,
     },
-    [0x201930F9] = {
+    [`CLOTHING_M_R1_O5_BOOTS_TINT_005`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0x2037C6AB] = {
+    [`CLOTHING_M_R2_O4_UPPR_000_TINT_003`] = {
       `BASE`,
     },
     [0x205F30C1] = {
@@ -599,7 +599,7 @@ local WEARABLE_STATES <const> = {
       `SHIRT_ROLLED_SLEEVE_GLOVE`,
       `SHIRT_ROLLED_SLEEVE_GUNSLINGER_GLOVE`,
     },
-    [0x2063DB53] = {
+    [`CLOTHING_M_R1_O3_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [0x206B3EDD] = {
@@ -611,52 +611,52 @@ local WEARABLE_STATES <const> = {
       `VEST_COAT_OPEN`,
       `VEST_CUSTOM`,
     },
-    [0x2087F4FB] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_008_TINT_001`] = {
       `BASE`,
     },
-    [0x208B8617] = {
+    [`CLOTHING_ITEM_M_HAT_011_ADV_006`] = {
       `BASE`,
     },
-    [0x208DA39A] = {
+    [`CLOTHING_M_R1_O4_CLOAK_000_TINT_003`] = {
       `BASE`,
     },
-    [0x213C96BF] = {
+    [`CLOTHING_M_R3_O2_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x214188DB] = {
+    [`CLOTHING_M_R05_L10_HAT_001_TINT_002`] = {
       `BASE`,
     },
-    [0x2150DAF6] = {
+    [`CLOTHING_M_R04_L15_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x216612F0] = {
+    [`CLOTHING_ITEM_M_PRISON_PANTS_01`] = {
       `BASE`,
     },
     [0x21716DBC] = {
       `BASE`,
     },
-    [0x21BB7128] = {
+    [`CLOTHING_M_R2_O3_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x220D21F6] = {
+    [`CLOTHING_M_R04_L05_VEST_000_TINT_006`] = {
       `BASE`,
     },
-    [0x221C3134] = {
+    [`CLOTHING_M_R04_L10_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x2227ABC5] = {
+    [`CLOTHING_M_R1_O2_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2243222E] = {
+    [`CLOTHING_M_R04_L05_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x2254C72E] = {
+    [`CLOTHING_M_R2_O4_BRACELET_000_TINT_002`] = {
       `BASE`,
     },
-    [0x22A531D8] = {
+    [`CLOTHING_M_R1_O1_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x22A8A5DA] = {
+    [`CLOTHING_M_R1_O3_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
     [0x22DAC138] = {
@@ -665,38 +665,38 @@ local WEARABLE_STATES <const> = {
     [0x22F5F09A] = {
       `BASE`,
     },
-    [0x2305AAAD] = {
+    [`CLOTHING_M_R05_L10_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0x2330E0ED] = {
+    [`CLOTHING_M_R1_O3_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x23582134] = {
+    [`CLOTHING_ITEM_M_HOT_TARGET_HAT_000`] = {
       `BASE`,
     },
-    [0x23724BBA] = {
+    [`CLOTHING_M_R04_L05_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x23D3429C] = {
+    [`CLOTHING_M_R2_O3_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x23D97EE0] = {
+    [`CLOTHING_M_R05_L05_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
-    [0x24270791] = {
+    [`CLOTHING_M_R3_O3_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x242B2AA7] = {
+    [`CLOTHING_M_R3_O4_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x243F0DCB] = {
+    [`CLOTHING_M_R2_O3_COAT_000_TINT_004`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_M_R3_O2_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x24936C3E] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_004_TINT_001`] = {
       `BASE`,
     },
     [0x24C80C76] = {
@@ -704,42 +704,42 @@ local WEARABLE_STATES <const> = {
       `UNDER_GAUNTLET`,
       `UNDER_SLEEVE`,
     },
-    [0x24CBC01D] = {
+    [`CLOTHING_M_R1_O1_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x25129AA8] = {
+    [`CLOTHING_M_R3_O2_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x257AF7E6] = {
+    [`CLOTHING_M_R1_O4_RING_000_TINT_001`] = {
       `BASE`,
     },
-    [0x261AB674] = {
+    [`CLOTHING_M_R04_L20_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x26302F58] = {
+    [`CLOTHING_M_R04_L05_BELT_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O1_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x267E3453] = {
+    [`CLOTHING_ITEM_M_HAT_014_ADV_008`] = {
       `BASE`,
     },
-    [0x26F25FCB] = {
+    [`CLOTHING_M_R05_L20_COAT_001_TINT_006`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x270BF6B0] = {
+    [`CLOTHING_M_R3_RING_000_TINT_006`] = {
       `BASE`,
     },
-    [0x27502A24] = {
+    [`CLOTHING_M_R1_O3_CLOAK_000_TINT_004`] = {
       `BASE`,
     },
-    [0x277A5E96] = {
+    [`CLOTHING_M_R2_O1_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x27BC26B1] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
     [0x27C0F18F] = {
@@ -751,53 +751,53 @@ local WEARABLE_STATES <const> = {
     [0x28539B0D] = {
       `BASE`,
     },
-    [0x28FBEC8B] = {
+    [`CLOTHING_M_R1_O3_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x291B0190] = {
+    [`CLOTHING_M_R3_O3_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x295A6FF5] = {
+    [`CLOTHING_M_R3_O2_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [0x29A9AE4D] = {
       `BASE`,
     },
-    [0x29B82E05] = {
+    [`CLOTHING_M_R1_O2_SPATS_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_005`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x2A15EF5D] = {
+    [`CLOTHING_M_R04_L05_PANTS_000_TINT_001`] = {
       `BASE`,
     },
     [0x2A60C633] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x2AA0E435] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_007`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x2ABC6D2B] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_006_TINT_001`] = {
       `BASE`,
     },
-    [0x2AD73F47] = {
+    [`CLOTHING_M_R1_O4_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x2B7A1F6C] = {
+    [`CLOTHING_M_R3_O1_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x2BA004D2] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BEAVER_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x2BCCD154] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_007_TINT_001`] = {
       `BASE`,
     },
-    [0x2BED1176] = {
+    [`CLOTHING_M_R05_HEADBAND_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
       `LARGE`,
@@ -806,10 +806,10 @@ local WEARABLE_STATES <const> = {
     [0x2C26663F] = {
       `BASE`,
     },
-    [0x2CA82A1F] = {
+    [`CLOTHING_M_R3_O3_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x2CE111E7] = {
+    [`CLOTHING_M_R2_O2_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O1_HAT_000_TINT_006`] = {
@@ -818,38 +818,38 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R1_O2_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x2DB2CF64] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_005_TINT_001`] = {
       `BASE`,
     },
-    [0x2DBBFB44] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_ELK_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x2E126260] = {
+    [`CLOTHING_M_R2_O4_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x2EA6B02C] = {
+    [`CLOTHING_M_R2_O3_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x2F2730FB] = {
+    [`CLOTHING_M_R04_L10_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x2F4EF8A3] = {
+    [`CLOTHING_M_R05_L20_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
-    [0x2F59D232] = {
+    [`CLOTHING_M_R2_O3_SPATS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2F6763A4] = {
+    [`CLOTHING_M_R04_L05_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x2F8ECFD0] = {
+    [`CLOTHING_M_R1_O2_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x2FB3C6E1] = {
+    [`CLOTHING_M_R1_O2_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x2FD14A24] = {
+    [`CLOTHING_M_R3_O2_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [0x2FDAB6E3] = {
@@ -858,19 +858,19 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `DUMMY`,
     },
-    [0x2FDF6243] = {
+    [`CLOTHING_M_R2_O4_BRACELET_000_TINT_001`] = {
       `BASE`,
     },
-    [0x2FE09EB6] = {
+    [`CLOTHING_M_R2_O2_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x2FE1B8B2] = {
+    [`CLOTHING_M_R2_O3_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2FF67EAA] = {
+    [`CLOTHING_M_R2_O1_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x3004D843] = {
+    [`CLOTHING_M_R04_L15_VEST_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_404_TINT_007`] = {
@@ -885,7 +885,7 @@ local WEARABLE_STATES <const> = {
     [0x313F92C9] = {
       `BASE`,
     },
-    [0x31BD90FC] = {
+    [`CLOTHING_M_R3_O1_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SEASONAL_003_BELT_000`] = {
@@ -918,19 +918,19 @@ local WEARABLE_STATES <const> = {
       `HEAD_025`,
       `HEAD_028`,
     },
-    [0x3291A418] = {
+    [`CLOTHING_M_R2_O2_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x32C84619] = {
+    [`CLOTHING_M_R1_O3_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x32F72C46] = {
+    [`CLOTHING_M_R05_L10_HAT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x330B9DD3] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_001_TINT_001`] = {
       `BASE`,
     },
-    [0x332F851C] = {
+    [`CLOTHING_M_R2_O1_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [0x3342AEC2] = {
@@ -944,18 +944,18 @@ local WEARABLE_STATES <const> = {
       `VEST_CUSTOM`,
     },
     [0x336AC2C6] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0x33750D01] = {
+    [`CLOTHING_M_R3_O1_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x33FE4F72] = {
+    [`CLOTHING_M_R1_O2_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x34A718CD] = {
+    [`CLOTHING_M_R3_O1_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [0x34B7E7AC] = {
@@ -966,22 +966,22 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x350A1707] = {
+    [`CLOTHING_M_R1_O4_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0x35280455] = {
+    [`CLOTHING_M_R05_L20_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
-    [0x3531294B] = {
+    [`CLOTHING_M_R2_O2_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x3534FA0B] = {
+    [`CLOTHING_M_R2_O1_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x35490A50] = {
+    [`CLOTHING_M_R04_L10_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x359554C3] = {
+    [`CLOTHING_M_R1_O4_BELT_000_TINT_005`] = {
       `BASE`,
     },
     [0x35A991A3] = {
@@ -1007,43 +1007,43 @@ local WEARABLE_STATES <const> = {
       `HEAD_025`,
       `HEAD_028`,
     },
-    [0x35B6E663] = {
+    [`CLOTHING_M_R2_O3_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x35FDFDE2] = {
+    [`CLOTHING_M_R05_L20_COAT_001_TINT_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x361F17DA] = {
+    [`CLOTHING_M_R2_O1_ACCS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x36413D05] = {
+    [`CLOTHING_M_R3_O2_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x36AD51FC] = {
+    [`CLOTHING_M_R05_L10_PANTS_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O1_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x36D08223] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BEAR_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x36DB96B7] = {
+    [`CLOTHING_M_R05_L15_HAT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x36F06EB0] = {
+    [`CLOTHING_M_R04_L20_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O2_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x376B2F58] = {
+    [`CLOTHING_M_R04_L05_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x376B5BD2] = {
+    [`CLOTHING_M_R04_L10_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
     [0x388E63D3] = {
@@ -1053,28 +1053,28 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x390F2B71] = {
+    [`CLOTHING_M_R1_O3_SPURS_000_TINT_001`] = {
       `BASE`,
     },
     [0x3968EE54] = {
       `BASE`,
     },
-    [0x39B3D51F] = {
+    [`CLOTHING_M_R05_L05_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
     [0x39D2B100] = {
       `BASE`,
     },
-    [0x3A04E4BC] = {
+    [`CLOTHING_M_R1_O2_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0x3A514BFF] = {
+    [`CLOTHING_M_R2_ACCS_COMPASS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x3A5E458B] = {
+    [`CLOTHING_M_R3_O3_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x3AACBDD1] = {
+    [`CLOTHING_M_R3_O1_PANTS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O3_HAT_000_TINT_006`] = {
@@ -1083,14 +1083,14 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R3_O2_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x3AE1A51D] = {
+    [`CLOTHING_M_R3_O3_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x3B01FC24] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_006`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x3B194911] = {
+    [`CLOTHING_M_R2_O3_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x3B476CF2] = {
@@ -1099,16 +1099,16 @@ local WEARABLE_STATES <const> = {
       `POMADE`,
       `POMADE_TUCKED`,
     },
-    [0x3B54B33C] = {
+    [`CLOTHING_M_R3_O3_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x3B67ED55] = {
+    [`CLOTHING_M_R1_O1_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x3B7F8161] = {
+    [`CLOTHING_M_R2_O2_ACCS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x3C2A4C9A] = {
+    [`CLOTHING_M_R3_O2_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [0x3C4AA36E] = {
@@ -1117,7 +1117,7 @@ local WEARABLE_STATES <const> = {
     [0x3C4F730A] = {
       `BASE`,
     },
-    [0x3C7C96D9] = {
+    [`CLOTHING_ITEM_M_FAIL_SHIRT_000`] = {
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -1139,50 +1139,50 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x3C7F1F11] = {
+    [`CLOTHING_M_R3_O1_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x3CDEDC38] = {
+    [`CLOTHING_M_R1_O4_CLOAK_000_TINT_006`] = {
       `BASE`,
     },
-    [0x3D0A4C05] = {
+    [`CLOTHING_M_R04_L10_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x3D1C3E03] = {
+    [`CLOTHING_M_R05_L15_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
     [0x3D3B85B2] = {
       `BASE`,
       `FOLDED_COLLAR`,
     },
-    [0x3D771836] = {
+    [`CLOTHING_M_R3_O2_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x3D9B5AE8] = {
+    [`CLOTHING_M_R1_RING_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_007`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x3DA441A0] = {
+    [`CLOTHING_M_R05_L10_HAT_001_TINT_004`] = {
       `BASE`,
     },
-    [0x3DB4BCC7] = {
+    [`CLOTHING_M_R05_L15_BOOTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0x3DDA6C7B] = {
+    [`CLOTHING_M_R1_O5_BOOTS_TINT_006`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0x3E2FB5FB] = {
+    [`CLOTHING_M_R05_HEADBAND_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
       `LARGE`,
       `WIDER`,
     },
-    [0x3E663C0F] = {
+    [`CLOTHING_M_R3_O3_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [0x3E83EF39] = {
@@ -1193,7 +1193,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x3ED6D842] = {
+    [`CLOTHING_M_R1_O2_SPATS_000_TINT_004`] = {
       `BASE`,
     },
     [0x3EFB8343] = {
@@ -1202,38 +1202,38 @@ local WEARABLE_STATES <const> = {
       `FOLDED_COLLAR`,
       `FOLDED_COLLAR_VEST`,
     },
-    [0x3F49FF1B] = {
+    [`CLOTHING_M_R2_O3_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [0x3F7D1C52] = {
       `BASE`,
     },
-    [0x3F9485C5] = {
+    [`CLOTHING_M_R05_L05_BOOTS_001_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_404_TINT_001`] = {
       `BASE`,
     },
-    [0x3FB1B271] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_010_TINT_001`] = {
       `BASE`,
     },
-    [0x3FFA5077] = {
+    [`CLOTHING_M_R3_O2_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x3FFAB722] = {
+    [`CLOTHING_M_R05_L05_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x402C061F] = {
+    [`CLOTHING_M_R2_O4_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x40E1109A] = {
+    [`CLOTHING_M_R1_O2_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x40EC3C66] = {
+    [`CLOTHING_M_R04_L10_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x412D42DC] = {
+    [`CLOTHING_M_R04_L05_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -1259,7 +1259,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x418521C7] = {
+    [`CLOTHING_M_R2_O1_PANTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x419F13E6] = {
@@ -1278,25 +1278,25 @@ local WEARABLE_STATES <const> = {
       `VEST`,
       `VEST_CUSTOM`,
     },
-    [0x41A076BF] = {
+    [`CLOTHING_M_R2_O3_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x41A5E7F1] = {
+    [`CLOTHING_M_R05_L10_PANTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x41D3A9BE] = {
+    [`CLOTHING_M_R3_O1_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x41D9A165] = {
+    [`CLOTHING_M_R1_O1_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x41DB20FE] = {
+    [`CLOTHING_M_R3_O2_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x41E69EFE] = {
+    [`CLOTHING_M_R04_L05_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x4230AD6B] = {
+    [`CLOTHING_M_R04_L10_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x4282934C] = {
@@ -1309,29 +1309,29 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R1_O2_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x4307DE58] = {
+    [`CLOTHING_M_R1_O1_NECKERCHIEF_000_TINT_003`] = {
       `BASE`,
     },
-    [0x432B0BE0] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_011_TINT_001`] = {
       `BASE`,
     },
-    [0x4353332B] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_009_TINT_001`] = {
       `BASE`,
     },
-    [0x4355B247] = {
+    [`CLOTHING_M_R2_O1_ACCS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x438F9901] = {
+    [`CLOTHING_M_R05_L20_COAT_001_TINT_004`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [0x43AC3366] = {
       `BASE`,
     },
-    [0x43DBE33B] = {
+    [`CLOTHING_M_R1_O3_CLOAK_000_TINT_006`] = {
       `BASE`,
     },
-    [0x44089380] = {
+    [`CLOTHING_M_R04_L05_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
     [0x448B35E4] = {
@@ -1340,30 +1340,30 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0x44AB0A25] = {
+    [`CLOTHING_M_R04_L20_SHIRT_000_TINT_004`] = {
       `BASE`,
     },
     [0x44CDF99E] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x44ECB4B3] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BUFFALO_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x44F2A3EA] = {
+    [`CLOTHING_M_R05_L20_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0x451F37BF] = {
+    [`CLOTHING_M_R3_O1_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4534E4FE] = {
+    [`CLOTHING_M_R1_O2_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x45393823] = {
+    [`CLOTHING_M_R2_O3_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x455CC9AE] = {
+    [`CLOTHING_M_R2_O2_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
     [0x45702F0C] = {
@@ -1387,41 +1387,41 @@ local WEARABLE_STATES <const> = {
       `UNDER_SPATS`,
       `UNDER_SPATS_UNDER_ARMOR`,
     },
-    [0x4599F82F] = {
+    [`CLOTHING_M_R04_L10_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x45C9D7C7] = {
+    [`CLOTHING_M_R3_O2_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x464ECC38] = {
+    [`CLOTHING_M_R1_O5_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
     [0x4652D0CE] = {
       `BASE`,
     },
-    [0x465FBC3E] = {
+    [`CLOTHING_M_R3_O1_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x46D4EB51] = {
+    [`CLOTHING_M_R04_L05_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x46E94558] = {
       `BASE`,
     },
-    [0x474CFB27] = {
+    [`CLOTHING_M_R1_O1_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
     [0x476AC8AD] = {
       `BASE`,
       `OVER_SPURS`,
     },
-    [0x4777CDD8] = {
+    [`CLOTHING_M_R2_O2_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x47D2DD9D] = {
+    [`CLOTHING_M_R3_O4_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x47F9586A] = {
+    [`CLOTHING_M_R3_O1_PANTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x47FF63F3] = {
@@ -1433,46 +1433,46 @@ local WEARABLE_STATES <const> = {
     [0x4818E747] = {
       `BASE`,
     },
-    [0x482CCCEC] = {
+    [`CLOTHING_M_R3_O3_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x48467EC9] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_008_TINT_001`] = {
       `BASE`,
     },
-    [0x4857CA4B] = {
+    [`CLOTHING_M_R05_HEADBAND_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
       `LARGE`,
       `WIDER`,
     },
-    [0x485FF561] = {
+    [`CLOTHING_M_R05_L10_PANTS_001_TINT_004`] = {
       `BASE`,
     },
     [0x486A3C25] = {
       `BASE`,
     },
-    [0x4886EEE9] = {
+    [`CLOTHING_M_R04_L05_VEST_000_TINT_004`] = {
       `BASE`,
     },
-    [0x489AE892] = {
+    [`CLOTHING_M_R2_ACCS_COMPASS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x48B350A9] = {
+    [`CLOTHING_M_R3_O3_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x4904128F] = {
+    [`CLOTHING_M_R2_O3_BELT_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O2_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x49437D0C] = {
+    [`CLOTHING_M_R3_O2_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x494E469D] = {
+    [`CLOTHING_M_R05_L15_PANTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x49887D4F] = {
+    [`CLOTHING_M_R04_L20_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -1483,25 +1483,25 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R2_O1_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x4AAB1335] = {
+    [`CLOTHING_ITEM_M_FAIL_PANTS_000`] = {
       `BASE`,
       `UNDER_BOOTS`,
       `UNDER_CHAPS`,
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0x4AB7BB82] = {
+    [`CLOTHING_M_R3_O1_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x4AC35AD3] = {
-      `BASE`,
-      `DUELWIELD`,
-    },
-    [0x4ACB4328] = {
+    [`CLOTHING_M_R2_O3_COAT_000_TINT_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x4ACC9CDE] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BEAVER_VAR_003`] = {
+      `BASE`,
+      `DUELWIELD`,
+    },
+    [`CLOTHING_M_R2_O4_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [0x4AD7B973] = {
@@ -1509,16 +1509,16 @@ local WEARABLE_STATES <const> = {
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0x4ADE8CE0] = {
+    [`CLOTHING_M_R05_L15_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0x4AF2869B] = {
+    [`CLOTHING_M_R1_O2_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0x4AF81FEE] = {
+    [`CLOTHING_M_R05_L05_HAT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x4AFD259B] = {
+    [`CLOTHING_M_R2_O1_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [0x4B09D014] = {
@@ -1528,68 +1528,68 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x4B4CE88A] = {
+    [`CLOTHING_M_R04_L10_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4B593670] = {
+    [`CLOTHING_M_R04_L10_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x4B87586C] = {
+    [`CLOTHING_M_R05_L15_BOOTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0x4BD1F86E] = {
+    [`CLOTHING_M_R04_L05_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x4BED3E10] = {
+    [`CLOTHING_M_R05_L20_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
     [0x4C2AA34C] = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0x4C766B99] = {
+    [`CLOTHING_M_R04_L10_SHIRT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x4CA9F905] = {
+    [`CLOTHING_M_R1_RING_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4D0F7AA7] = {
+    [`CLOTHING_M_R1_O3_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x4D73A800] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_008_TINT_001`] = {
       `BASE`,
     },
-    [0x4D7E1C69] = {
+    [`CLOTHING_M_R04_L10_VEST_000_TINT_006`] = {
       `BASE`,
     },
-    [0x4D9E6089] = {
+    [`CLOTHING_M_R2_O3_COAT_000_TINT_005`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [0x4DD9C7C1] = {
       `BASE`,
     },
-    [0x4E30B229] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_COYOTE_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x4E362308] = {
+    [`CLOTHING_M_R05_L05_BOOTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x4E36EF4C] = {
+    [`CLOTHING_M_R2_O3_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x4E9704F8] = {
+    [`CLOTHING_M_R3_O3_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x4F098F84] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x4F62E51D] = {
+    [`CLOTHING_M_R05_L10_HAT_001_TINT_003`] = {
       `BASE`,
     },
-    [0x4FA214EC] = {
+    [`CLOTHING_M_R04_L15_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
     [0x4FAF30C2] = {
@@ -1600,11 +1600,11 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R3_O3_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x4FDEE4BF] = {
+    [`CLOTHING_M_R1_O5_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [0x500B4981] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [0x504909EC] = {
@@ -1615,26 +1615,26 @@ local WEARABLE_STATES <const> = {
       `PONCHO_002_LEFT`,
       `PONCHO_002_RIGHT`,
     },
-    [0x505A4B8E] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BUFFALO_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x509016EE] = {
+    [`CLOTHING_M_R2_O4_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
     [0x50AF2F54] = {
       `BASE`,
     },
-    [0x50BAA670] = {
+    [`CLOTHING_M_R1_O2_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x50F2C0A2] = {
+    [`CLOTHING_M_R2_O1_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x50F58641] = {
+    [`CLOTHING_M_R1_O1_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x513BD1F6] = {
+    [`CLOTHING_M_R3_O1_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [0x515EBD62] = {
@@ -1642,95 +1642,95 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `DUMMY`,
     },
-    [0x516F7B27] = {
+    [`CLOTHING_M_R1_O1_NECKERCHIEF_000_TINT_002`] = {
       `BASE`,
     },
-    [0x5183B4E9] = {
+    [`CLOTHING_M_R05_L20_COAT_001_TINT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_M_R1_O2_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x51C84709] = {
+    [`CLOTHING_M_R3_O1_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x520D7285] = {
+    [`CLOTHING_M_R04_L10_PANTS_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O2_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x522BF4DA] = {
+    [`CLOTHING_M_R3_O2_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x5262FC18] = {
+    [`CLOTHING_M_R04_L15_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x52808E9D] = {
+    [`CLOTHING_M_R1_O4_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [0x52DE71E4] = {
       `BASE`,
     },
-    [0x5304B4E1] = {
+    [`CLOTHING_M_R1_O2_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x536D2037] = {
+    [`CLOTHING_M_R04_L20_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x5422B420] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_SPURS_400_VAR_000`] = {
       `BASE`,
     },
     [0x54384229] = {
       `BASE`,
       `TUCKED`,
     },
-    [0x543A4FE6] = {
+    [`CLOTHING_M_R05_L05_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
     [0x546BF6A8] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x547FB044] = {
+    [`CLOTHING_M_R2_O4_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x548468A3] = {
+    [`CLOTHING_M_R1_O5_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_401_TINT_008`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x5535BB76] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_SHIRT_401_VAR_000`] = {
       `BASE`,
     },
-    [0x554522C3] = {
+    [`CLOTHING_M_R04_L15_VEST_000_TINT_006`] = {
       `BASE`,
     },
-    [0x5557361D] = {
+    [`CLOTHING_M_R04_L05_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x5589DA6D] = {
+    [`CLOTHING_M_R3_O3_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x55A09342] = {
+    [`CLOTHING_M_R04_L20_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x55C80238] = {
+    [`CLOTHING_M_R2_O2_VEST_000_TINT_003`] = {
       `BASE`,
     },
-    [0x562B4787] = {
+    [`CLOTHING_M_R04_L05_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x563359E7] = {
+    [`CLOTHING_M_R3_O1_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x56851DFF] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_005_TINT_001`] = {
       `BASE`,
     },
-    [0x56D285F5] = {
+    [`CLOTHING_M_R1_O1_NECKERCHIEF_000_TINT_005`] = {
       `BASE`,
     },
     [0x56DC1321] = {
@@ -1739,16 +1739,16 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `BASE_COAT_OPEN_AWARD`,
     },
-    [0x56E8CD0C] = {
+    [`CLOTHING_M_R04_L20_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O3_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x570BFA4B] = {
+    [`CLOTHING_M_R3_O2_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x5710BCAD] = {
+    [`CLOTHING_M_R1_O3_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O3_HAT_000_TINT_001`] = {
@@ -1771,7 +1771,7 @@ local WEARABLE_STATES <const> = {
       `CLOSED_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [0x57985D37] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [0x57DD3AD4] = {
@@ -1792,7 +1792,7 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_M_HAT_314_TINT_004`] = {
       `BASE`,
     },
-    [0x58783F1D] = {
+    [`CLOTHING_M_R1_O3_PANTS_000_TINT_006`] = {
       `BASE`,
     },
     [0x5884EBD1] = {
@@ -1800,41 +1800,41 @@ local WEARABLE_STATES <const> = {
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0x5894AC28] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_009_TINT_001`] = {
       `BASE`,
     },
-    [0x58A6C0EE] = {
+    [`CLOTHING_M_R2_O1_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x58AD287D] = {
+    [`CLOTHING_M_R05_L15_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
-    [0x58B9BB71] = {
+    [`CLOTHING_M_R05_L05_HAT_001_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_404_TINT_002`] = {
       `BASE`,
     },
-    [0x58E11937] = {
+    [`CLOTHING_M_R1_O2_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x5904DEFC] = {
+    [`CLOTHING_M_R1_O4_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
     [0x5922E52C] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_M_R2_O3_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x59371338] = {
+    [`CLOTHING_M_R04_L05_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x598D050E] = {
+    [`CLOTHING_M_R04_L10_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x598E8343] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_COUGAR_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -1842,26 +1842,26 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x5993D2E5] = {
+    [`CLOTHING_M_R04_L10_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x59C6A429] = {
+    [`CLOTHING_M_R2_O1_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
     [0x5A108522] = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0x5A27DA85] = {
+    [`CLOTHING_M_R05_L20_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
-    [0x5A44CE8E] = {
+    [`CLOTHING_M_R05_L20_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_229_TINT_004`] = {
       `BASE`,
     },
-    [0x5A956EC6] = {
+    [`CLOTHING_M_R05_HEADBAND_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
       `LARGE`,
@@ -1871,37 +1871,37 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x5AC08E6F] = {
+    [`CLOTHING_M_R2_O3_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
     [0x5ADCEFBA] = {
       `BASE`,
     },
-    [0x5B006A01] = {
+    [`CLOTHING_M_R05_L15_PANTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x5B111919] = {
+    [`CLOTHING_M_R04_L05_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x5B32F9D2] = {
+    [`CLOTHING_ITEM_M_HAT_005_ADV_003`] = {
       `BASE`,
     },
-    [0x5B48F5D4] = {
+    [`CLOTHING_M_R3_O3_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
     [0x5B5591A4] = {
       `BASE`,
     },
-    [0x5B67A3CA] = {
+    [`CLOTHING_M_R04_L10_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x5B9C320F] = {
+    [`CLOTHING_M_R05_L10_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
-    [0x5B9CF166] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_VEST_400_VAR_000`] = {
       `BASE`,
     },
-    [0x5BA76CCF] = {
+    [`CLOTHING_ITEM_M_PRISON_SHIRT_01`] = {
       0x6821B751,
       `BASE`,
     },
@@ -1909,16 +1909,16 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x5C32A201] = {
+    [`CLOTHING_M_R1_O4_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x5C4C600A] = {
+    [`CLOTHING_M_R05_L05_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O1_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x5C615674] = {
+    [`CLOTHING_M_R1_O1_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
     [0x5C8FF67A] = {
@@ -1927,41 +1927,41 @@ local WEARABLE_STATES <const> = {
     [0x5CF8D749] = {
       `BASE`,
     },
-    [0x5D11E7B5] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BEAVER_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x5D243123] = {
+    [`CLOTHING_M_R05_L15_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
-    [0x5D5DB5B0] = {
+    [`CLOTHING_M_R2_O3_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x5D8BB19C] = {
+    [`CLOTHING_M_R1_O1_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x5DA17495] = {
+    [`CLOTHING_M_R1_O3_SPURS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x5DDE318A] = {
+    [`CLOTHING_M_R2_O4_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0x5DDECEF2] = {
+    [`CLOTHING_M_R1_O2_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O3_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x5E4D88CE] = {
+    [`CLOTHING_M_R3_O2_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x5E4D9CBB] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_003_TINT_001`] = {
       `BASE`,
     },
     [0x5E5AE8C3] = {
       `BASE`,
     },
-    [0x5F1E501E] = {
+    [`CLOTHING_M_R05_L20_COAT_001_TINT_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -1990,7 +1990,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x60419361] = {
+    [`CLOTHING_M_R2_O3_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x6098BB46] = {
@@ -2015,68 +2015,68 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x609E2906] = {
+    [`CLOTHING_M_R3_O3_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x60F698A9] = {
+    [`CLOTHING_M_R2_O2_VEST_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_038_TINT_013`] = {
       `BASE`,
     },
-    [0x61396EA0] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_GOLD`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x61A69CF2] = {
+    [`CLOTHING_M_R05_L10_BOOTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0x61C37BDF] = {
+    [`CLOTHING_M_R2_O2_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x6223EF21] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BUFFALO_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x62570878] = {
+    [`CLOTHING_M_R05_L15_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0x6264E107] = {
+    [`CLOTHING_M_R05_L20_BELT_001_TINT_006`] = {
       `BASE`,
     },
-    [0x62E82581] = {
+    [`CLOTHING_M_R1_RING_000_TINT_003`] = {
       `BASE`,
     },
-    [0x62ED7559] = {
+    [`CLOTHING_M_R3_O1_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_009`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x63621F3C] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_PANTS_401_VAR_000`] = {
       `BASE`,
     },
-    [0x63BE55A9] = {
+    [`CLOTHING_M_R1_O3_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x63EFF0E9] = {
+    [`CLOTHING_M_R04_L10_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x64011670] = {
+    [`CLOTHING_M_R04_L10_PANTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x64106871] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0x64634F62] = {
+    [`CLOTHING_M_R05_L05_BOOTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x64758FCE] = {
+    [`CLOTHING_M_R2_O2_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x64B4443F] = {
+    [`CLOTHING_M_R05_L10_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
     [0x64D1912B] = {
@@ -2086,67 +2086,67 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x64FE6E07] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_002_TINT_001`] = {
       `BASE`,
     },
-    [0x653FBB35] = {
+    [`CLOTHING_M_R1_O2_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
-    [0x654BD495] = {
+    [`CLOTHING_M_R05_L05_HAT_001_TINT_003`] = {
       `BASE`,
     },
-    [0x65622204] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
-    [0x65793E54] = {
+    [`CLOTHING_M_R2_O3_SPATS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x657A6A2F] = {
+    [`CLOTHING_M_R04_L20_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_401_TINT_009`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x664430DA] = {
+    [`CLOTHING_M_R1_O1_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x6656DB85] = {
+    [`CLOTHING_M_R1_O2_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x665A0AFE] = {
+    [`CLOTHING_M_R2_O2_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x6680A84A] = {
+    [`CLOTHING_ITEM_M_HOT_TARGET_COAT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x66A58EA8] = {
+    [`CLOTHING_M_R05_L15_BOOTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0x66BA7A67] = {
+    [`CLOTHING_M_R1_O4_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0x66EF262E] = {
+    [`CLOTHING_M_R1_O1_NECKERCHIEF_000_TINT_004`] = {
       `BASE`,
     },
-    [0x66FDC634] = {
+    [`CLOTHING_M_R04_L15_VEST_000_TINT_005`] = {
       `BASE`,
     },
-    [0x67032566] = {
+    [`CLOTHING_M_R2_ACCS_COMPASS_000_TINT_001`] = {
       `BASE`,
     },
     [0x67078CF1] = {
       `BASE`,
     },
-    [0x67491827] = {
+    [`CLOTHING_M_R3_O1_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SOCKS_000_TINT_003`] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0x675C45DB] = {
+    [`CLOTHING_M_R05_L15_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
     [0x676A3198] = {
@@ -2158,24 +2158,24 @@ local WEARABLE_STATES <const> = {
     [0x67B55891] = {
       `BASE`,
     },
-    [0x67BC194F] = {
+    [`CLOTHING_M_R05_L15_COAT_001_TINT_004`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x67CBFD18] = {
+    [`CLOTHING_M_R3_O1_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_402_TINT_008`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x67E2FD4A] = {
+    [`CLOTHING_M_R3_O1_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x67EE5721] = {
+    [`CLOTHING_M_R2_O4_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x67F755E9] = {
+    [`CLOTHING_ITEM_M_HOT_TARGET_SHIRT_000`] = {
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -2197,35 +2197,35 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x67FD8E01] = {
+    [`CLOTHING_M_R2_O2_PANTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x67FDCA02] = {
       `BASE`,
       `MASK_A`,
     },
-    [0x680B9706] = {
+    [`CLOTHING_M_R2_O2_SPATS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x680FB0E9] = {
+    [`CLOTHING_M_R04_L05_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x68332C52] = {
+    [`CLOTHING_M_R3_O2_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x68346A6D] = {
+    [`CLOTHING_M_R05_L20_JOURNALPOUCH_001_TINT_002`] = {
       `BASE`,
     },
-    [0x6846D489] = {
+    [`CLOTHING_M_R2_O1_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x68505575] = {
+    [`CLOTHING_M_R04_L05_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x68DB2AA4] = {
+    [`CLOTHING_M_R2_O3_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0x68E6718A] = {
+    [`CLOTHING_M_R04_L10_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [0x690163C1] = {
@@ -2250,26 +2250,26 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x692B4BB3] = {
+    [`CLOTHING_M_R04_L20_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x6974A5C3] = {
+    [`CLOTHING_M_R2_O3_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [0x6999FE05] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0x69A40DD5] = {
+    [`CLOTHING_M_R04_L10_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
     [`CLOTHING_ITEM_M_HAT_404_TINT_003`] = {
       `BASE`,
     },
-    [0x6A6913CA] = {
+    [`CLOTHING_M_R2_O2_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_008`] = {
@@ -2278,43 +2278,43 @@ local WEARABLE_STATES <const> = {
     [0x6B3773C6] = {
       `BASE`,
     },
-    [0x6B509DD1] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_PANTHER_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x6B7D9BFC] = {
+    [`CLOTHING_M_R1_O5_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x6B977AA7] = {
+    [`CLOTHING_M_R3_O1_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x6BAB96F1] = {
+    [`CLOTHING_M_R1_O5_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O3_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x6BD427CE] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_COUGAR_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x6BF4B18E] = {
+    [`CLOTHING_M_R05_L10_BOOTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0x6C235E6A] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x6C298551] = {
+    [`CLOTHING_M_R1_O4_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x6CBFD272] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_005_TINT_001`] = {
       `BASE`,
     },
-    [0x6CFDBBAE] = {
+    [`CLOTHING_M_R05_L05_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
-    [0x6D12EEA7] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BEAR_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -2331,7 +2331,7 @@ local WEARABLE_STATES <const> = {
       `VEST`,
       `VEST_CUSTOM`,
     },
-    [0x6D4FBD96] = {
+    [`CLOTHING_M_R04_L05_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O2_HAT_000_TINT_006`] = {
@@ -2340,7 +2340,7 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R2_O3_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x6DF3526B] = {
+    [`CLOTHING_M_R1_O1_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O1_HAT_000_TINT_002`] = {
@@ -2354,7 +2354,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [0x6EC15F38] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -2383,16 +2383,16 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_FULL_SLEEVE_COAT_OPEN`,
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
-    [0x6F0C4BC7] = {
+    [`CLOTHING_M_R05_L20_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O1_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x6F65D5A6] = {
+    [`CLOTHING_M_R05_L15_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
-    [0x706C1402] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_311_DBL_TINT_002`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
@@ -2400,22 +2400,22 @@ local WEARABLE_STATES <const> = {
     [0x7087D0D0] = {
       `BASE`,
     },
-    [0x70A28EF9] = {
+    [`CLOTHING_M_R2_O3_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x70F8171E] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_004_TINT_001`] = {
       `BASE`,
     },
-    [0x70FCF026] = {
+    [`CLOTHING_M_R1_O3_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x710F638B] = {
+    [`CLOTHING_M_R04_L10_VEST_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O1_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x711D7D6B] = {
+    [`CLOTHING_M_R04_L05_PANTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x713EB66E] = {
@@ -2426,35 +2426,35 @@ local WEARABLE_STATES <const> = {
       `FOLDED_COLLAR_OVERALL`,
       `FOLDED_COLLAR_VEST`,
     },
-    [0x718D1330] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_010_TINT_001`] = {
       `BASE`,
     },
     [0x7193D494] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x71C58D6D] = {
+    [`CLOTHING_M_R1_O5_PANTS_TINT_004`] = {
       `BASE`,
     },
-    [0x7241EEE5] = {
+    [`CLOTHING_M_R2_O2_ACCS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x72D26B6B] = {
+    [`CLOTHING_M_R2_O4_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x73347066] = {
+    [`CLOTHING_M_R05_L05_HAT_001_TINT_004`] = {
       `BASE`,
     },
-    [0x7386B340] = {
+    [`CLOTHING_M_R3_O2_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x738A0258] = {
+    [`CLOTHING_M_R1_O1_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x738EB58B] = {
+    [`CLOTHING_M_R04_L10_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x73AF434A] = {
+    [`CLOTHING_M_R3_O2_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O3_HAT_000_TINT_002`] = {
@@ -2467,20 +2467,20 @@ local WEARABLE_STATES <const> = {
       `BASE_PONCHO`,
       `DUMMY`,
     },
-    [0x7405ABD5] = {
+    [`CLOTHING_M_R05_L15_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_003`] = {
       `BASE`,
     },
-    [0x7449D008] = {
+    [`CLOTHING_M_R1_O2_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x745A8FA5] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_FOX_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x745F352F] = {
+    [`CLOTHING_M_R04_L15_PANTS_000_TINT_006`] = {
       `BASE`,
     },
     [0x74790121] = {
@@ -2489,85 +2489,85 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `DUMMY`,
     },
-    [0x7479D98F] = {
+    [`CLOTHING_M_R2_O1_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
     [0x7483944C] = {
       `BASE`,
     },
-    [0x7490085A] = {
+    [`CLOTHING_M_R04_L20_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x749BCDD8] = {
+    [`CLOTHING_M_R05_L10_PANTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0x74DBD3F1] = {
+    [`CLOTHING_M_R04_L20_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x74F692EC] = {
+    [`CLOTHING_M_R05_L15_HAT_001_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SOCKS_000_TINT_002`] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0x7521E166] = {
+    [`CLOTHING_M_R05_L15_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
     [0x7553D5ED] = {
       `BASE`,
     },
-    [0x75610E42] = {
+    [`CLOTHING_M_R3_O1_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x758445DC] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_007_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_402_TINT_007`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x75C684CA] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x75DBBC81] = {
+    [`CLOTHING_M_R3_O3_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x75ECA86B] = {
+    [`CLOTHING_M_R3_O3_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x76432A8C] = {
+    [`CLOTHING_M_R2_O2_PANTS_000_TINT_004`] = {
       `BASE`,
     },
     [0x766A0A2B] = {
       `BASE`,
     },
-    [0x767CD7C4] = {
+    [`CLOTHING_ITEM_M_HAT_009_ADV_005`] = {
       `BASE`,
     },
-    [0x76BB684D] = {
+    [`CLOTHING_M_R05_L10_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
     [0x76C72AE8] = {
       `BASE`,
     },
-    [0x77334754] = {
+    [`CLOTHING_M_R2_O3_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0x775BD1AE] = {
+    [`CLOTHING_M_R04_L05_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x77B5E8C8] = {
+    [`CLOTHING_M_R04_L20_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x77DA27D8] = {
+    [`CLOTHING_M_R2_O2_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_007`] = {
       `BASE`,
     },
-    [0x78542A3D] = {
+    [`CLOTHING_ITEM_M_HAT_012_ADV_007`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O1_HAT_000_TINT_002`] = {
@@ -2576,78 +2576,78 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_M_HAT_314_TINT_002`] = {
       `BASE`,
     },
-    [0x78E5B8BA] = {
+    [`CLOTHING_M_R2_O2_SPATS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x78FE1971] = {
+    [`CLOTHING_M_R05_L05_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
     [0x790DCD14] = {
       `BASE`,
     },
-    [0x790DDA13] = {
+    [`CLOTHING_M_R2_O1_SPATS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x79974999] = {
-      `BASE`,
-      `DUELWIELD`,
-    },
-    [0x79DFD44F] = {
-      `BASE`,
-    },
-    [0x79FA338E] = {
-      `BASE`,
-    },
-    [0x7A02028F] = {
-      `BASE`,
-    },
-    [0x7A05F807] = {
-      `BASE`,
-    },
-    [0x7A063B3C] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_GATOR_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x7A49A247] = {
+    [`CLOTHING_M_R1_O3_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7A4EFAC1] = {
+    [`CLOTHING_M_R1_O5_BANDOLIER_000_TINT_002`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R1_O3_BOOTS_000_TINT_004`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R2_O1_BOOTS_000_TINT_004`] = {
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_PANTHER_VAR_002`] = {
+      `BASE`,
+      `DUELWIELD`,
+    },
+    [`CLOTHING_M_R2_O3_UPPR_000_TINT_006`] = {
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_001`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x7A75AF78] = {
+    [`CLOTHING_M_R04_L10_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x7A7B9EDD] = {
+    [`CLOTHING_M_R1_O5_PANTS_TINT_002`] = {
       `BASE`,
     },
-    [0x7ABB18B8] = {
+    [`CLOTHING_M_R05_L05_PANTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x7AE917C5] = {
+    [`CLOTHING_M_R1_O3_SPATS_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O3_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7B15429B] = {
+    [`CLOTHING_M_R04_L15_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [0x7B60D9EA] = {
       `BASE`,
     },
-    [0x7B6FEF18] = {
+    [`CLOTHING_M_R04_L15_VEST_000_TINT_004`] = {
       `BASE`,
     },
     [0x7C0F6824] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x7C374665] = {
+    [`CLOTHING_M_R3_O4_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x7C7C2EFE] = {
+    [`CLOTHING_M_R04_L20_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O3_HAT_000_TINT_005`] = {
@@ -2665,83 +2665,83 @@ local WEARABLE_STATES <const> = {
       `CLOSED_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `CLOSED_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x7CC83E91] = {
+    [`CLOTHING_M_R1_O5_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x7CD7CC8D] = {
+    [`CLOTHING_M_R2_O3_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7D0FD5A2] = {
+    [`CLOTHING_M_R1_O3_CLOAK_000_TINT_003`] = {
       `BASE`,
     },
-    [0x7D2AA35E] = {
+    [`CLOTHING_M_R04_L10_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x7D4FC90D] = {
+    [`CLOTHING_M_R04_L10_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x7D84EFD5] = {
+    [`CLOTHING_ITEM_M_PREDATOR_SATCHEL_001`] = {
       `BASE`,
     },
-    [0x7DB2AADF] = {
+    [`CLOTHING_M_R3_O1_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7DD717EB] = {
+    [`CLOTHING_M_R05_L20_BELT_001_TINT_004`] = {
       `BASE`,
     },
-    [0x7E325609] = {
+    [`CLOTHING_M_R05_L10_BOOTS_001_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O2_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x7E535E59] = {
+    [`CLOTHING_M_R05_L05_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0x7E56BD2E] = {
-      `BASE`,
-      `DUMMY`,
-    },
-    [0x7E658447] = {
-      `BASE`,
-    },
-    [0x7EA308B8] = {
-      `BASE`,
-    },
-    [0x7EDF190A] = {
+    [`CLOTHING_M_R04_L05_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x7EEEC1A7] = {
+    [`CLOTHING_M_R04_L20_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x7F2B2468] = {
+    [`CLOTHING_M_R04_L05_SHIRT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x7F508C09] = {
+    [`CLOTHING_M_R04_L15_ACCS_000_TINT_004`] = {
+      `BASE`,
+      `DUMMY`,
+    },
+    [`CLOTHING_M_R05_L15_JOURNALPOUCH_001_TINT_002`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R3_O1_UPPR_000_TINT_002`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R1_O3_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
     [0x7FD87C78] = {
       `BASE`,
     },
-    [0x800729F0] = {
+    [`CLOTHING_M_R1_O5_PANTS_TINT_005`] = {
       `BASE`,
     },
-    [0x80D7252E] = {
+    [`CLOTHING_M_R3_O1_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x80F22701] = {
+    [`CLOTHING_M_R05_L20_HAT_001_TINT_003`] = {
       `BASE`,
     },
-    [0x8103267A] = {
+    [`CLOTHING_M_SEASON3_HANDWRAPS_001_TINT_001`] = {
       `BASE`,
       `UNDER_GAUNTLET`,
       `UNDER_SLEEVE`,
     },
-    [0x81051FBB] = {
+    [`CLOTHING_M_R1_O1_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x813159A2] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SEASONAL_001_BELT_000`] = {
@@ -2750,17 +2750,17 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R1_O3_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x81F52324] = {
+    [`CLOTHING_M_R04_L20_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_006`] = {
       `BASE`,
     },
-    [0x82442B78] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_FOX_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x826FEF19] = {
+    [`CLOTHING_M_R04_L20_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -2768,54 +2768,54 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x82BE7B4A] = {
+    [`CLOTHING_M_R2_O4_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0x833ED054] = {
-      `BASE`,
-      `DUELWIELD`,
-    },
-    [0x83A0B69A] = {
-      `BASE`,
-    },
-    [0x83BC9AB5] = {
-      `BASE`,
-    },
-    [0x847234D2] = {
-      `BASE`,
-    },
-    [0x847E935E] = {
-      `BASE`,
-    },
-    [0x848A471A] = {
-      `BASE`,
-    },
-    [0x85336F07] = {
-      `BASE`,
-    },
-    [0x8555F2CD] = {
-      `BASE`,
-    },
-    [0x8576E3DB] = {
-      `BASE`,
-    },
-    [0x859A7BD0] = {
-      `BASE`,
-    },
-    [0x85C1BC76] = {
+    [`CLOTHING_M_R05_L15_COAT_001_TINT_006`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x85D1A6E7] = {
+    [`CLOTHING_M_R3_O3_PANTS_000_TINT_001`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R1_O2_BELT_000_TINT_003`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R2_O2_BOOTS_000_TINT_004`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R2_O2_ACCS_001_TINT_001`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R2_O2_PANTS_000_TINT_003`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R05_L10_PANTS_001_TINT_001`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R3_O3_BOOTS_000_TINT_006`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R2_O3_BANDOLIER_000_TINT_004`] = {
+      `BASE`,
+    },
+    [`CLOTHING_M_R2_O1_CLOSECOAT_000_TINT_003`] = {
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BOAR_VAR_001`] = {
+      `BASE`,
+      `DUELWIELD`,
+    },
+    [`CLOTHING_M_R1_O1_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_401_TINT_000`] = {
       `BASE`,
     },
-    [0x85FDECC5] = {
+    [`CLOTHING_M_R04_L05_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x8662C38F] = {
+    [`CLOTHING_M_R05_L05_SPATS_001_TINT_006`] = {
       `BASE`,
     },
     [0x8676FDC2] = {
@@ -2823,50 +2823,50 @@ local WEARABLE_STATES <const> = {
       `MASK_UP`,
       `VEST_CUSTOM`,
     },
-    [0x86835207] = {
+    [`CLOTHING_M_R1_O5_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x86898E7F] = {
+    [`CLOTHING_M_R04_L10_VEST_000_TINT_002`] = {
       `BASE`,
     },
-    [0x86B4A8B1] = {
+    [`CLOTHING_M_R04_L15_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x86D593CE] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_003`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x870F7593] = {
+    [`CLOTHING_M_R1_O2_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x872B5586] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_PANTHER_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_001`] = {
       `BASE`,
     },
-    [0x8814D0AA] = {
+    [`CLOTHING_M_R04_L05_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x886D8682] = {
+    [`CLOTHING_M_R04_L15_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x8890E971] = {
+    [`CLOTHING_M_R1_O1_NECKERCHIEF_000_TINT_006`] = {
       `BASE`,
     },
-    [0x88A4AA86] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x88BBB36A] = {
+    [`CLOTHING_M_R1_O3_SPATS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x88BD3B60] = {
+    [`CLOTHING_M_R1_O5_PANTS_TINT_003`] = {
       `BASE`,
     },
-    [0x88DB74AD] = {
+    [`CLOTHING_M_R04_L05_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [0x88F28C53] = {
@@ -2894,7 +2894,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x89454AAE] = {
+    [`CLOTHING_M_R2_O2_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O1_HAT_000_TINT_005`] = {
@@ -2922,7 +2922,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x8A44EAF4] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_GATOR_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -2932,47 +2932,47 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_M_HAT_314_TINT_001`] = {
       `BASE`,
     },
-    [0x8A74D646] = {
+    [`CLOTHING_M_R05_L15_BOOTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x8A80E2F8] = {
+    [`CLOTHING_M_R3_O4_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x8A81FD04] = {
+    [`CLOTHING_M_R04_L20_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x8A9132D3] = {
+    [`CLOTHING_M_R1_O1_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x8AD91AAC] = {
+    [`CLOTHING_M_R1_O2_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x8AF324C1] = {
+    [`CLOTHING_M_R1_O2_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
     [0x8B07C0EB] = {
       `BASE`,
     },
-    [0x8B505332] = {
+    [`CLOTHING_M_R3_O3_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x8C3D6FB6] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
-    [0x8CA2B6B3] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_003_TINT_001`] = {
       `BASE`,
     },
-    [0x8CAEF4A6] = {
+    [`CLOTHING_ITEM_M_HOT_TARGET_COAT_000`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x8D0181FA] = {
+    [`CLOTHING_M_R2_O1_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x8D06AD45] = {
+    [`CLOTHING_M_R1_O2_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x8D484472] = {
+    [`CLOTHING_M_R1_O5_PANTS_TINT_006`] = {
       `BASE`,
     },
     [0x8D490018] = {
@@ -2981,13 +2981,13 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_M_HAT_229_TINT_008`] = {
       `BASE`,
     },
-    [0x8D6EC0EF] = {
+    [`CLOTHING_M_R3_O1_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x8D70FC94] = {
+    [`CLOTHING_M_R05_L05_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
-    [0x8DB52B0E] = {
+    [`CLOTHING_M_R2_O1_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_NECKWEAR_401_TINT_000`] = {
@@ -3007,42 +3007,42 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R2_O3_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x8F0C74C0] = {
+    [`CLOTHING_M_R2_O2_VEST_000_TINT_001`] = {
       `BASE`,
     },
-    [0x8F153A67] = {
+    [`CLOTHING_M_R05_L20_BELT_001_TINT_005`] = {
       `BASE`,
     },
     [0x8F278E54] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x8F2FC1A1] = {
+    [`CLOTHING_M_R05_L05_PANTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x8F4E75DC] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0x8F60594D] = {
+    [`CLOTHING_M_R04_L10_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x8F71587D] = {
+    [`CLOTHING_M_R05_HEADBAND_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
       `LARGE`,
       `WIDER`,
     },
-    [0x8F814E7C] = {
+    [`CLOTHING_M_R3_O1_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x900490A4] = {
+    [`CLOTHING_M_R2_O1_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x90293ED6] = {
+    [`CLOTHING_M_R2_O2_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x90442F13] = {
+    [`CLOTHING_M_R1_O3_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x9064F05F] = {
@@ -3069,41 +3069,41 @@ local WEARABLE_STATES <const> = {
       `HEAD_028`,
       `UNDER_BANDANA`,
     },
-    [0x9070AC53] = {
+    [`CLOTHING_M_R04_L05_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x90A0650A] = {
+    [`CLOTHING_M_R05_L15_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
-    [0x90E6861E] = {
+    [`CLOTHING_M_R1_O1_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x9113C161] = {
+    [`CLOTHING_M_R04_L20_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x9151C8D8] = {
+    [`CLOTHING_M_R05_L20_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
-    [0x9232052D] = {
+    [`CLOTHING_M_R04_L05_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_010`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x92609F97] = {
+    [`CLOTHING_M_R05_L10_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x9261B7FF] = {
+    [`CLOTHING_M_R1_O2_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x926DFC3B] = {
+    [`CLOTHING_M_R2_ACCS_COMPASS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x92C8E397] = {
+    [`CLOTHING_M_R2_O2_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x92F6AC10] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_004`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -3114,20 +3114,20 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R2_O1_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x93C85883] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BOAR_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x93FC9491] = {
+    [`CLOTHING_M_R1_O1_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O1_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x944F092D] = {
+    [`CLOTHING_M_R1_O3_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x9457CF9F] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_FOX_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -3136,7 +3136,7 @@ local WEARABLE_STATES <const> = {
       `PONCHO_BULKY`,
       `PONCHO_VEST`,
     },
-    [0x948C2A84] = {
+    [`CLOTHING_M_R04_L10_VEST_000_TINT_005`] = {
       `BASE`,
     },
     [0x950C0A49] = {
@@ -3146,13 +3146,13 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x958A2F0F] = {
+    [`CLOTHING_M_R2_O1_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x95BA306E] = {
+    [`CLOTHING_M_R1_O2_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x95EB6663] = {
+    [`CLOTHING_M_R04_L10_ACCS_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -3160,16 +3160,16 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x9631F4DA] = {
+    [`CLOTHING_M_R3_O1_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x9654F1AA] = {
+    [`CLOTHING_M_R1_O5_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x9698406C] = {
+    [`CLOTHING_M_R1_O2_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x96B937D3] = {
+    [`CLOTHING_M_R2_O2_ACCS_001_TINT_002`] = {
       `BASE`,
     },
     [0x97832569] = {
@@ -3178,13 +3178,13 @@ local WEARABLE_STATES <const> = {
     [0x978E6C76] = {
       `BASE`,
     },
-    [0x97981CDA] = {
+    [`CLOTHING_M_R05_L20_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
-    [0x97B40D6B] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_002_TINT_001`] = {
       `BASE`,
     },
-    [0x97BC6EBA] = {
+    [`CLOTHING_M_R3_O3_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
     [0x980B303D] = {
@@ -3194,13 +3194,13 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0x981FCB83] = {
+    [`CLOTHING_M_R1_O1_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x98256714] = {
+    [`CLOTHING_M_R05_L05_SPATS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x9845E1F6] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_003_TINT_001`] = {
       `BASE`,
     },
     [0x984C091F] = {
@@ -3213,7 +3213,7 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_M_R1_O2_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x98B7B8EB] = {
+    [`CLOTHING_M_R04_L20_HAT_000_TINT_001`] = {
       `BASE`,
     },
     [0x98E36C5F] = {
@@ -3222,35 +3222,35 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `DUMMY`,
     },
-    [0x98FC9472] = {
+    [`CLOTHING_M_R1_O4_CLOAK_000_TINT_001`] = {
       `BASE`,
     },
-    [0x999B5ED1] = {
+    [`CLOTHING_M_R2_O1_ACCS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x99C48ADA] = {
+    [`CLOTHING_M_R04_L15_HAT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_401_TINT_006`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x99E945EF] = {
+    [`CLOTHING_M_R3_O3_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_004`] = {
       `BASE`,
     },
-    [0x9A208AFC] = {
+    [`CLOTHING_M_R2_O2_VEST_000_TINT_006`] = {
       `BASE`,
     },
-    [0x9A2E160E] = {
+    [`CLOTHING_M_R05_L05_JOURNALPOUCH_001_TINT_002`] = {
       `BASE`,
     },
-    [0x9A6C4E15] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x9AA788F7] = {
+    [`CLOTHING_ITEM_M_PRISON_SHOES_01`] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
@@ -3258,37 +3258,37 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_SPURS`,
     },
-    [0x9B2DEE7F] = {
+    [`CLOTHING_M_R2_O2_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x9B4EDF9C] = {
+    [`CLOTHING_M_R05_L15_HAT_001_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_005`] = {
       `BASE`,
     },
-    [0x9BD74516] = {
+    [`CLOTHING_M_R1_O3_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
     [0x9CB46444] = {
       `BASE`,
     },
-    [0x9D3B2AB4] = {
+    [`CLOTHING_M_R2_O1_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x9D8BF7A9] = {
+    [`CLOTHING_M_R3_O3_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x9DA4C9D4] = {
+    [`CLOTHING_M_R1_O3_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x9DE197AE] = {
+    [`CLOTHING_M_R3_O2_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x9E454B65] = {
+    [`CLOTHING_M_R1_O2_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x9E636C1F] = {
+    [`CLOTHING_M_R3_O3_PANTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x9E7FC451] = {
@@ -3314,7 +3314,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x9E912519] = {
+    [`CLOTHING_M_R2_O1_SPATS_000_TINT_004`] = {
       `BASE`,
     },
     [0x9EAAA73D] = {
@@ -3325,7 +3325,7 @@ local WEARABLE_STATES <const> = {
     [0x9F17A3B5] = {
       `BASE`,
     },
-    [0x9F192283] = {
+    [`CLOTHING_M_R1_O1_PANTS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_229_TINT_007`] = {
@@ -3334,60 +3334,60 @@ local WEARABLE_STATES <const> = {
     [0x9F54DFB9] = {
       `BASE`,
     },
-    [0x9F59C5F7] = {
+    [`CLOTHING_M_R2_O4_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x9F7CDD7D] = {
+    [`CLOTHING_M_R2_O2_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x9F82DE89] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_012_TINT_001`] = {
       `BASE`,
     },
-    [0x9F958C0E] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BUCK_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x9F97E564] = {
+    [`CLOTHING_M_R05_L20_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
-    [0x9FF4A7ED] = {
+    [`CLOTHING_M_R04_L20_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_314_TINT_005`] = {
       `BASE`,
     },
-    [0xA0649C75] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_002_TINT_001`] = {
       `BASE`,
     },
-    [0xA064A192] = {
+    [`CLOTHING_M_R04_L05_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA066640E] = {
+    [`CLOTHING_M_R05_L05_PANTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0xA07CC26D] = {
+    [`CLOTHING_M_R04_L10_VEST_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA0800EEA] = {
+    [`CLOTHING_M_R3_O4_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xA08EED0B] = {
+    [`CLOTHING_M_R2_O2_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA0BD0B44] = {
+    [`CLOTHING_M_R05_L15_COAT_001_TINT_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [0xA0DBE2C7] = {
       `BASE`,
     },
-    [0xA0EF165A] = {
+    [`CLOTHING_M_R3_O2_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA1264647] = {
+    [`CLOTHING_M_R2_O1_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA15448CB] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_005`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -3399,22 +3399,22 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUMMY`,
     },
-    [0xA1AAFCF0] = {
+    [`CLOTHING_M_R05_HEADBAND_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
       `LARGE`,
       `WIDER`,
     },
-    [0xA1EAC228] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_007_TINT_001`] = {
       `BASE`,
     },
-    [0xA1EE831E] = {
+    [`CLOTHING_M_R3_O3_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA22C1C33] = {
+    [`CLOTHING_M_R2_O1_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA2B67896] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_311_DBL_TINT_003`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
@@ -3432,7 +3432,7 @@ local WEARABLE_STATES <const> = {
     [0xA3EBA3EA] = {
       `BASE`,
     },
-    [0xA3F1679F] = {
+    [`CLOTHING_M_R04_L10_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O2_HAT_000_TINT_003`] = {
@@ -3448,17 +3448,17 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0xA48CB6C3] = {
+    [`CLOTHING_M_R05_L20_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
-    [0xA4BD0A0A] = {
+    [`CLOTHING_M_R04_L05_ACCS_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xA532A1B6] = {
+    [`CLOTHING_M_R04_L15_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA5483707] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_005_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_314_TINT_008`] = {
@@ -3470,40 +3470,40 @@ local WEARABLE_STATES <const> = {
     [0xA6F0AE12] = {
       `BASE`,
     },
-    [0xA799E150] = {
+    [`CLOTHING_M_R3_O3_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA7A2AACF] = {
+    [`CLOTHING_M_R1_O3_CLOAK_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA7F25A45] = {
+    [`CLOTHING_M_R2_O2_ACCS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xA7F31A2D] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_007_TINT_001`] = {
       `BASE`,
     },
-    [0xA8CDEAD8] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA8E8FD6C] = {
+    [`CLOTHING_M_R2_O1_ACCS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xA8EB9902] = {
+    [`CLOTHING_M_R04_L15_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xA92781AB] = {
+    [`CLOTHING_M_R3_O3_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xA93A7B73] = {
+    [`CLOTHING_M_R05_L15_HAT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xA9761A3F] = {
+    [`CLOTHING_M_R04_L15_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA99AE09D] = {
+    [`CLOTHING_M_R1_O3_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA9C17D84] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_002_TINT_001`] = {
       `BASE`,
     },
     [0xA9EE6C23] = {
@@ -3512,13 +3512,13 @@ local WEARABLE_STATES <const> = {
       `LARGE`,
       `WIDER`,
     },
-    [0xA9FE6F40] = {
+    [`CLOTHING_M_R1_O1_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xAA183BF9] = {
+    [`CLOTHING_M_R3_O3_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xAA3B85F4] = {
+    [`CLOTHING_M_R05_L20_PANTS_001_TINT_006`] = {
       `BASE`,
     },
     [0xAA79605C] = {
@@ -3529,7 +3529,7 @@ local WEARABLE_STATES <const> = {
     [0xAA7FAD86] = {
       `BASE`,
     },
-    [0xAA94BFB1] = {
+    [`CLOTHING_M_R3_O2_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
     [0xAAAE96DB] = {
@@ -3544,59 +3544,59 @@ local WEARABLE_STATES <const> = {
       `CLOSED_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `CLOSED_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0xAB09F250] = {
+    [`CLOTHING_M_R05_L20_BELT_001_TINT_003`] = {
       `BASE`,
     },
-    [0xAB395148] = {
+    [`CLOTHING_M_R05_L10_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
-    [0xAB7E20D7] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_007_TINT_001`] = {
       `BASE`,
     },
-    [0xAC7BAAF6] = {
+    [`CLOTHING_M_R05_L05_SUSPENDERS_001_TINT_002`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xACC4863B] = {
+    [`CLOTHING_M_R05_L10_VEST_001_TINT_005`] = {
       `BASE`,
     },
-    [0xACE5263E] = {
+    [`CLOTHING_M_R04_L15_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xACF94F99] = {
+    [`CLOTHING_M_R04_L15_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xAD3BF828] = {
+    [`CLOTHING_M_R1_O1_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xAD624B0D] = {
+    [`CLOTHING_M_R1_O2_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
     [0xADA20E16] = {
       `BASE`,
     },
-    [0xADA5222C] = {
+    [`CLOTHING_M_R2_O2_SPATS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xADB89CCD] = {
+    [`CLOTHING_M_R05_L15_BOOTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0xADE2EB8B] = {
+    [`CLOTHING_M_R2_O3_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xAE36AA57] = {
+    [`CLOTHING_M_R3_O4_BELT_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O2_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xAE7FFC39] = {
+    [`CLOTHING_M_R04_L20_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xAEB52702] = {
+    [`CLOTHING_M_R3_O1_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xAEF627B6] = {
+    [`CLOTHING_M_R05_L15_COAT_001_TINT_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -3607,50 +3607,50 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xAF1FB79B] = {
+    [`CLOTHING_M_R05_L10_BOOTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0xAF2F5952] = {
+    [`CLOTHING_M_R2_O3_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
     [0xAF4E5181] = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0xAF72CF23] = {
+    [`CLOTHING_M_R2_O1_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xAFA9FA9F] = {
+    [`CLOTHING_M_R04_L15_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xAFB17DF2] = {
+    [`CLOTHING_M_R2_O2_UPPR_000_TINT_005`] = {
       `BASE`,
     },
     [0xAFCFA733] = {
       `BASE`,
     },
-    [0xAFE89783] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_312_DBL_TINT_003`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0xAFEDEB4D] = {
+    [`CLOTHING_M_R04_L05_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xB0358587] = {
+    [`CLOTHING_M_R05_L20_HAT_001_TINT_001`] = {
       `BASE`,
     },
-    [0xB043C88B] = {
+    [`CLOTHING_M_R04_L20_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xB0550940] = {
+    [`CLOTHING_M_R3_RING_000_TINT_003`] = {
       `BASE`,
     },
-    [0xB0752083] = {
+    [`CLOTHING_M_R1_O5_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0xB07B48ED] = {
+    [`CLOTHING_M_R2_O1_SPATS_000_TINT_005`] = {
       `BASE`,
     },
     [0xB0F65BFD] = {
@@ -3671,14 +3671,14 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xB1851A35] = {
+    [`CLOTHING_M_R05_L05_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
     [0xB196B7B9] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xB19A02D8] = {
+    [`CLOTHING_M_R04_L10_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [0xB1D084B0] = {
@@ -3697,7 +3697,7 @@ local WEARABLE_STATES <const> = {
       `VEST_COAT_OPEN`,
       `VEST_CUSTOM`,
     },
-    [0xB1E57776] = {
+    [`CLOTHING_M_R05_TRINKET_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_402_TINT_000`] = {
@@ -3707,14 +3707,14 @@ local WEARABLE_STATES <const> = {
     [0xB220C9C7] = {
       `BASE`,
     },
-    [0xB36888C3] = {
+    [`CLOTHING_M_R1_O3_SPATS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB39794E1] = {
+    [`CLOTHING_M_R05_L15_EYEWEAR_001_TINT_004`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xB3D51DAF] = {
+    [`CLOTHING_M_R04_L20_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [0xB3EEC064] = {
@@ -3724,19 +3724,19 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0xB4038D1B] = {
+    [`CLOTHING_M_R05_L20_HAT_001_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_M_R2_O2_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB41E9A5E] = {
+    [`CLOTHING_M_R05_L20_PANTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0xB4332376] = {
+    [`CLOTHING_M_R05_L15_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
-    [0xB4690128] = {
+    [`CLOTHING_M_R04_L15_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O3_HAT_000_TINT_001`] = {
@@ -3746,24 +3746,24 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xB4D27CE0] = {
+    [`CLOTHING_M_R1_O2_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB4F2052B] = {
+    [`CLOTHING_M_R04_L15_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xB4F2BD87] = {
+    [`CLOTHING_M_R04_L10_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xB53482BF] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_004_TINT_001`] = {
       `BASE`,
     },
     [0xB557E592] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xB57ADB2F] = {
+    [`CLOTHING_M_R2_O1_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
     [0xB5CDE133] = {
@@ -3774,26 +3774,26 @@ local WEARABLE_STATES <const> = {
     [0xB5EA628C] = {
       `BASE`,
     },
-    [0xB64843E1] = {
+    [`CLOTHING_M_R04_L15_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xB6719125] = {
+    [`CLOTHING_M_R1_RING_001_TINT_001`] = {
       `BASE`,
     },
-    [0xB68A62BB] = {
+    [`CLOTHING_M_R04_L15_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB6AB5B00] = {
+    [`CLOTHING_M_R05_L20_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_224_TINT_005`] = {
       `BASE`,
     },
-    [0xB6FBAE87] = {
+    [`CLOTHING_M_R04_L05_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xB6FCD794] = {
+    [`CLOTHING_M_R1_O4_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_224_TINT_001`] = {
@@ -3802,27 +3802,27 @@ local WEARABLE_STATES <const> = {
     [0xB7DDDE39] = {
       `BASE`,
     },
-    [0xB7F28C1D] = {
+    [`CLOTHING_M_R05_L20_BELT_001_TINT_001`] = {
       `BASE`,
     },
-    [0xB81303D1] = {
+    [`CLOTHING_M_R05_TRINKET_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB816CE15] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_001_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_MASK_009_VAR_011`] = {
       `BASE`,
     },
-    [0xB8475D26] = {
+    [`CLOTHING_M_R1_O1_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0xB84B23BF] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_311_DBL_TINT_001`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0xB87F227B] = {
+    [`CLOTHING_M_R05_L20_PANTS_001_TINT_005`] = {
       `BASE`,
     },
     [0xB893A2DC] = {
@@ -3835,79 +3835,79 @@ local WEARABLE_STATES <const> = {
     [0xB8C1D1B4] = {
       `BASE`,
     },
-    [0xB8E37861] = {
+    [`CLOTHING_M_R05_L05_BOOTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0xB8E3F90B] = {
+    [`CLOTHING_M_R2_O4_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xB94B507C] = {
+    [`CLOTHING_M_R04_L05_VEST_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB9CD7506] = {
+    [`CLOTHING_M_R04_L10_VEST_000_TINT_004`] = {
       `BASE`,
     },
-    [0xBA33FEC8] = {
+    [`CLOTHING_M_R2_O2_ACCS_001_TINT_004`] = {
       `BASE`,
     },
-    [0xBA84D0F4] = {
+    [`CLOTHING_M_R3_O2_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xBAD190E6] = {
+    [`CLOTHING_M_R1_O1_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xBB6D22C7] = {
+    [`CLOTHING_M_R2_O2_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xBB824903] = {
+    [`CLOTHING_M_R05_L05_SUSPENDERS_001_TINT_003`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xBB8B3872] = {
+    [`CLOTHING_M_R05_L15_BOOTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0xBBEF7111] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_006_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SOCKS_000_TINT_001`] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0xBC52606D] = {
+    [`CLOTHING_M_R3_O3_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xBCB6DDBE] = {
+    [`CLOTHING_M_R1_O1_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xBCE0531C] = {
+    [`CLOTHING_M_R05_L10_BOOTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0xBD184DD2] = {
+    [`CLOTHING_M_R04_L10_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xBD1FFF39] = {
+    [`CLOTHING_M_R1_O2_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_230_TINT_002`] = {
       `BASE`,
     },
-    [0xBD56A1F9] = {
+    [`CLOTHING_M_R05_L05_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0xBD591941] = {
+    [`CLOTHING_M_R2_O2_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xBD67C467] = {
+    [`CLOTHING_M_R3_O1_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xBDDEA96F] = {
+    [`CLOTHING_M_R05_L15_EYEWEAR_001_TINT_003`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_HAT_314_TINT_003`] = {
       `BASE`,
     },
-    [0xBE89B3DC] = {
+    [`CLOTHING_M_R05_L05_SPATS_001_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_229_TINT_002`] = {
@@ -3928,30 +3928,30 @@ local WEARABLE_STATES <const> = {
     [0xBF8F82B2] = {
       `BASE`,
     },
-    [0xBFDB8F7C] = {
+    [`CLOTHING_M_R2_O3_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC0177B04] = {
+    [`CLOTHING_M_R05_L10_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_004`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xC0839327] = {
+    [`CLOTHING_M_R3_O3_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xC0C7EB2A] = {
+    [`CLOTHING_M_R1_O4_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xC0CC2A32] = {
+    [`CLOTHING_M_R3_RING_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC12FA22D] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_ELK_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xC15DB8C0] = {
+    [`CLOTHING_M_R04_L20_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
     [0xC1644333] = {
@@ -3959,29 +3959,29 @@ local WEARABLE_STATES <const> = {
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0xC17349C8] = {
+    [`CLOTHING_M_R2_O2_SPATS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC18703DF] = {
+    [`CLOTHING_M_R04_L20_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xC1B7F3AD] = {
+    [`CLOTHING_M_R2_O1_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xC1BE7014] = {
+    [`CLOTHING_M_R1_O1_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC1C5A57D] = {
+    [`CLOTHING_M_R1_O3_SPATS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xC1D5D08E] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BUCK_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xC206229B] = {
+    [`CLOTHING_M_R2_O2_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xC21512AF] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_003`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -3995,44 +3995,44 @@ local WEARABLE_STATES <const> = {
     [0xC2242F13] = {
       `BASE`,
     },
-    [0xC225EC42] = {
+    [`CLOTHING_M_R2_O1_SPATS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xC28FB92E] = {
+    [`CLOTHING_M_R05_L15_PANTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0xC29CADCF] = {
+    [`CLOTHING_M_R3_RING_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_M_R1_O1_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xC2A81B12] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_COYOTE_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xC2EFAAFB] = {
+    [`CLOTHING_M_R05_L20_HAT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xC2F0198F] = {
+    [`CLOTHING_M_R05_TRINKET_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC33576B3] = {
+    [`CLOTHING_M_R1_O2_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0xC3876F12] = {
+    [`CLOTHING_M_R04_L20_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xC3C41616] = {
+    [`CLOTHING_M_R1_O3_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [0xC3F26D6A] = {
       `BASE`,
     },
-    [0xC4875039] = {
+    [`CLOTHING_M_R04_L15_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xC48ED94A] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_COUGAR_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -4042,143 +4042,143 @@ local WEARABLE_STATES <const> = {
     [0xC50EAB2C] = {
       `BASE`,
     },
-    [0xC5E8D324] = {
+    [`CLOTHING_M_R04_L15_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xC5E9B885] = {
+    [`CLOTHING_M_R05_L10_VEST_001_TINT_006`] = {
       `BASE`,
     },
-    [0xC654286D] = {
+    [`CLOTHING_M_R05_L10_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_401_TINT_005`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xC6CE4D35] = {
+    [`CLOTHING_M_R1_O5_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
     [0xC734C889] = {
       `BASE`,
     },
-    [0xC7AC7F92] = {
+    [`CLOTHING_M_R2_O1_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0xC7D65C20] = {
+    [`CLOTHING_M_R04_L15_PANTS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O3_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xC7FDE74C] = {
+    [`CLOTHING_M_R04_L15_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xC80366AD] = {
+    [`CLOTHING_M_R2_O2_VEST_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_224_TINT_006`] = {
       `BASE`,
     },
-    [0xC827CADB] = {
+    [`CLOTHING_M_R04_L10_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xC8C36F6C] = {
+    [`CLOTHING_M_R04_L05_VEST_000_TINT_001`] = {
       `BASE`,
     },
-    [0xC8C77F38] = {
+    [`CLOTHING_M_R05_L20_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0xC95098C3] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_007`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
     [`CLOTHING_ITEM_M_HAT_224_TINT_002`] = {
       `BASE`,
     },
-    [0xC99989B6] = {
+    [`CLOTHING_M_R1_O1_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xC9C76891] = {
+    [`CLOTHING_ITEM_M_ROUGHRIDER_BELT_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `DUMMY`,
     },
-    [0xCA3F304B] = {
+    [`CLOTHING_M_R05_L10_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
     [0xCA4D74CB] = {
       `BASE`,
     },
-    [0xCA534270] = {
+    [`CLOTHING_M_R05_L15_EYEWEAR_001_TINT_001`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xCA722D3A] = {
+    [`CLOTHING_M_R04_L15_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
     [0xCAAA6F2E] = {
       `BASE`,
     },
-    [0xCADDB9FD] = {
+    [`CLOTHING_M_R1_RING_001_TINT_004`] = {
       `BASE`,
     },
-    [0xCADEE95F] = {
+    [`CLOTHING_M_R04_L10_HAT_000_TINT_004`] = {
       `BASE`,
     },
     [0xCAE4D9F4] = {
       `BASE`,
     },
-    [0xCB004896] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_HAT_407_VAR_000`] = {
       `BASE`,
     },
-    [0xCB1596B4] = {
+    [`CLOTHING_M_R2_O3_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [0xCB88C9AA] = {
       `BASE`,
       `POMADE`,
     },
-    [0xCBA384F0] = {
+    [`CLOTHING_M_R05_L20_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
-    [0xCBA8733B] = {
+    [`CLOTHING_M_R3_O2_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xCBA9E43A] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BUCK_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xCC44030F] = {
+    [`CLOTHING_M_R3_O2_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
     [0xCC8CBCDF] = {
       `BASE`,
     },
-    [0xCC933469] = {
+    [`CLOTHING_M_R1_O1_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xCC9E4321] = {
+    [`CLOTHING_M_R1_O5_PANTS_TINT_001`] = {
       `BASE`,
     },
-    [0xCD594C2F] = {
+    [`CLOTHING_M_R05_L20_PANTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0xCD682E7B] = {
+    [`CLOTHING_M_R05_TRINKET_000_TINT_003`] = {
       `BASE`,
     },
-    [0xCDE73190] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_COYOTE_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [0xCE47D1B8] = {
       `BASE`,
     },
-    [0xCE71A9F5] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BIGHORNRAM_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xCE767113] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_RINGR_400_VAR_000`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_305_TINT_010`] = {
@@ -4205,25 +4205,25 @@ local WEARABLE_STATES <const> = {
       `VEST_COAT_OPEN`,
       `VEST_CUSTOM`,
     },
-    [0xCEFD6664] = {
+    [`CLOTHING_M_R3_O1_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xCF075631] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_008_TINT_001`] = {
       `BASE`,
     },
-    [0xCF08455C] = {
+    [`CLOTHING_M_R05_L05_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
-    [0xCF12F781] = {
+    [`CLOTHING_M_R05_L10_BOOTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0xCF51D4A8] = {
+    [`CLOTHING_M_R04_L20_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0xCF585579] = {
+    [`CLOTHING_M_R05_L05_SPATS_001_TINT_002`] = {
       `BASE`,
     },
-    [0xCF6C22D2] = {
+    [`CLOTHING_M_R2_O1_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [0xCFA4452C] = {
@@ -4233,13 +4233,13 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xCFA84464] = {
+    [`CLOTHING_M_R05_L20_HAT_001_TINT_004`] = {
       `BASE`,
     },
-    [0xD009136F] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_003_TINT_001`] = {
       `BASE`,
     },
-    [0xD05DC2AD] = {
+    [`CLOTHING_M_R1_O3_SPATS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O1_HAT_000_TINT_004`] = {
@@ -4252,58 +4252,58 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xD136677C] = {
+    [`CLOTHING_M_R1_O5_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xD1974FE0] = {
+    [`CLOTHING_M_R05_L10_VEST_001_TINT_003`] = {
       `BASE`,
     },
-    [0xD1B12ADD] = {
+    [`CLOTHING_M_R04_L20_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD1C78540] = {
+    [`CLOTHING_M_R05_L05_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
-    [0xD1E0DAF0] = {
+    [`CLOTHING_M_R05_L05_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_314_TINT_006`] = {
       `BASE`,
     },
     [0xD1F2402B] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0xD23074E1] = {
+    [`CLOTHING_M_R3_O2_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0xD244EB6B] = {
+    [`CLOTHING_M_R2_O2_SPATS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_224_TINT_007`] = {
       `BASE`,
     },
-    [0xD25EB482] = {
+    [`CLOTHING_M_R2_O3_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xD2855CBC] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_312_DBL_TINT_001`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0xD2C0FC3C] = {
+    [`CLOTHING_M_R2_O2_VEST_000_TINT_004`] = {
       `BASE`,
     },
-    [0xD2CAD347] = {
+    [`CLOTHING_M_R05_L15_EYEWEAR_001_TINT_006`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xD2E24E5A] = {
+    [`CLOTHING_M_R3_RING_000_TINT_001`] = {
       `BASE`,
     },
-    [0xD2F545B8] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_ELK_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -4314,29 +4314,29 @@ local WEARABLE_STATES <const> = {
     [0xD3503E98] = {
       `BASE`,
     },
-    [0xD37F1CA8] = {
+    [`CLOTHING_M_R04_L15_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_224_TINT_003`] = {
       `BASE`,
     },
-    [0xD4837059] = {
+    [`CLOTHING_M_R04_L15_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xD4DA3975] = {
+    [`CLOTHING_M_R2_O3_PANTS_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xD52C2F2F] = {
+    [`CLOTHING_M_R04_L05_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xD592C6F2] = {
+    [`CLOTHING_M_R05_L10_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
-    [0xD59EFD7C] = {
+    [`CLOTHING_M_R05_L05_SUSPENDERS_001_TINT_005`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -4354,26 +4354,26 @@ local WEARABLE_STATES <const> = {
       `UNDER_SPATS`,
       `UNDER_SPATS_UNDER_ARMOR`,
     },
-    [0xD5D3C5CB] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_004_TINT_001`] = {
       `BASE`,
     },
-    [0xD5E61C05] = {
+    [`CLOTHING_M_R2_O1_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0xD68CF98D] = {
+    [`CLOTHING_M_R04_L15_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD6FB09E0] = {
+    [`CLOTHING_M_R3_O2_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xD7370068] = {
+    [`CLOTHING_M_R05_L05_SUSPENDERS_001_TINT_001`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xD7ACDB46] = {
+    [`CLOTHING_M_R2_O2_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD7C1D2C4] = {
+    [`CLOTHING_M_R05_L05_PANTS_001_TINT_001`] = {
       `BASE`,
     },
     [0xD7D4E5CB] = {
@@ -4383,23 +4383,23 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xD7D74E3D] = {
+    [`CLOTHING_M_R2_O2_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xD867A583] = {
+    [`CLOTHING_M_R2_O4_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0xD86A0475] = {
+    [`CLOTHING_M_R04_L10_HAT_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_229_TINT_001`] = {
       `BASE`,
     },
-    [0xD8A73FD3] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_002`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xD8A7A217] = {
+    [`CLOTHING_M_R1_O5_BOOTS_TINT_001`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
@@ -4407,42 +4407,42 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_M_SEASONAL_000_BELT_000`] = {
       `BASE`,
     },
-    [0xD8D95EA7] = {
+    [`CLOTHING_M_R1_O4_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0xD934DB63] = {
+    [`CLOTHING_M_R05_L15_HAT_001_TINT_006`] = {
       `BASE`,
     },
-    [0xD9377C38] = {
+    [`CLOTHING_M_R05_L15_COAT_001_TINT_005`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xD9641720] = {
+    [`CLOTHING_M_R1_O1_PANTS_000_TINT_001`] = {
       `BASE`,
     },
     [0xDA310F65] = {
       `BASE`,
     },
-    [0xDA8561BC] = {
+    [`CLOTHING_M_R05_L10_VEST_001_TINT_004`] = {
       `BASE`,
     },
-    [0xDAFF9855] = {
+    [`CLOTHING_M_R3_O4_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0xDB3341D7] = {
+    [`CLOTHING_M_R04_L05_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xDB93E8A4] = {
+    [`CLOTHING_M_R05_L20_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xDBA99B2A] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_MOOSE_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xDBB2BDA2] = {
+    [`CLOTHING_M_R2_O4_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xDBD1A1E3] = {
+    [`CLOTHING_M_R04_L20_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -4453,50 +4453,50 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xDC2F9ADF] = {
+    [`CLOTHING_M_R1_O4_CLOAK_000_TINT_005`] = {
       `BASE`,
     },
     [0xDCA77D79] = {
       `BASE`,
     },
-    [0xDCCF85D0] = {
+    [`CLOTHING_M_R3_O2_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
     [0xDD52D42F] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0xDDD01366] = {
+    [`CLOTHING_M_R2_O1_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xDE21578D] = {
+    [`CLOTHING_M_R04_L15_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xDE3413BC] = {
+    [`CLOTHING_M_R04_L15_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xDE6CAD77] = {
+    [`CLOTHING_M_R2_O1_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xDEC03E51] = {
+    [`CLOTHING_M_R04_L20_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xDF160091] = {
+    [`CLOTHING_M_R3_O4_RING_000_TINT_001`] = {
       `BASE`,
     },
-    [0xDF4CB95A] = {
+    [`CLOTHING_ITEM_M_BUCKLE_NATURALIST_002_TINT_001`] = {
       `BASE`,
     },
-    [0xDFEDE727] = {
+    [`CLOTHING_M_R05_L05_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
-    [0xE02AA008] = {
+    [`CLOTHING_M_R1_RING_000_TINT_004`] = {
       `BASE`,
     },
-    [0xE0358F3A] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_WOLF_VAR_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -4507,31 +4507,31 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xE0FB77FB] = {
+    [`CLOTHING_M_R04_L20_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xE10B1C3F] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_006_TINT_001`] = {
       `BASE`,
     },
-    [0xE18FDC43] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE1CD68AE] = {
+    [`CLOTHING_M_R05_L20_HAT_001_TINT_005`] = {
       `BASE`,
     },
-    [0xE1E42E4F] = {
+    [`CLOTHING_M_R3_O2_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xE210CABB] = {
+    [`CLOTHING_M_R05_L05_BOOTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0xE2117AEB] = {
+    [`CLOTHING_M_R05_L05_SPATS_001_TINT_001`] = {
       `BASE`,
     },
-    [0xE2491F28] = {
+    [`CLOTHING_M_R1_O2_SPATS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xE2A6E112] = {
+    [`CLOTHING_M_R05_L10_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
     [0xE385560A] = {
@@ -4554,7 +4554,7 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_M_HAT_224_TINT_008`] = {
       `BASE`,
     },
-    [0xE3E6CF48] = {
+    [`CLOTHING_M_R04_L20_HAT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_229_TINT_003`] = {
@@ -4564,27 +4564,27 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xE44DD860] = {
+    [`CLOTHING_M_R2_O3_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xE4539772] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_WOLF_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xE456C936] = {
+    [`CLOTHING_M_R2_O3_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xE4B4E28D] = {
+    [`CLOTHING_M_R05_L10_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xE51477DA] = {
+    [`CLOTHING_M_R05_L15_EYEWEAR_001_TINT_005`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xE51CD7A0] = {
+    [`CLOTHING_M_R1_O3_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0xE58BE65E] = {
+    [`CLOTHING_M_R04_L15_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -4598,33 +4598,33 @@ local WEARABLE_STATES <const> = {
     [0xE5BD82FE] = {
       `BASE`,
     },
-    [0xE622F53F] = {
+    [`CLOTHING_M_R05_L15_HAT_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_224_TINT_004`] = {
       `BASE`,
     },
-    [0xE631689A] = {
+    [`CLOTHING_M_R05_L20_BELT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xE65C7ED9] = {
+    [`CLOTHING_M_R05_L20_PANTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0xE66759E0] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BIGHORNRAM_VAR_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xE688DCD2] = {
+    [`CLOTHING_M_R2_O3_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xE695DBB0] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_005`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xE6A36755] = {
+    [`CLOTHING_M_R05_L20_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
-    [0xE6A3A0E8] = {
+    [`CLOTHING_M_R04_L10_HAT_000_TINT_002`] = {
       `BASE`,
     },
     [0xE6AC78F2] = {
@@ -4633,43 +4633,43 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `DUMMY`,
     },
-    [0xE6E0E98E] = {
+    [`CLOTHING_M_R05_L10_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0xE711531B] = {
+    [`CLOTHING_M_R1_O2_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xE71FA619] = {
+    [`CLOTHING_M_R2_O1_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE75374B2] = {
+    [`CLOTHING_M_R05_L20_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
-    [0xE792A3A0] = {
+    [`CLOTHING_M_R3_O2_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xE7C17301] = {
+    [`CLOTHING_M_R3_O1_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE7E2B21B] = {
+    [`CLOTHING_M_R3_O4_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0xE7FA83F7] = {
+    [`CLOTHING_M_R05_L15_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xE82DEAC8] = {
+    [`CLOTHING_ITEM_M_SEASONAL_006_BOOTS_400_VAR_000`] = {
       `BASE`,
     },
-    [0xE83BA7D5] = {
+    [`CLOTHING_M_R2_ACCS_COMPASS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE8561CB4] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_005_TINT_001`] = {
       `BASE`,
     },
     [0xE873ABEA] = {
       `BASE`,
     },
-    [0xE89B2FC1] = {
+    [`CLOTHING_ITEM_M_HAT_003_ADV_002`] = {
       `BASE`,
     },
     [0xE8B2CE79] = {
@@ -4678,29 +4678,29 @@ local WEARABLE_STATES <const> = {
     [0xE8BAAC7C] = {
       `BASE`,
     },
-    [0xE8D4E02E] = {
+    [`CLOTHING_ITEM_M_SASH_001_ADV_004`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xE93076A2] = {
+    [`CLOTHING_M_R1_RING_001_TINT_002`] = {
       `BASE`,
     },
-    [0xE9447E75] = {
+    [`CLOTHING_M_R2_O2_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xE94B5518] = {
+    [`CLOTHING_M_R2_O4_BRACELET_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE9745E17] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_006_TINT_001`] = {
       `BASE`,
     },
-    [0xE9EB9D6E] = {
+    [`CLOTHING_M_R3_O1_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
     [0xEA272E11] = {
       `BASE`,
     },
-    [0xEA2A268E] = {
+    [`CLOTHING_M_R05_L05_SUSPENDERS_001_TINT_004`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -4720,29 +4720,29 @@ local WEARABLE_STATES <const> = {
       `VEST`,
       `VEST_CUSTOM`,
     },
-    [0xEAD999E7] = {
+    [`CLOTHING_M_R05_L15_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
-    [0xEAEB4956] = {
+    [`CLOTHING_M_R2_O3_SPATS_000_TINT_005`] = {
       `BASE`,
     },
     [0xEB5B2100] = {
       `BASE`,
     },
-    [0xEB8E1070] = {
+    [`CLOTHING_M_R1_O3_SPURS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xEC089114] = {
+    [`CLOTHING_ITEM_M_BUCKLE_MOONSHINER_001_TINT_001`] = {
       `BASE`,
     },
-    [0xEC0F0091] = {
+    [`CLOTHING_ITEM_M_HAT_007_ADV_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_401_TINT_000`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xECC2276D] = {
+    [`CLOTHING_M_R3_O4_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [0xECD46AEA] = {
@@ -4750,39 +4750,39 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0xECD9854C] = {
+    [`CLOTHING_M_R2_O1_ACCS_001_TINT_002`] = {
       `BASE`,
     },
-    [0xED2A9FAF] = {
+    [`CLOTHING_M_R2_O3_COAT_000_TINT_006`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xEDD3E322] = {
+    [`CLOTHING_M_R04_L20_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xEE2B8098] = {
+    [`CLOTHING_M_R1_RING_001_TINT_006`] = {
       `BASE`,
     },
     [0xEE3FFDE5] = {
       `BASE`,
     },
-    [0xEE4CDD6A] = {
+    [`CLOTHING_M_R04_L20_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xEE7E643F] = {
+    [`CLOTHING_M_R04_L20_HAT_000_TINT_006`] = {
       `BASE`,
     },
     [0xEF2EEC55] = {
       `BASE`,
     },
-    [0xEF57AF33] = {
+    [`CLOTHING_M_R3_O2_UPPR_000_TINT_002`] = {
       `BASE`,
     },
     [0xEF6DF6E6] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xEFB39A76] = {
+    [`CLOTHING_M_R05_L15_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
     [0xEFD36FF8] = {
@@ -4792,7 +4792,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xEFD964AF] = {
+    [`CLOTHING_M_R1_O2_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [0xEFF6C0ED] = {
@@ -4806,46 +4806,46 @@ local WEARABLE_STATES <const> = {
       `VEST_COAT_OPEN`,
       `VEST_CUSTOM`,
     },
-    [0xF011039C] = {
+    [`CLOTHING_M_R3_O1_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xF011B7E9] = {
+    [`CLOTHING_M_R2_O1_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xF0737306] = {
+    [`CLOTHING_M_R3_O3_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [0xF09E9B3F] = {
       `BASE`,
     },
-    [0xF0B2BBFB] = {
+    [`CLOTHING_M_R1_O2_SPATS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xF16EC55D] = {
+    [`CLOTHING_M_R1_O4_CLOAK_000_TINT_004`] = {
       `BASE`,
     },
-    [0xF193F306] = {
+    [`CLOTHING_M_R2_O1_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xF1B45912] = {
+    [`CLOTHING_M_R04_L15_SHIRT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xF1E041A5] = {
+    [`CLOTHING_M_R04_L05_VEST_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_M_R3_O1_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xF1FF1CFE] = {
+    [`CLOTHING_ITEM_M_BUCKLE_BOUNTY_HUNTER_004_TINT_001`] = {
       `BASE`,
     },
-    [0xF23A729F] = {
+    [`CLOTHING_M_R1_O3_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_HAT_314_TINT_007`] = {
       `BASE`,
     },
-    [0xF2DE7323] = {
+    [`CLOTHING_M_R1_O3_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
     [0xF2EA7BDE] = {
@@ -4870,20 +4870,20 @@ local WEARABLE_STATES <const> = {
       `UNDER_SHORT_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xF3E09573] = {
+    [`CLOTHING_M_R2_O3_UPPR_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_SOCKS_000_TINT_007`] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0xF40AA06F] = {
+    [`CLOTHING_M_R2_O2_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xF476468D] = {
+    [`CLOTHING_M_R04_L05_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xF48EB2B4] = {
+    [`CLOTHING_M_R3_O1_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [0xF4972D58] = {
@@ -4893,13 +4893,13 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xF4BB3A42] = {
+    [`CLOTHING_M_R3_O3_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xF4BCFD28] = {
+    [`CLOTHING_M_R05_TRINKET_000_TINT_004`] = {
       `BASE`,
     },
-    [0xF4E1B88E] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_WOLF_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -4919,14 +4919,14 @@ local WEARABLE_STATES <const> = {
       `VEST_COAT_OPEN`,
       `VEST_CUSTOM`,
     },
-    [0xF57F940E] = {
+    [`CLOTHING_M_R04_L10_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_402_TINT_006`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xF5AEA30E] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_312_DBL_TINT_004`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
@@ -4943,19 +4943,19 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DISHEVELLED`,
     },
-    [0xF685CCBE] = {
+    [`CLOTHING_M_R1_RING_000_TINT_005`] = {
       `BASE`,
     },
-    [0xF68F8A60] = {
+    [`CLOTHING_M_R3_O2_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xF69C7BC6] = {
+    [`CLOTHING_M_R1_O3_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [0xF6BA67E1] = {
       `BASE`,
     },
-    [0xF6CB08C8] = {
+    [`CLOTHING_M_R04_L05_PANTS_000_TINT_002`] = {
       `BASE`,
     },
     [0xF6D71DD4] = {
@@ -4963,63 +4963,63 @@ local WEARABLE_STATES <const> = {
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0xF747A5BD] = {
+    [`CLOTHING_M_R05_L05_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
-    [0xF75CDF81] = {
+    [`CLOTHING_M_R1_O5_BOOTS_TINT_002`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0xF77D52D1] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_MOOSE_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xF784230A] = {
+    [`CLOTHING_M_R05_L15_PANTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0xF799F1B5] = {
+    [`CLOTHING_M_R2_O4_BRACELET_000_TINT_005`] = {
       `BASE`,
     },
     [0xF7BBE478] = {
       `BASE`,
     },
-    [0xF82DFD6D] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BIGHORNRAM_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xF841268A] = {
+    [`CLOTHING_M_R04_L20_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xF84A027B] = {
+    [`CLOTHING_M_R05_L20_COAT_001_TINT_005`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xF84D0B2E] = {
+    [`CLOTHING_M_R1_O3_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [0xF86B8EE6] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0xF89BF759] = {
+    [`CLOTHING_ITEM_M_JUGGERNAUT_ARMOR_002`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
     [0xF8E09DC4] = {
       `BASE`,
     },
-    [0xF8EF8C6B] = {
+    [`CLOTHING_M_R1_O3_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [0xF8FD2C34] = {
       `BASE`,
     },
     [0xF9917354] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
-    [0xF99B34CF] = {
+    [`CLOTHING_ITEM_M_BUCKLE_TRADER_001_TINT_001`] = {
       `BASE`,
     },
     [0xF9D51D01] = {
@@ -5029,76 +5029,76 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xFA0C22EC] = {
+    [`CLOTHING_ITEM_M_BUCKLE_COLLECTOR_006_TINT_001`] = {
       `BASE`,
     },
-    [0xFA2ED202] = {
+    [`CLOTHING_M_R04_L05_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_206_TINT_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xFAC792D4] = {
+    [`CLOTHING_M_R3_O2_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xFAFCB108] = {
+    [`CLOTHING_M_R05_L15_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xFB1C21D1] = {
+    [`CLOTHING_M_R2_O1_ACCS_001_TINT_001`] = {
       `BASE`,
     },
-    [0xFB85B05F] = {
+    [`CLOTHING_M_R1_O3_SPURS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xFC339BAF] = {
+    [`CLOTHING_M_R05_L05_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xFC7B3E44] = {
+    [`CLOTHING_M_R2_O3_COAT_000_TINT_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xFC8E26E5] = {
+    [`CLOTHING_M_R05_L15_EYEWEAR_001_TINT_002`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xFCA03F89] = {
+    [`CLOTHING_M_R05_L10_HAT_001_TINT_006`] = {
       `BASE`,
     },
-    [0xFCE54836] = {
+    [`CLOTHING_M_R04_L10_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xFCEE2AE5] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BOAR_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xFCF27DDE] = {
+    [`CLOTHING_M_R2_O1_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [0xFD04D28F] = {
       `BASE`,
     },
-    [0xFD2CEDD9] = {
+    [`CLOTHING_M_R2_O3_SPATS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xFD339C58] = {
+    [`CLOTHING_M_R1_O3_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xFD3A2DA4] = {
+    [`CLOTHING_ITEM_M_PONCHO_HIGHROLLER_TINT_001`] = {
       `BASE`,
       `PONCHO_BULKY`,
       `PONCHO_VEST`,
     },
-    [0xFD705669] = {
+    [`CLOTHING_M_R1_O3_CLOAK_000_TINT_002`] = {
       `BASE`,
     },
-    [0xFE03E900] = {
+    [`CLOTHING_M_R04_L10_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xFE38E6F8] = {
+    [`CLOTHING_M_R3_O2_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xFE4F9126] = {
+    [`CLOTHING_ITEM_M_COAT_LEGENDARY_BEAR_VAR_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -5112,12 +5112,12 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xFEF23110] = {
+    [`CLOTHING_ITEM_M_BANDOLIER_311_DBL_TINT_004`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0xFF012AB3] = {
+    [`CLOTHING_M_R05_L10_VEST_001_TINT_002`] = {
       `BASE`,
     },
     [0xFF15D2B5] = {
@@ -5129,13 +5129,13 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0xFF6B2317] = {
+    [`CLOTHING_M_R1_RING_001_TINT_005`] = {
       `BASE`,
     },
-    [0xFFA08D6F] = {
+    [`CLOTHING_M_R1_O3_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xFFBC0CE2] = {
+    [`CLOTHING_M_R1_O3_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_BADGE_000_TINT_001`] = {
@@ -11425,83 +11425,83 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_001`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_002`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_003`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_004`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_005`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_006`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_007`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_008`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_009`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_000_TINT_010`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_001`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_002`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_003`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_004`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_005`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_006`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_007`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_008`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_009`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_002_TINT_010`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_003_TINT_001`] = {
@@ -11535,43 +11535,43 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_001`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_002`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_003`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_004`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_005`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_006`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_007`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_008`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_009`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_005_TINT_010`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_CLOSECOAT_006_TINT_001`] = {
@@ -11906,62 +11906,62 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_001_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
@@ -12470,163 +12470,163 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_018_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_021_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_001`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_002`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_003`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_004`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_005`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_006`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_007`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_008`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_009`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_022_TINT_010`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_023_TINT_001`] = {
@@ -12838,86 +12838,86 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_011`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_012`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_013`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_031_TINT_014`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
@@ -13018,62 +13018,62 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_201_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
@@ -13148,122 +13148,122 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_207_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_208_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
@@ -13480,78 +13480,78 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_307_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_308_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_309_TINT_001`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_000`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_400_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
@@ -13560,7 +13560,7 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_M_COAT_403_VAR_000`] = {
-      0xB792C8CE,
+      `BASE_LOADOUT`,
       `BASE`,
     },
     [`CLOTHING_ITEM_M_COAT_404_TINT_000`] = {
@@ -13711,7 +13711,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_001_TINT_001`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -13764,52 +13764,52 @@ local WEARABLE_STATES <const> = {
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_000`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_001`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_002`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_003`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_004`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_005`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_006`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_007`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_008`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_EYEWEAR_400_TINT_009`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -23493,7 +23493,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_SPATS`,
     },
     [`CLOTHING_ITEM_M_OUTLAW_SHIRT_000`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -26726,7 +26726,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_M_SEASON_EYEWEAR_001_TINT_001`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -34928,7 +34928,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_SPATS`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_001`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -34958,7 +34958,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_002`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -34988,7 +34988,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_003`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -35018,7 +35018,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_004`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -35048,7 +35048,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_005`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -35078,7 +35078,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_006`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -35108,7 +35108,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_007`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -35138,7 +35138,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_008`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -35168,7 +35168,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_009`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -35198,7 +35198,7 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT_OPEN_COLLAR_ROLLED_SLEEVE`,
     },
     [`CLOTHING_ITEM_M_UST_000_TINT_010`] = {
-      0x74DAB870,
+      `COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -36923,32 +36923,32 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_M_R1_EYEWEAR_000_TINT_001`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_M_R1_EYEWEAR_000_TINT_002`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_M_R1_EYEWEAR_000_TINT_003`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_M_R1_EYEWEAR_000_TINT_004`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_M_R1_EYEWEAR_000_TINT_005`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_M_R1_EYEWEAR_000_TINT_006`] = {
-      0x31323B1A,
+      `HAIR_017`,
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -37878,10 +37878,10 @@ local WEARABLE_STATES <const> = {
   },
 
   male_sp = {
-    [0x015B5D51] = {
+    [`CLOTHING_SP_HOLSTER_ISLAND_CUP`] = {
       `BASE`,
     },
-    [0x01BD5098] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_DYING_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -37890,34 +37890,34 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x073B6A66] = {
+    [`CLOTHING_ITEM_PLAYERTHREE_HEAD_1000`] = {
       `BASE`,
       `MPC_MOD_HEAD_SUPER_CLEAN_SHAVE`,
     },
-    [0x07AE423F] = {
+    [`CLOTHING_ITEM_PZ_HEAD_1001_FAT`] = {
       `BASE`,
       `MPC_MOD_HEAD_SUPER_CLEAN_SHAVE`,
     },
-    [0x08C154C6] = {
+    [`CLOTHING_ITEM_LOWER_ARTHUR_HEAVY`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0x0B161B73] = {
+    [`CLOTHING_SP_PLAYER_HEIST_VEST_010_1`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x0CE2B7AE] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+    [`CLOTHING_ITEM_P3_STACHE_NORMAL`] = {
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
-    [0x0D1129BC] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_PANTS_002_003`] = {
       `BASE`,
       `BASE_CUSTOM`,
       `UNDER_CHAPS`,
@@ -37925,10 +37925,10 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0x0E5E7EBC] = {
+    [`CLOTHING_SP_PLAYER_HEIST_PANTS_000_2`] = {
       `BASE`,
     },
-    [0x101D9130] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_THIN_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -37937,30 +37937,30 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x10A31955] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_SWEPT_BACK_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x10DC5877] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_LEFT_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x13BD3752] = {
-      0xEB90F798,
+    [`CLOTHING_P3_PLAYER_THREE_MS1_COAT_001_000`] = {
+      `OPEN_CUSTOM`,
       `BASE`,
       `OPEN_FULL`,
     },
-    [0x144BC64A] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_AILING`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -37969,7 +37969,7 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x146F37E2] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_UST_000_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -37984,17 +37984,17 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
       `WHOLE`,
     },
-    [0x14E18306] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_TEETH_000_000`] = {
       `BASE`,
     },
-    [0x193FA872] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_PANTS_003_000`] = {
       `BASE`,
       `UNDER_CHAPS`,
       `UNDER_HIGH_BOOTS`,
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0x1BB472C2] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_FAT_GUARMA`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38003,7 +38003,7 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x1D8890BF] = {
+    [`CLOTHING_SP_AMMO_SHOTGUN_000_1`] = {
       `BASE`,
       `BASE_CUSTOM`,
       `BASE_HEAVY_COAT`,
@@ -38071,34 +38071,34 @@ local WEARABLE_STATES <const> = {
       `STAGE_TWO_UNIONSUIT`,
       `STAGE_TWO_VEST`,
     },
-    [0x1EA4BF87] = {
+    [`CLOTHING_ITEM_LOWER_MARSTON_HEAVY`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0x1ED85F1C] = {
+    [`CLOTHING_ITEM_PZ_HEAD_000_GUARMA`] = {
       `BASE`,
     },
-    [0x1F992CE6] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_MIDDLE`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x21CA5462] = {
+    [`CLOTHING_ITEM_PZ_HEAD_999_AILING`] = {
       `BASE`,
       `MPC_MOD_HEAD_SUPER_CLEAN_SHAVE`,
     },
-    [0x2348562A] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_PANTS_002_002`] = {
       `BASE`,
       `UNDER_CHAPS`,
       `UNDER_HIGH_BOOTS`,
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0x23D0ECD0] = {
+    [`CLOTHING_SP_AMMO_PISTOL_000_1`] = {
       `BASE`,
       `BASE_HIGH`,
       `STAGE_FIVE`,
@@ -38114,23 +38114,23 @@ local WEARABLE_STATES <const> = {
       `STAGE_TWO`,
       `STAGE_TWO_HIGH`,
     },
-    [0x23E6F04A] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_RIGHT_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x281A5C46] = {
+    [`CLOTHING_ITEM_SHACKLES_000_1`] = {
       `BASE`,
     },
-    [0x2F659E51] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_USB_000_000`] = {
       `BASE`,
       `UNDER_MED_BOOTS`,
     },
-    [0x32D4CCC5] = {
+    [`CLOTHING_SP_AMMO_RIFLE_000_1`] = {
       `BASE`,
       `BASE_CUSTOM`,
       `BASE_HEAVY_COAT`,
@@ -38198,16 +38198,16 @@ local WEARABLE_STATES <const> = {
       `STAGE_TWO_UNIONSUIT`,
       `STAGE_TWO_VEST`,
     },
-    [0x33698F4B] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_RIGHT_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x35D732CA] = {
+    [`CLOTHING_ITEM_BODY_MARSTON_0`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38216,19 +38216,19 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x36A54F06] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_APRON_000_000`] = {
       `BASE`,
     },
-    [0x37A566F6] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_RIGHT`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x38B4CA64] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_BOOT_000_000`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
@@ -38236,53 +38236,31 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x39665BB3] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_MIDDLE_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x3B171A26] = {
+    [`CLOTHING_SP_PLAYER_SHIP_SHIRT_001_1`] = {
       `BASE`,
     },
-    [0x3C534B23] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_LEFT_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x408C9C8E] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_HOLSTER_BELT_001_000`] = {
       `BASE`,
     },
-    [0x41D843FA] = {
-      `BASE`,
-      `FULL_SLEEVE`,
-      `FULL_SLEEVE_FINGERLESS_GLOVE`,
-      `FULL_SLEEVE_GLOVE`,
-      `ROLLED_SLEEVE`,
-      `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
-      `ROLLED_SLEEVE_GLOVE`,
-    },
-    [0x44EAB19E] = {
-      0x9D16A285,
-      `BASE`,
-    },
-    [0x457AD09D] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
-      `BASE`,
-    },
-    [0x47BAF966] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_AILING_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38291,33 +38269,20 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x48FF3E48] = {
+    [`CLOTHING_ITEM_HAIR_BUZZED`] = {
+      `HH_LENGTH_2`,
       `BASE`,
     },
-    [0x4C31BC5B] = {
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_LEFT_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x4C43EAB8] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
-      `BASE`,
-    },
-    [0x4F585B0F] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
-      `BASE`,
-    },
-    [0x4F770A3D] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_0_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38326,31 +38291,66 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x4F8F7636] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_P3_PLAYER_THREE_MS1_HOLSTER_BELT_000_000`] = {
       `BASE`,
     },
-    [0x4FB035E3] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+    [`CLOTHING_SP_PLAYER_SHIP_SHIRT_001_2`] = {
       `BASE`,
     },
-    [0x50C2A06F] = {
+    [`CLOTHING_ITEM_HAIR_PARTED_LEFT_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_P3_BEARD_SINGLE`] = {
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_BODY_ARTHUR_THIN`] = {
+      `BASE`,
+      `FULL_SLEEVE`,
+      `FULL_SLEEVE_FINGERLESS_GLOVE`,
+      `FULL_SLEEVE_GLOVE`,
+      `ROLLED_SLEEVE`,
+      `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
+      `ROLLED_SLEEVE_GLOVE`,
+    },
+    [`CLOTHING_ITEM_HAIR_PARTED_RIGHT_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_P3_CHOPS_NORMAL`] = {
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_LOWER_ARTHUR_AILING`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0x50D5054B] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SHIRT_003_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -38365,23 +38365,23 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST_CUSTOM`,
     },
-    [0x51FBD089] = {
+    [`CLOTHING_HL_PLAYER_CARDHOLDOUT_000_1`] = {
       `BASE`,
     },
-    [0x52499FAC] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_MIDDLE`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x524CEF30] = {
+    [`CLOTHING_SP_ODRISCOLS_SHIRT_UST_000`] = {
       `BASE`,
     },
-    [0x5536513B] = {
-      0xB4AF7584,
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SHIRT_002_001`] = {
+      `OPEN_COLLAR_FULL_SLEEVE_VEST_COAT_OPEN_CUSTOM`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -38396,47 +38396,47 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST_CUSTOM`,
     },
-    [0x57B7420F] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_SWEPT_BACK_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x57CE45CA] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_BELT_001_1`] = {
       `BASE`,
     },
-    [0x58226307] = {
+    [`CLOTHING_ITEM_CHAIN_BELT_000_1`] = {
       `BASE`,
     },
-    [0x59465335] = {
+    [`CLOTHING_ITEM_PZ_HEAD_999_THIN`] = {
       `BASE`,
       `MPC_MOD_HEAD_SUPER_CLEAN_SHAVE`,
     },
-    [0x60169744] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_RIGHT_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x621738F5] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+    [`CLOTHING_ITEM_P3_BEARD_FORKED`] = {
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
-    [0x6768F5A0] = {
-      0xB4AF7584,
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SHIRT_002_000`] = {
+      `OPEN_COLLAR_FULL_SLEEVE_VEST_COAT_OPEN_CUSTOM`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -38451,20 +38451,20 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST_CUSTOM`,
     },
-    [0x67FFB7FF] = {
+    [`CLOTHING_ITEM_PLAYERTHREE_HEAD_999_THIN`] = {
       `BASE`,
       `MPC_MOD_HEAD_SUPER_CLEAN_SHAVE`,
     },
-    [0x6B174584] = {
+    [`CLOTHING_ITEM_HOLSTERS_KNIFE_PZERO_000`] = {
       `BASE`,
       `HIGHRIDER`,
     },
-    [0x6D087754] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SUSPENDERS_000_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `CUSTOM`,
     },
-    [0x6D5098A6] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_FAT_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38473,10 +38473,10 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x6E03DF12] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_BELT_000_1`] = {
       `BASE`,
     },
-    [0x6EF028D1] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_GUARMA`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38485,11 +38485,11 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x795FF3A1] = {
+    [`CLOTHING_ITEM_LOWER_ARTHUR_0`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0x7AF05834] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SATCHEL_000_000`] = {
       `BASE`,
       `CUSTOM`,
       `HEAVY_COAT`,
@@ -38502,66 +38502,66 @@ local WEARABLE_STATES <const> = {
       `UNIONSUIT`,
       `VEST`,
     },
-    [0x7C76451B] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_NECKERCHIEF_000_000`] = {
       `BASE`,
     },
     [0x7DCD208F] = {
       `BASE`,
     },
-    [0x7DECE307] = {
+    [`CLOTHING_ITEM_PLAYERTHREE_HEAD_1001_FAT`] = {
       `BASE`,
       `MPC_MOD_HEAD_SUPER_CLEAN_SHAVE`,
     },
-    [0x807A74D3] = {
+    [`CLOTHING_ITEM_LOWER_ARTHUR_THIN`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0x819EDFAC] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_SWEPT_BACK_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x834F7AE9] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_LEFT`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x87BB07E7] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_SWEPT_BACK_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x893C30D0] = {
+    [`CLOTHING_ITEM_HOLSTERS_RIGHT_PZERO_000`] = {
       `BASE`,
       `HIGHRIDER`,
     },
-    [0x8E7B25F4] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_VEST_000_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `CUSTOM`,
     },
-    [0x8EB6A076] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_MIDDLE_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0x8ECB22D2] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_FAT`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38570,17 +38570,17 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x92304BC9] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_EYES_000_000`] = {
       `BASE`,
     },
-    [0x953D528E] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SPATS_000_000`] = {
       `BASE`,
       `UNDER_SPURS`,
     },
-    [0x980C7AB1] = {
+    [`CLOTHING_ITEM_PZ_HEAD_1001_FAT_GUARMA`] = {
       `BASE`,
     },
-    [0x9917A8BD] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_0_GUARMA_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38589,7 +38589,7 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0x9A78F770] = {
+    [`CLOTHING_ITEM_BODY_MARSTON_THIN_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38601,21 +38601,21 @@ local WEARABLE_STATES <const> = {
     [0x9B3E539B] = {
       `BASE`,
     },
-    [0x9C6EC971] = {
+    [`CLOTHING_ITEM_PLAYER_THREE_HOLSTERS_KNIFE_000`] = {
       `BASE`,
     },
-    [0x9CD93ADA] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+    [`CLOTHING_ITEM_P3_CHOPS_DUNBEARY`] = {
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
-    [0xA27AD48D] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_PANTS_002_001`] = {
       `BASE`,
       `BASE_CUSTOM`,
       `UNDER_CHAPS`,
@@ -38623,7 +38623,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_MED_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xA3DC7F93] = {
+    [`CLOTHING_ITEM_BODY_MARSTON_FAT_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38632,20 +38632,20 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0xA5532C9F] = {
+    [`CLOTHING_SP_PLAYER_HEIST_PANTS_000_1`] = {
       `BASE`,
     },
-    [0xA570F243] = {
+    [`CLOTHING_ITEM_HOLSTERS_KNIFE_GUARMA_000`] = {
       `BASE`,
     },
-    [0xA5A5989A] = {
+    [`CLOTHING_P3_PLAYER_THREE_OFFHAND_HOLSTER`] = {
       `BASE`,
     },
-    [0xA5EF55AB] = {
-      0x9D16A285,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_BUZZED_P`] = {
+      `HH_LENGTH_2`,
       `BASE`,
     },
-    [0xA670E2FD] = {
+    [`CLOTHING_ITEM_BODY_MARSTON_0_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38654,44 +38654,44 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0xA7CDECDE] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SUSPENDERS_000_001`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `CUSTOM`,
     },
-    [0xA846C709] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_RIGHT_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xA9CBE70B] = {
+    [`CLOTHING_SP_HOLSTER_005`] = {
       `BASE`,
     },
-    [0xAB2D6178] = {
+    [`CLOTHING_ITEM_PZ_HEAD_999_DYING`] = {
       `BASE`,
       `MPC_MOD_HEAD_SUPER_CLEAN_SHAVE`,
     },
-    [0xABE3D648] = {
+    [`CLOTHING_ITEM_LOWER_MARSTON_THIN`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0xACFEB669] = {
-      0x9D16A285,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_BUZZED`] = {
+      `HH_LENGTH_2`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_VESTS_012_1`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xAE8C9146] = {
+    [`CLOTHING_ITEM_LOWER_MARSTON_0`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0xAF191A6F] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_THIN_GUARMA_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38700,21 +38700,21 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0xAFA9EC70] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+    [`CLOTHING_ITEM_P3_STACHE_002`] = {
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
-    [0xB3911F0D] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_HOLSTER_CUP_001_000`] = {
       `BASE`,
     },
-    [0xB5CE77C6] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_FAT_GUARMA_CLEAN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38723,7 +38723,7 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0xB7B4FF01] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_PANTS_002_000`] = {
       `BASE`,
       `BASE_CUSTOM`,
       `UNDER_CHAPS`,
@@ -38734,55 +38734,34 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_SP_GUNBELT_013`] = {
       `BASE`,
     },
-    [0xB920F6EF] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_RIGHT`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xBB97200F] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_MIDDLE_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xBC0220E9] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_MIDDLE_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xBD022225] = {
-      `BASE`,
-      `FULL_SLEEVE`,
-      `FULL_SLEEVE_FINGERLESS_GLOVE`,
-      `FULL_SLEEVE_GLOVE`,
-      `ROLLED_SLEEVE`,
-      `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
-      `ROLLED_SLEEVE_GLOVE`,
-    },
-    [0xC150DF0B] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
-      `BASE`,
-    },
-    [0xC2F59087] = {
-      `BASE`,
-    },
-    [0xC4F99C49] = {
+    [`CLOTHING_ITEM_BODY_ARTHUR_DYING`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38791,52 +38770,73 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0xC5392F63] = {
-      0x9D16A285,
+    [`CLOTHING_ITEM_HAIR_SWEPT_BACK_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xC589C410] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_HAT_001_001`] = {
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_BODY_ARTHUR_THIN_GUARMA`] = {
+      `BASE`,
+      `FULL_SLEEVE`,
+      `FULL_SLEEVE_FINGERLESS_GLOVE`,
+      `FULL_SLEEVE_GLOVE`,
+      `ROLLED_SLEEVE`,
+      `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
+      `ROLLED_SLEEVE_GLOVE`,
+    },
+    [`CLOTHING_ITEM_HAIR_BUZZED_P`] = {
+      `HH_LENGTH_2`,
+      `BASE`,
+    },
+    [`CLOTHING_HL_PLAYER_SPURS_021_11`] = {
       `BASE`,
       `OVER_SPATS`,
     },
-    [0xC60A42D7] = {
+    [`CLOTHING_ITEM_PZ_HEAD_999_THIN_GUARMA`] = {
       `BASE`,
     },
-    [0xC89BC076] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_LEFT_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xCE51F28C] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_SPURS_000_000`] = {
       `BASE`,
       `OVER_SPATS`,
     },
-    [0xCEB1AE42] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_SWEPT_BACK_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xCF748206] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_LEFT`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xD11A462A] = {
+    [`CLOTHING_ITEM_PZ_EYES_000_DYING`] = {
       `BASE`,
     },
-    [0xD1EA60DC] = {
+    [`CLOTHING_ITEM_BODY_MARSTON_FAT`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38845,125 +38845,125 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0xD2E52DA6] = {
+    [`CLOTHING_SP_PLAYER_ISLAND_SHACKLE_PANTS_000_1`] = {
       `BASE`,
     },
-    [0xD41F46FB] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_RIGHT_F_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xD63FB221] = {
+    [`CLOTHING_ITEM_LOWER_ARTHUR_DYING`] = {
       `BASE`,
       `UNDER_PANTS`,
     },
-    [0xD7C79FBF] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_SWEPT_BACK`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xDB4C451D] = {
+    [`CLOTHING_ITEM_POLICE_BADGE_001_1`] = {
       `BASE`,
     },
-    [0xDC928FFC] = {
+    [`CLOTHING_SP_ODRISCOLS_MASK_011`] = {
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_VESTS_014_1`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xDE42DD9E] = {
+    [`CLOTHING_SP_GUNBELT_021_1`] = {
       `BASE`,
     },
-    [0xDE5D4F11] = {
+    [`CLOTHING_SP_HOLSTER_013`] = {
       `BASE`,
     },
-    [0xDF4A0DD2] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_NECKTIE_000_000`] = {
       `BASE`,
       `BASE_VEST`,
       `FOLDED_COLLAR`,
       `FOLDED_COLLAR_VEST`,
     },
-    [0xE23A582F] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_MIDDLE_F`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xE33F3DA1] = {
+    [`CLOTHING_SP_ODRISCOLS_MASK_011_OPEN`] = {
       `BASE`,
     },
-    [0xE38B7A07] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_VEST_001_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `FULL_CUSTOM`,
     },
-    [0xE3F12FF2] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_VEST_004_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xE508E276] = {
+    [`CLOTHING_ITEM_SCARF_008_1`] = {
       `BASE`,
     },
-    [0xE8B0946D] = {
+    [`CLOTHING_SP_HOLSTER_008_1`] = {
       `BASE`,
     },
-    [0xE9F757DF] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_COAT_000_000`] = {
       `BASE`,
       `CUSTOM`,
       `OPEN_FULL`,
     },
-    [0xEAD62A92] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xDB2884A3,
-      0xE13B7C97,
+    [`CLOTHING_ITEM_P3_STACHE_HANDLEBAR`] = {
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
-    [0xED6494D5] = {
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_BALD`] = {
       `BASE`,
     },
-    [0xF160F64C] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_HAIR_PARTED_MIDDLE_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xF4712E87] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0x8E580508,
-      0x9D16A285,
-      0xB23DCCD3,
-      0xC003685E,
+    [`CLOTHING_ITEM_PLAYER_THREE_HAIR_PARTED_LEFT_P`] = {
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_3`,
+      `HH_LENGTH_2`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
-    [0xF8716430] = {
+    [`CLOTHING_ITEM_SCARF_007_1`] = {
       `BASE`,
       `BASE_VEST`,
       `FOLDED_COLLAR`,
       `FOLDED_COLLAR_VEST`,
     },
-    [0xF9634FE9] = {
+    [`CLOTHING_ITEM_BODY_MARSTON_THIN`] = {
       `BASE`,
       `FULL_SLEEVE`,
       `FULL_SLEEVE_FINGERLESS_GLOVE`,
@@ -38972,10 +38972,10 @@ local WEARABLE_STATES <const> = {
       `ROLLED_SLEEVE_FINGERLESS_GLOVE`,
       `ROLLED_SLEEVE_GLOVE`,
     },
-    [0xF9F8A51D] = {
+    [`CLOTHING_SP_ODRISCOLS_PANTS_UST_000`] = {
       `BASE`,
     },
-    [0xFFBC3D1C] = {
+    [`CLOTHING_P3_PLAYER_THREE_MS1_HOLSTER_CUP_000_000`] = {
       `BASE`,
     },
     [`CLOTHING_BOOTS_000_POLICE`] = {
@@ -39600,74 +39600,74 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_000_2`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_000_3`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_000_4`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_000_6`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_000_7`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_001_5`] = {
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_1`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_10`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_11`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_12`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_2`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_3`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_4`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_5`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_6`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_7`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_8`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_002_9`] = {
-      0x08FE7BDC,
+      `COAT_LONG`,
       `BASE`,
     },
     [`CLOTHING_HL_PLAYER_CHAPS_003_2`] = {
@@ -40055,7 +40055,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_FULL`,
     },
     [`CLOTHING_HL_PLAYER_GLOVES_000_11`] = {
-      0x1247603D,
+      `CUFF_SHORT`,
       `BASE`,
       `CUFF_LONG`,
     },
@@ -41594,7 +41594,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_SPATS`,
     },
     [`CLOTHING_HL_PLAYER_PANTS_000_7`] = {
-      0xF91D01C9,
+      `STATE_2`,
       `BASE`,
       `UNDER_CHAPS`,
       `UNDER_HIGH_BOOTS`,
@@ -43670,7 +43670,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_17`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43685,7 +43685,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_18`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43700,7 +43700,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_19`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43715,7 +43715,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_2`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43730,7 +43730,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_20`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43745,7 +43745,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_21`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43760,7 +43760,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_22`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43775,7 +43775,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_29`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43790,7 +43790,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_3`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43805,7 +43805,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_4`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43820,7 +43820,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_5`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43835,7 +43835,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_6`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43850,7 +43850,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_7`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -43865,7 +43865,7 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
     [`CLOTHING_HL_PLAYER_UST_000_8`] = {
-      0xC1E21354,
+      `STATE_5`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_VEST`,
@@ -44203,25 +44203,25 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_BEARD_FORKED`] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
     [`CLOTHING_ITEM_BEARD_SINGLE`] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
     [`CLOTHING_ITEM_BODY_ARTHUR_0`] = {
@@ -44244,29 +44244,29 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_CHOPS_DUNBEARY`] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
     [`CLOTHING_ITEM_CHOPS_NORMAL`] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
     [`CLOTHING_ITEM_GLOVES_PZERO_000`] = {
-      0x1247603D,
+      `CUFF_SHORT`,
       `BASE`,
       `CUFF_LONG`,
     },
@@ -44280,12 +44280,12 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_HAIR_SWEPT_BACK`] = {
-      0x5784975E,
-      0x663F34D3,
-      0x7AD85E05,
-      0x8999FB88,
-      0xB23DCCD3,
-      0xC003685E,
+      `HH_LENGTH_7`,
+      `HH_LENGTH_6`,
+      `HH_LENGTH_9`,
+      `HH_LENGTH_8`,
+      `HH_LENGTH_5`,
+      `HH_LENGTH_4`,
       `BASE`,
     },
     [`CLOTHING_ITEM_HAT_PZERO_000`] = {
@@ -44321,7 +44321,7 @@ local WEARABLE_STATES <const> = {
       `VEST`,
     },
     [`CLOTHING_ITEM_PZ_NECKERCHIEF_001`] = {
-      0xF91D01C9,
+      `STATE_2`,
       `BASE`,
       `BASE_COAT_OPEN`,
       `CUSTOM`,
@@ -44509,35 +44509,35 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_STACHE_002`] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
     [`CLOTHING_ITEM_STACHE_HANDLEBAR`] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xDB2884A3,
-      0xE13B7C97,
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
     [`CLOTHING_ITEM_STACHE_NORMAL`] = {
-      0x47214797,
-      0x6E977C58,
-      0x7947D3BD,
-      0x920F6A7A,
-      0x9B479F29,
-      0xA68AF260,
-      0xDB2884A3,
-      0xE13B7C97,
+      `FH_LENGTH_10_V_LONG`,
+      `FH_LENGTH_6_NORMAL`,
+      `FH_LENGTH_4_TRIM`,
+      `FH_LENGTH_7_LONG`,
+      `FH_LENGTH_5_NORMAL`,
+      `FH_LENGTH_3_TRIM`,
+      `FH_LENGTH_8_LONG`,
+      `FH_LENGTH_9_V_LONG`,
       `BASE`,
     },
     [`CLOTHING_P3_PLAYER_THREE_MS1_GLOVES_000_000`] = {
@@ -44942,7 +44942,7 @@ local WEARABLE_STATES <const> = {
   },
 
   female_mp = {
-    [0x004869A5] = {
+    [`CLOTHING_ITEM_F_HOT_TARGET_SHIRT_000`] = {
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
@@ -44966,10 +44966,10 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_CORSET`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x007CDF56] = {
+    [`CLOTHING_F_R04_L10_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x0083F433] = {
+    [`CLOTHING_F_R04_L10_VEST_000_TINT_005`] = {
       `BASE`,
     },
     [0x01178FE3] = {
@@ -44989,13 +44989,13 @@ local WEARABLE_STATES <const> = {
       `UNDER_GAUNTLET`,
       `UNDER_SLEEVE`,
     },
-    [0x0164D13B] = {
+    [`CLOTHING_F_R04_L05_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x019ADA9E] = {
+    [`CLOTHING_F_R3_O1_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x01A289E2] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_003`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
@@ -45003,16 +45003,16 @@ local WEARABLE_STATES <const> = {
     [0x01AFAC5E] = {
       `BASE`,
     },
-    [0x01C0A6E7] = {
+    [`CLOTHING_F_R04_L05_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x0207EF30] = {
+    [`CLOTHING_F_R04_L05_VEST_000_TINT_001`] = {
       `BASE`,
     },
-    [0x02209850] = {
+    [`CLOTHING_F_R2_O2_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x0224B75F] = {
+    [`CLOTHING_F_R2_O1_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [0x023FD210] = {
@@ -45024,98 +45024,98 @@ local WEARABLE_STATES <const> = {
       `UNDER_CHAPS`,
       `UNDER_SPATS`,
     },
-    [0x025CCE36] = {
+    [`CLOTHING_F_R04_L10_HAT_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_314_TINT_008`] = {
       `BASE`,
     },
-    [0x028B08F2] = {
+    [`CLOTHING_F_R04_L10_SKIRT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x0322139F] = {
+    [`CLOTHING_F_R05_L10_PANTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x0349085A] = {
+    [`CLOTHING_F_R1_O1_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x03671B0A] = {
+    [`CLOTHING_F_R05_L05_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
-    [0x0372941F] = {
+    [`CLOTHING_F_R05_L15_EYEWEAR_001_TINT_004`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x037669D5] = {
+    [`CLOTHING_F_R1_O1_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
     [0x03E37A26] = {
       `BASE`,
     },
-    [0x04827F1B] = {
+    [`CLOTHING_F_R05_L10_VEST_001_TINT_002`] = {
       `BASE`,
     },
-    [0x049B3783] = {
+    [`CLOTHING_F_R2_O1_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x04B7BF8E] = {
+    [`CLOTHING_F_R05_L05_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
-    [0x04E4E657] = {
+    [`CLOTHING_F_R1_O1_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x051C9B8D] = {
+    [`CLOTHING_F_R04_L05_BELT_000_TINT_005`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x05308350] = {
+    [`CLOTHING_F_R05_L10_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
     [0x05C17AEF] = {
       `BASE`,
     },
-    [0x05D8B596] = {
+    [`CLOTHING_F_R3_O2_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x063EAFCA] = {
+    [`CLOTHING_F_R1_O3_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0x067E8D91] = {
+    [`CLOTHING_F_R2_O3_SPATS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x0681BE0D] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_002_TINT_001`] = {
       `BASE`,
     },
-    [0x0750389C] = {
+    [`CLOTHING_F_R2_O2_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x0765936D] = {
+    [`CLOTHING_F_R05_L20_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
     [0x07763337] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x08786B51] = {
+    [`CLOTHING_F_R1_O1_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_404_TINT_004`] = {
       `BASE`,
     },
-    [0x08CFA641] = {
+    [`CLOTHING_F_R05_L10_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
-    [0x08E944E8] = {
+    [`CLOTHING_F_R2_O1_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_402_TINT_003`] = {
@@ -45128,33 +45128,33 @@ local WEARABLE_STATES <const> = {
       `PONCHO_OVERALL`,
       `PONCHO_VEST`,
     },
-    [0x095814E6] = {
+    [`CLOTHING_F_R2_O3_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x095CF6AA] = {
+    [`CLOTHING_F_R04_L20_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
     [0x0976054B] = {
       `BASE`,
     },
-    [0x09B5A38C] = {
+    [`CLOTHING_F_R2_O3_COAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x09C7A4E3] = {
+    [`CLOTHING_F_R04_L05_BELT_000_TINT_004`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x09DA35F3] = {
+    [`CLOTHING_F_R05_HEADBAND_000_TINT_003`] = {
       `BASE`,
       `CUT`,
       `LARGE`,
       `WIDER`,
     },
-    [0x09E71344] = {
+    [`CLOTHING_F_R3_O3_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x09EB0EFA] = {
+    [`CLOTHING_F_R3_O4_UPPR_000_TINT_001`] = {
       `BASE`,
     },
     [0x0A162C86] = {
@@ -45163,22 +45163,22 @@ local WEARABLE_STATES <const> = {
     [0x0A2D1216] = {
       `BASE`,
     },
-    [0x0A56CAE6] = {
+    [`CLOTHING_F_R1_O3_SPATS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x0A83E445] = {
+    [`CLOTHING_F_R2_O1_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x0AC92AF6] = {
+    [`CLOTHING_F_R04_L05_SKIRT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x0B000EE4] = {
+    [`CLOTHING_F_R3_O3_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x0B09B1CC] = {
+    [`CLOTHING_F_R1_O2_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x0B235729] = {
+    [`CLOTHING_F_R04_L10_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -45189,54 +45189,54 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0x0BC965B7] = {
+    [`CLOTHING_F_R1_O4_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
-    [0x0BEF0E95] = {
+    [`CLOTHING_F_R05_L10_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
-    [0x0BF380E6] = {
+    [`CLOTHING_F_R1_O2_SPATS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x0C091CEB] = {
+    [`CLOTHING_F_R3_O3_UPPR_000_TINT_002`] = {
       `BASE`,
     },
     [0x0C0E014C] = {
       `BASE`,
     },
-    [0x0C0F55CB] = {
+    [`CLOTHING_F_R3_O3_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x0C26F349] = {
+    [`CLOTHING_F_R3_O3_SKIRT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x0C2DC23C] = {
+    [`CLOTHING_F_R3_O1_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x0C461DF3] = {
+    [`CLOTHING_F_R1_O2_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
     [0x0C4E063A] = {
       `BASE`,
       `BOUNTY_HUNTER_L30`,
     },
-    [0x0CFDA048] = {
+    [`CLOTHING_F_R1_O5_PANTS_TINT_004`] = {
       `BASE`,
     },
-    [0x0D767C01] = {
+    [`CLOTHING_F_R05_L15_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
-    [0x0D9E5DC5] = {
+    [`CLOTHING_F_R2_O1_PANTS_000_TINT_004`] = {
       `BASE`,
     },
     [0x0DD86652] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x0E05025A] = {
+    [`CLOTHING_F_R1_O3_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x0E161E44] = {
+    [`CLOTHING_F_R04_L10_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [0x0E6609C6] = {
@@ -45263,22 +45263,22 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_CORSET`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x0E74E9EA] = {
+    [`CLOTHING_F_R2_O2_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x0E85F9A1] = {
+    [`CLOTHING_F_R05_L05_PANTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0x0EA85E86] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_PANTHER_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x0EEF39CE] = {
+    [`CLOTHING_F_R2_O3_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x0F5C9D4E] = {
+    [`CLOTHING_F_R2_O3_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
     [0x0F8A4A04] = {
@@ -45288,56 +45288,56 @@ local WEARABLE_STATES <const> = {
     [0x102A2B4A] = {
       `BASE`,
     },
-    [0x103945D2] = {
+    [`CLOTHING_F_R3_O1_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x103F75E6] = {
+    [`CLOTHING_F_R2_O4_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x1133A823] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_011_TINT_001`] = {
       `BASE`,
     },
-    [0x114483A5] = {
+    [`CLOTHING_F_R05_L15_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
-    [0x11F65A0B] = {
+    [`CLOTHING_F_R05_L05_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0x11FE25C4] = {
+    [`CLOTHING_F_R1_O1_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x121DEA38] = {
+    [`CLOTHING_F_R04_L15_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x122A8031] = {
+    [`CLOTHING_F_R3_O1_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x125F2038] = {
+    [`CLOTHING_F_R05_L15_BOOTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x1264D33D] = {
+    [`CLOTHING_F_R1_O5_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x1287221A] = {
+    [`CLOTHING_F_R3_O2_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x1287CEF4] = {
+    [`CLOTHING_F_R3_O2_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x132A74C6] = {
+    [`CLOTHING_F_R04_L05_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x134D7E03] = {
+    [`CLOTHING_F_R3_O1_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x136DCF5C] = {
+    [`CLOTHING_F_R05_L05_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0x13C83C66] = {
+    [`CLOTHING_F_R2_O1_ACCS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x13F0A1D1] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_311_DBL_TINT_003`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
@@ -45349,43 +45349,43 @@ local WEARABLE_STATES <const> = {
     [0x14511493] = {
       `BASE`,
     },
-    [0x1454CD05] = {
+    [`CLOTHING_F_R1_O2_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x14683CDF] = {
+    [`CLOTHING_F_R2_O2_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [0x14893CB1] = {
       `BASE`,
     },
-    [0x1499AD0F] = {
+    [`CLOTHING_F_R04_L10_SKIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x14B4A258] = {
+    [`CLOTHING_F_R05_L10_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
-    [0x152E6C48] = {
+    [`CLOTHING_F_R04_L20_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_SEASONAL_001_BELT_000`] = {
       `BASE`,
     },
-    [0x1597552A] = {
+    [`CLOTHING_F_R2_O2_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x15BB0736] = {
+    [`CLOTHING_F_R2_O2_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x15CB8692] = {
+    [`CLOTHING_F_R3_O3_SKIRT_000_TINT_001`] = {
       `BASE`,
     },
     [0x15DA9A43] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x16061C63] = {
+    [`CLOTHING_F_R05_L15_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
     [0x1635050B] = {
@@ -45414,71 +45414,71 @@ local WEARABLE_STATES <const> = {
       `SHIRT_VEST`,
       `UNIONSUIT_OPEN_FULL_SLEEVE_UNDER_SPATS_UNDER_CUFF`,
     },
-    [0x16966AD9] = {
+    [`CLOTHING_F_R3_O3_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x1696E043] = {
+    [`CLOTHING_F_R2_O1_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x16A55097] = {
+    [`CLOTHING_F_R1_O3_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O1_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x178DE554] = {
+    [`CLOTHING_F_R1_O3_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x179E4090] = {
+    [`CLOTHING_F_R04_L05_BELT_000_TINT_003`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
     [0x182205D7] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x18533E01] = {
+    [`CLOTHING_F_R05_L10_PANTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x18C3AA6B] = {
+    [`CLOTHING_F_R3_O3_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O1_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x1945CE44] = {
+    [`CLOTHING_F_R1_O2_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x1956374E] = {
+    [`CLOTHING_F_R05_L20_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
-    [0x1972B84C] = {
+    [`CLOTHING_F_R1_O2_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
-    [0x19E84256] = {
+    [`CLOTHING_F_R1_O1_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x1A23AAFE] = {
+    [`CLOTHING_F_R05_L10_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0x1A5D5DE9] = {
+    [`CLOTHING_F_R04_L20_HAT_000_TINT_001`] = {
       `BASE`,
     },
     [0x1A6C9209] = {
       `BASE`,
       `BASE_TUCKED`,
     },
-    [0x1AA4BA22] = {
+    [`CLOTHING_F_R3_O3_UPPR_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O3_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x1B3282B0] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_009_TINT_001`] = {
       `BASE`,
     },
-    [0x1B67B645] = {
+    [`CLOTHING_F_R3_O3_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -45488,25 +45488,25 @@ local WEARABLE_STATES <const> = {
       `UNDER_PANTS`,
       `UNDER_SKIRT`,
     },
-    [0x1BCE1200] = {
+    [`CLOTHING_F_R1_O1_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x1C2D4AD4] = {
+    [`CLOTHING_F_R04_L20_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x1C331531] = {
+    [`CLOTHING_F_R1_O1_NECKERCHIEF_000_TINT_006`] = {
       `BASE`,
     },
-    [0x1C4BB0BE] = {
+    [`CLOTHING_F_R04_L20_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x1C5792B9] = {
+    [`CLOTHING_F_R05_L20_COAT_001_TINT_006`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x1CA46277] = {
+    [`CLOTHING_F_R04_L20_HAT_000_TINT_002`] = {
       `BASE`,
     },
     [0x1CCD18F6] = {
@@ -45515,7 +45515,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_PANTS`,
       `UNDER_SKIRT`,
     },
-    [0x1CE3BBDF] = {
+    [`CLOTHING_F_R04_L10_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O3_HAT_000_TINT_004`] = {
@@ -45526,41 +45526,41 @@ local WEARABLE_STATES <const> = {
       `SHORT_PANTS`,
       `UNDER_PANTS`,
     },
-    [0x1D6F6952] = {
+    [`CLOTHING_F_R1_O5_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x1DCFE420] = {
+    [`CLOTHING_F_R05_L05_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x1E09C6CC] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_007_TINT_001`] = {
       `BASE`,
     },
-    [0x1E9E514B] = {
+    [`CLOTHING_F_R2_O2_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x1EB42DB1] = {
       `BASE`,
     },
-    [0x1EE6C1A9] = {
+    [`CLOTHING_F_R04_L10_SKIRT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x1EECD215] = {
+    [`CLOTHING_F_R05_L05_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
-    [0x1EEE0476] = {
+    [`CLOTHING_F_R04_L20_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x1F0A4461] = {
+    [`CLOTHING_F_R1_O5_PANTS_TINT_001`] = {
       `BASE`,
     },
     [0x1F1064F6] = {
@@ -45575,126 +45575,126 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_F_HAT_404_TINT_001`] = {
       `BASE`,
     },
-    [0x1F4B4E89] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BUFFALO_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x1F528866] = {
+    [`CLOTHING_F_R3_RING_000_TINT_005`] = {
       `BASE`,
     },
-    [0x1F770ADF] = {
+    [`CLOTHING_F_R2_O1_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x1FBCC141] = {
+    [`CLOTHING_F_R1_O1_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x1FC3303A] = {
-      `BASE`,
-      `BASE_SKIRT`,
-      `DUELWIELD`,
-      `DUELWIELD_SKIRT`,
-    },
-    [0x201B016B] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_GATOR_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x201F54EF] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_PANTHER_VAR_003`] = {
+      `BASE`,
+      `BASE_SKIRT`,
+      `DUELWIELD`,
+      `DUELWIELD_SKIRT`,
+    },
+    [`CLOTHING_F_R04_L15_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2035CD17] = {
+    [`CLOTHING_F_R05_L15_PANTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0x20456A6F] = {
+    [`CLOTHING_F_R3_O2_PANTS_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_402_TINT_009`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x209C5C4C] = {
+    [`CLOTHING_F_R05_L20_BELT_001_TINT_001`] = {
       `BASE`,
     },
     [0x20B72A9E] = {
       `BASE`,
     },
-    [0x20CE7F7E] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_FOX_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x214BD73B] = {
+    [`CLOTHING_F_R1_O4_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x214C44B4] = {
+    [`CLOTHING_F_R04_L10_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x216DFBD2] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_MOOSE_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x21FBEC56] = {
+    [`CLOTHING_F_R3_O2_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
     [0x22739C8B] = {
       `BASE`,
     },
-    [0x229143B7] = {
+    [`CLOTHING_F_R2_O3_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x22D95E01] = {
+    [`CLOTHING_F_R05_L10_HAT_001_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_F_R3_O2_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x23062728] = {
+    [`CLOTHING_F_R05_L15_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
-    [0x23175389] = {
+    [`CLOTHING_F_R05_L10_PANTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0x241B6B9C] = {
+    [`CLOTHING_F_R04_L05_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_402_TINT_000`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x244DC38E] = {
+    [`CLOTHING_F_R1_O4_CLOAK_000_TINT_005`] = {
       `BASE`,
     },
     [0x24867ED5] = {
       `BASE`,
     },
-    [0x24876E6E] = {
+    [`CLOTHING_F_R3_O1_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x24F10BCD] = {
+    [`CLOTHING_F_R04_L20_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x24FA98B4] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_001_TINT_001`] = {
       `BASE`,
     },
-    [0x2542EF30] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_RINGR_400_VAR_000`] = {
       `BASE`,
     },
-    [0x2594C409] = {
+    [`CLOTHING_F_R3_O3_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x25C48C6B] = {
+    [`CLOTHING_F_R04_L10_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x25E35E1C] = {
+    [`CLOTHING_F_R04_L15_VEST_000_TINT_005`] = {
       `BASE`,
     },
     [0x2608ECF0] = {
@@ -45708,13 +45708,13 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0x266A20AF] = {
+    [`CLOTHING_F_R05_L15_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
-    [0x269A29C9] = {
+    [`CLOTHING_F_R05_L05_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0x26CA9075] = {
+    [`CLOTHING_F_R1_O3_SPURS_000_TINT_003`] = {
       `BASE`,
     },
     [0x2722B913] = {
@@ -45726,25 +45726,25 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x27A0D4A8] = {
+    [`CLOTHING_F_R1_O2_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0x27B2AA60] = {
+    [`CLOTHING_F_R3_O3_SKIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x27FC62F6] = {
+    [`CLOTHING_F_R2_O4_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x284D2C5A] = {
+    [`CLOTHING_F_R2_O2_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x285CFC11] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_002_TINT_001`] = {
       `BASE`,
     },
-    [0x2875F438] = {
+    [`CLOTHING_F_R1_O3_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0x28BB564B] = {
+    [`CLOTHING_F_R3_O3_UPPR_000_TINT_001`] = {
       `BASE`,
     },
     [0x29153448] = {
@@ -45753,7 +45753,7 @@ local WEARABLE_STATES <const> = {
       `FOLDED_COLLAR`,
       `FOLDED_COLLAR_VEST`,
     },
-    [0x2924D60F] = {
+    [`CLOTHING_F_R3_O3_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O1_HAT_000_TINT_004`] = {
@@ -45762,18 +45762,18 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_F_HAT_001_ADV_001`] = {
       `BASE`,
     },
-    [0x299459C5] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_006`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
     },
-    [0x29A10954] = {
+    [`CLOTHING_F_R05_L05_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
-    [0x29AA4A0B] = {
+    [`CLOTHING_F_R05_L10_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
-    [0x29B1E1E9] = {
+    [`CLOTHING_F_R1_O1_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [0x29E9DEC9] = {
@@ -45783,22 +45783,22 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x2A01AB6F] = {
+    [`CLOTHING_F_R3_O1_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x2A07E0BB] = {
+    [`CLOTHING_F_R05_L15_PANTS_001_TINT_002`] = {
       `BASE`,
     },
     [0x2A640582] = {
       `BASE`,
     },
-    [0x2A69176A] = {
+    [`CLOTHING_F_R2_O1_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2A85B791] = {
+    [`CLOTHING_F_R2_O1_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2B145ACA] = {
+    [`CLOTHING_F_R05_L20_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
     [0x2B1E0DA7] = {
@@ -45812,10 +45812,10 @@ local WEARABLE_STATES <const> = {
       `UNDER_SPATS`,
       `UNDER_SPATS_UNDER_ARMOR`,
     },
-    [0x2C38F42A] = {
+    [`CLOTHING_F_R1_O2_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x2C674BF9] = {
+    [`CLOTHING_F_R04_L10_VEST_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_F_R3_O1_HAT_000_TINT_006`] = {
@@ -45824,10 +45824,10 @@ local WEARABLE_STATES <const> = {
     [0x2C9DE431] = {
       `BASE`,
     },
-    [0x2CBE578B] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_COAT_405_VAR_000`] = {
       `BASE`,
     },
-    [0x2CD0EC1B] = {
+    [`CLOTHING_F_R04_L20_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -45835,7 +45835,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `BASE_CORSET`,
     },
-    [0x2D36FCAC] = {
+    [`CLOTHING_F_R05_HEADBAND_000_TINT_005`] = {
       `BASE`,
       `CUT`,
       `LARGE`,
@@ -45844,10 +45844,10 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R2_O3_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2D83A4C8] = {
+    [`CLOTHING_F_R3_RING_000_TINT_004`] = {
       `BASE`,
     },
-    [0x2DFB4831] = {
+    [`CLOTHING_F_R04_L15_HAT_000_TINT_004`] = {
       `BASE`,
     },
     [0x2E2E75CC] = {
@@ -45858,11 +45858,11 @@ local WEARABLE_STATES <const> = {
       `PONCHO_VEST`,
       `PONCHO_VEST_DUELWIELD`,
     },
-    [0x2E546DFC] = {
+    [`CLOTHING_F_R04_L05_BELT_000_TINT_002`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x2EB3DF9D] = {
+    [`CLOTHING_F_R2_O3_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
     [0x2EC58E4F] = {
@@ -45883,27 +45883,27 @@ local WEARABLE_STATES <const> = {
       `PONCHO_OVERALL`,
       `PONCHO_VEST`,
     },
-    [0x2F2C6234] = {
+    [`CLOTHING_F_R04_L10_SKIRT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x2F31633B] = {
+    [`CLOTHING_F_R3_O3_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x2F5A1C60] = {
+    [`CLOTHING_F_R3_O3_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x2F6E6579] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_005`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
     },
-    [0x2F9A0DA7] = {
+    [`CLOTHING_F_R1_O5_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x2FAEA6FF] = {
+    [`CLOTHING_F_R1_O3_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x2FEA3A21] = {
+    [`CLOTHING_F_R2_O3_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [0x3028E9CE] = {
@@ -45922,16 +45922,16 @@ local WEARABLE_STATES <const> = {
     [0x30F71CF2] = {
       `BASE`,
     },
-    [0x31149F1E] = {
+    [`CLOTHING_F_R2_O3_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x312FAE50] = {
+    [`CLOTHING_F_R2_O1_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x313976AE] = {
+    [`CLOTHING_F_R05_L05_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
-    [0x3171F403] = {
+    [`CLOTHING_F_R05_L15_COAT_001_TINT_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
@@ -45948,51 +45948,51 @@ local WEARABLE_STATES <const> = {
       `UNDER_CHAPS`,
       `UNDER_SPATS`,
     },
-    [0x31B0709A] = {
+    [`CLOTHING_F_R05_L15_EYEWEAR_001_TINT_005`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x32122506] = {
+    [`CLOTHING_F_R04_L10_ACCS_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x3250A5D6] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_PANTHER_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x329EFD8C] = {
+    [`CLOTHING_F_R05_L10_HAT_001_TINT_005`] = {
       `BASE`,
     },
-    [0x32D13493] = {
+    [`CLOTHING_F_R2_O1_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
     [0x32EF879F] = {
       `BASE`,
     },
-    [0x32F97A01] = {
+    [`CLOTHING_F_R2_O2_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x3305A3EC] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_FOX_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x33557676] = {
+    [`CLOTHING_F_R2_O2_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x33D36086] = {
+    [`CLOTHING_F_R3_O3_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x33DFE811] = {
+    [`CLOTHING_F_R1_O2_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x342F6351] = {
+    [`CLOTHING_F_R1_O4_CLOAK_000_TINT_006`] = {
       `BASE`,
     },
-    [0x344DFDBA] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_312_DBL_TINT_004`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
@@ -46008,58 +46008,58 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R1_O2_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x350FF77A] = {
+    [`CLOTHING_F_R05_L10_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0x354492ED] = {
+    [`CLOTHING_F_R05_L05_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
-    [0x35734D6C] = {
+    [`CLOTHING_F_R2_O1_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [0x357AF858] = {
       `BASE`,
     },
-    [0x35A189B4] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_006`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x35AA70BB] = {
+    [`CLOTHING_F_R1_O2_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0x35B7EAE5] = {
+    [`CLOTHING_F_R3_O3_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x362EE4AF] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_001_TINT_001`] = {
       `BASE`,
     },
-    [0x36D04011] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_003_TINT_001`] = {
       `BASE`,
     },
-    [0x36D305F4] = {
+    [`CLOTHING_F_R05_L10_HAT_001_TINT_004`] = {
       `BASE`,
     },
     [0x36E19E71] = {
       `BASE`,
     },
-    [0x370491A5] = {
+    [`CLOTHING_F_R04_L10_BELT_000_TINT_002`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x371A3113] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_007_TINT_001`] = {
       `BASE`,
     },
-    [0x3723E461] = {
+    [`CLOTHING_F_R05_L10_VEST_001_TINT_003`] = {
       `BASE`,
     },
-    [0x3756D9D5] = {
+    [`CLOTHING_F_R04_L05_VEST_000_TINT_006`] = {
       `BASE`,
     },
     [0x376E2983] = {
       `BASE`,
     },
-    [0x3784B1A1] = {
+    [`CLOTHING_F_R2_O1_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [0x37F8EE79] = {
@@ -46075,70 +46075,70 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x3890C07F] = {
+    [`CLOTHING_F_R04_L05_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x38AB7EA6] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_008_TINT_001`] = {
       `BASE`,
     },
-    [0x38D32019] = {
+    [`CLOTHING_F_R1_O5_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x390434E8] = {
+    [`CLOTHING_F_R1_O3_SPURS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x3905ED2F] = {
+    [`CLOTHING_F_R3_O4_UPPR_000_TINT_002`] = {
       `BASE`,
     },
     [0x395CE068] = {
       `BASE`,
     },
-    [0x3961817D] = {
+    [`CLOTHING_F_R2_O4_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x39784D3D] = {
+    [`CLOTHING_F_R2_O3_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x398D6645] = {
+    [`CLOTHING_F_R04_L10_VEST_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_314_TINT_004`] = {
       `BASE`,
     },
-    [0x39BCD669] = {
+    [`CLOTHING_F_R1_O1_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x39BD95B5] = {
+    [`CLOTHING_F_R05_HEADBAND_000_TINT_001`] = {
       `BASE`,
       `CUT`,
       `LARGE`,
       `WIDER`,
     },
-    [0x3A024275] = {
+    [`CLOTHING_F_R04_L05_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x3A1231D0] = {
+    [`CLOTHING_F_R3_O3_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O3_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x3A8E3217] = {
+    [`CLOTHING_F_R05_TRINKET_000_TINT_001`] = {
       `BASE`,
     },
-    [0x3AAE4CC8] = {
+    [`CLOTHING_F_R3_O1_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [0x3B192BBF] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0x3B1DD2D0] = {
+    [`CLOTHING_F_R05_L05_PANTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x3B6499DF] = {
+    [`CLOTHING_F_R2_O2_ACCS_001_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_404_TINT_003`] = {
@@ -46148,16 +46148,16 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x3C6E7B12] = {
+    [`CLOTHING_F_R2_O3_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x3CC9FE35] = {
+    [`CLOTHING_F_R05_L20_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x3CCE435D] = {
+    [`CLOTHING_F_R3_RING_000_TINT_003`] = {
       `BASE`,
     },
-    [0x3CD790A8] = {
+    [`CLOTHING_F_SEASON3_HANDWRAPS_001_TINT_001`] = {
       `BASE`,
       `UNDER_GAUNTLET`,
       `UNDER_SLEEVE`,
@@ -46166,35 +46166,35 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x3D9B900C] = {
+    [`CLOTHING_F_R2_O1_ACCS_001_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_F_R3_O2_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x3DA36BFA] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_GATOR_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x3DDB4358] = {
+    [`CLOTHING_F_R1_O3_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x3DDB7C4A] = {
+    [`CLOTHING_F_R2_O3_SPATS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x3EE513F2] = {
+    [`CLOTHING_F_R05_L10_BOOTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0x3F4F0BD7] = {
+    [`CLOTHING_F_R05_L15_EYEWEAR_001_TINT_003`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x3F6C0D5D] = {
+    [`CLOTHING_F_R1_O1_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x3F77172F] = {
+    [`CLOTHING_F_R1_O3_CLOAK_000_TINT_003`] = {
       `BASE`,
     },
     [0x3F8B4544] = {
@@ -46204,11 +46204,11 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R1_O2_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x3FE0C0A3] = {
+    [`CLOTHING_F_R04_L10_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x3FF5021F] = {
+    [`CLOTHING_F_R2_O3_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
     [0x4004CF6C] = {
@@ -46219,7 +46219,7 @@ local WEARABLE_STATES <const> = {
       `PONCHO_002_LEFT`,
       `PONCHO_002_RIGHT`,
     },
-    [0x402D4AB2] = {
+    [`CLOTHING_F_R2_ACCS_COMPASS_000_TINT_002`] = {
       `BASE`,
     },
     [0x404643C0] = {
@@ -46233,13 +46233,13 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x413CF88F] = {
+    [`CLOTHING_F_R05_L10_VEST_001_TINT_006`] = {
       `BASE`,
     },
-    [0x416BDD3B] = {
+    [`CLOTHING_F_R1_O1_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x41A9FD43] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_311_DBL_TINT_002`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
@@ -46248,16 +46248,16 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUMMY`,
     },
-    [0x41C963A2] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BEAR_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x41EADFB1] = {
+    [`CLOTHING_F_R3_O1_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x421AADBC] = {
+    [`CLOTHING_F_R2_O2_UPPR_000_TINT_003`] = {
       `BASE`,
     },
     [0x42247599] = {
@@ -46269,25 +46269,25 @@ local WEARABLE_STATES <const> = {
       `PONCHO_SHIRT`,
       `PONCHO_VEST`,
     },
-    [0x424A1FF8] = {
+    [`CLOTHING_F_R04_L05_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
     [0x424C6DC8] = {
       `BASE`,
     },
-    [0x42A08906] = {
+    [`CLOTHING_F_R3_O3_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x42C5E811] = {
+    [`CLOTHING_F_R2_O1_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_F_R3_O3_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x432048D8] = {
+    [`CLOTHING_F_R2_O1_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x433A60C1] = {
+    [`CLOTHING_F_R2_O3_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_314_TINT_005`] = {
@@ -46302,70 +46302,70 @@ local WEARABLE_STATES <const> = {
     [0x43A5F8D1] = {
       `BASE`,
     },
-    [0x43BB1895] = {
+    [`CLOTHING_F_R05_L15_COAT_001_TINT_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x43F01DD6] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_005_TINT_001`] = {
       `BASE`,
     },
-    [0x44129D8C] = {
+    [`CLOTHING_F_R04_L05_SKIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x441DDC16] = {
+    [`CLOTHING_F_R05_L15_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0x44579BAC] = {
+    [`CLOTHING_F_R2_O4_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0x447DA149] = {
+    [`CLOTHING_F_R05_L10_HAT_001_TINT_003`] = {
       `BASE`,
     },
-    [0x44863170] = {
+    [`CLOTHING_F_R05_L05_JOURNALPOUCH_001_TINT_002`] = {
       `BASE`,
     },
-    [0x44894607] = {
+    [`CLOTHING_F_R2_O3_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x44935817] = {
+    [`CLOTHING_F_R2_O1_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x44E06433] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_001_TINT_001`] = {
       `BASE`,
     },
-    [0x451CD7FE] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_003_TINT_001`] = {
       `BASE`,
     },
-    [0x45FB9BC2] = {
+    [`CLOTHING_F_R2_O2_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x462C2AC9] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_007`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x46390E3D] = {
+    [`CLOTHING_F_R1_O1_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x4647AEC9] = {
+    [`CLOTHING_F_R05_HEADBAND_000_TINT_002`] = {
       `BASE`,
       `CUT`,
       `LARGE`,
       `WIDER`,
     },
-    [0x465E3B33] = {
+    [`CLOTHING_F_R1_O5_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x468ACFF5] = {
+    [`CLOTHING_F_R1_O3_SPURS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x469686E5] = {
+    [`CLOTHING_ITEM_F_HOT_TARGET_COAT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
     [0x46A49515] = {
       `BASE`,
     },
-    [0x46C8A911] = {
+    [`CLOTHING_F_R04_L05_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_F_R3_O1_HAT_000_TINT_003`] = {
@@ -46378,16 +46378,16 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_F_HAT_401_TINT_000`] = {
       `BASE`,
     },
-    [0x47C8C5A3] = {
+    [`CLOTHING_F_R05_L05_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
-    [0x48365A31] = {
+    [`CLOTHING_F_R3_RING_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4839939E] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_005_TINT_001`] = {
       `BASE`,
     },
-    [0x488686B7] = {
+    [`CLOTHING_F_R2_O2_PANTS_000_TINT_001`] = {
       `BASE`,
     },
     [0x489AFE52] = {
@@ -46451,41 +46451,41 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x4A305724] = {
+    [`CLOTHING_F_R1_O2_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4A801F63] = {
+    [`CLOTHING_F_R04_L05_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x4A926482] = {
+    [`CLOTHING_F_R04_L05_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4ABA2255] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_002_TINT_001`] = {
       `BASE`,
     },
-    [0x4AD53F8E] = {
+    [`CLOTHING_F_R3_O1_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4B252202] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BEAVER_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x4B5C2B53] = {
+    [`CLOTHING_F_R1_O4_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x4B8FC0A6] = {
+    [`CLOTHING_F_R2_O2_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4B98F195] = {
+    [`CLOTHING_F_R1_O1_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x4BAD90BA] = {
       `BASE`,
     },
-    [0x4BC5C367] = {
+    [`CLOTHING_ITEM_F_HAT_012_ADV_007`] = {
       `BASE`,
     },
     [0x4C2B3FCA] = {
@@ -46535,13 +46535,13 @@ local WEARABLE_STATES <const> = {
     [0x4C3ACA32] = {
       `BASE`,
     },
-    [0x4C43E6F8] = {
+    [`CLOTHING_F_R04_L05_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x4C80CB7D] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_001_TINT_001`] = {
       `BASE`,
     },
-    [0x4C8E0443] = {
+    [`CLOTHING_F_R04_L05_VEST_000_TINT_003`] = {
       `BASE`,
     },
     [0x4CCD8AE8] = {
@@ -46552,16 +46552,16 @@ local WEARABLE_STATES <const> = {
       `COAT_OPEN`,
       `COAT_OPEN_CORSET`,
     },
-    [0x4CD4763D] = {
+    [`CLOTHING_F_R05_L05_PANTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x4D57BDF3] = {
+    [`CLOTHING_F_R1_O3_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
-    [0x4D9D672B] = {
+    [`CLOTHING_F_R2_O1_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x4DAFB3A0] = {
+    [`CLOTHING_F_R1_O3_CLOAK_000_TINT_004`] = {
       `BASE`,
     },
     [0x4DBC7F03] = {
@@ -46570,19 +46570,19 @@ local WEARABLE_STATES <const> = {
     [0x4DD258F8] = {
       `BASE`,
     },
-    [0x4DE20176] = {
+    [`CLOTHING_F_R04_L10_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
     [0x4E1F09E8] = {
       `BASE`,
     },
-    [0x4E931EED] = {
+    [`CLOTHING_F_R1_O1_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x4F22177B] = {
+    [`CLOTHING_F_R3_O2_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x4F41251E] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_002`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
@@ -46590,13 +46590,13 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R3_O2_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x4F660F7F] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_GATOR_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x4F6BE92F] = {
+    [`CLOTHING_F_R2_ACCS_COMPASS_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_402_TINT_002`] = {
@@ -46604,22 +46604,22 @@ local WEARABLE_STATES <const> = {
       `UNDER_BANDANA`,
     },
     [0x4FC8DA3F] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_F_R2_O2_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x5110AF5A] = {
+    [`CLOTHING_F_R05_L15_EYEWEAR_001_TINT_002`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_F_R3_O3_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x517FB57C] = {
+    [`CLOTHING_F_R04_L20_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -46636,45 +46636,45 @@ local WEARABLE_STATES <const> = {
       `UNDER_SHORT_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0x519707CE] = {
+    [`CLOTHING_F_R2_O2_VEST_000_TINT_004`] = {
       `BASE`,
     },
-    [0x51CD3901] = {
+    [`CLOTHING_F_R04_L05_SKIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x51D9E0A8] = {
+    [`CLOTHING_F_R2_O3_UPPR_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O3_HAT_000_TINT_005`] = {
       `BASE`,
     },
     [0x524C6972] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0x527CB772] = {
+    [`CLOTHING_F_R04_L20_ACCS_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
     },
     [0x528077D2] = {
       `BASE`,
     },
-    [0x529CD216] = {
+    [`CLOTHING_F_R05_L20_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0x52AB0565] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BEAR_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -46684,37 +46684,37 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0x538A3969] = {
+    [`CLOTHING_F_R04_L15_VEST_000_TINT_004`] = {
       `BASE`,
     },
-    [0x541C1153] = {
+    [`CLOTHING_F_R04_L20_PANTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x548BC2FC] = {
       `BASE`,
     },
-    [0x54BE33DF] = {
+    [`CLOTHING_F_R04_L05_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x54D0AE79] = {
+    [`CLOTHING_F_R3_O3_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x54D7370C] = {
+    [`CLOTHING_F_R05_L10_PANTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0x54F497FE] = {
+    [`CLOTHING_F_R3_O4_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x54F92DB7] = {
+    [`CLOTHING_F_R3_O3_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [0x55279B8E] = {
       `BASE`,
     },
     [0x553C9087] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -46728,10 +46728,10 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R3_O1_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x558A940F] = {
+    [`CLOTHING_F_R1_O2_SPATS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x558E612E] = {
+    [`CLOTHING_F_R05_L05_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
     [0x55C1CDB9] = {
@@ -46740,13 +46740,13 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x5664768D] = {
+    [`CLOTHING_F_R3_RING_000_TINT_001`] = {
       `BASE`,
     },
-    [0x56775CAB] = {
+    [`CLOTHING_ITEM_F_HAT_011_ADV_006`] = {
       `BASE`,
     },
-    [0x567811F3] = {
+    [`CLOTHING_F_R1_O5_BOOTS_TINT_003`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
@@ -46762,13 +46762,13 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R2_O2_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x56FFC054] = {
+    [`CLOTHING_F_R04_L15_VEST_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_SEASONAL_000_BELT_000`] = {
       `BASE`,
     },
-    [0x5750EC82] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_FOX_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -46781,7 +46781,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x57C0AAFE] = {
+    [`CLOTHING_F_R05_L15_BOOTS_001_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O1_HAT_000_TINT_005`] = {
@@ -46790,47 +46790,47 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R3_O2_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x584BFF88] = {
+    [`CLOTHING_F_R2_O1_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x58729734] = {
+    [`CLOTHING_F_R1_O3_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x5873C0B2] = {
+    [`CLOTHING_F_R2_O2_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x5874DF60] = {
+    [`CLOTHING_F_R1_O5_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [0x588472B5] = {
       `BASE`,
     },
-    [0x58A3DB2B] = {
+    [`CLOTHING_F_R3_O1_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x58B450E4] = {
+    [`CLOTHING_F_R05_L15_HAT_001_TINT_006`] = {
       `BASE`,
     },
-    [0x58BC1937] = {
+    [`CLOTHING_F_R05_L20_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
-    [0x5946C3AC] = {
+    [`CLOTHING_F_R05_L15_COAT_001_TINT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x5953C8CF] = {
+    [`CLOTHING_F_R05_L10_BOOTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0x5A25033E] = {
+    [`CLOTHING_F_R2_O1_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x5A335CCA] = {
+    [`CLOTHING_F_R05_L05_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
-    [0x5A40CCCF] = {
+    [`CLOTHING_F_R05_L10_HAT_001_TINT_002`] = {
       `BASE`,
     },
-    [0x5A56FAAD] = {
+    [`CLOTHING_F_R04_L15_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
     [0x5A732347] = {
@@ -46839,13 +46839,13 @@ local WEARABLE_STATES <const> = {
       `PONCHO_OVERALL`,
       `PONCHO_VEST`,
     },
-    [0x5ABAC390] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_010_TINT_001`] = {
       `BASE`,
     },
-    [0x5ADAA0DC] = {
+    [`CLOTHING_F_R04_L05_VEST_000_TINT_004`] = {
       `BASE`,
     },
-    [0x5B0CA738] = {
+    [`CLOTHING_F_R1_O5_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
     [0x5B0DB497] = {
@@ -46902,19 +46902,19 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST_PONCHO`,
     },
-    [0x5BE4B990] = {
+    [`CLOTHING_F_R1_O1_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x5C8AA54B] = {
+    [`CLOTHING_F_R04_L15_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x5CADFB2E] = {
+    [`CLOTHING_F_R04_L15_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x5CE0487A] = {
+    [`CLOTHING_F_R2_O4_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x5D17C768] = {
+    [`CLOTHING_F_R05_L15_EYEWEAR_001_TINT_001`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -46922,11 +46922,11 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUMMY`,
     },
-    [0x5DBEFC5F] = {
+    [`CLOTHING_F_R04_L10_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x5DDCB4F0] = {
+    [`CLOTHING_F_R3_O2_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_F_SEASON3_NECKERCHIEF_012_TINT_016`] = {
@@ -46935,68 +46935,68 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x5E1E2183] = {
+    [`CLOTHING_F_R1_O5_BOOTS_TINT_001`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
       `UNDER_SKIRT`,
     },
-    [0x5E1E2F6A] = {
+    [`CLOTHING_F_R04_L10_VEST_000_TINT_003`] = {
       `BASE`,
     },
     [0x5E302640] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x5EE403C7] = {
+    [`CLOTHING_F_R04_L15_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x5F15FBD7] = {
+    [`CLOTHING_F_R3_O3_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x5F18E68B] = {
+    [`CLOTHING_F_R3_O2_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x5F66FA17] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_010_TINT_001`] = {
       `BASE`,
     },
-    [0x5FB854D7] = {
+    [`CLOTHING_F_R04_L05_SKIRT_000_TINT_004`] = {
       `BASE`,
     },
     [0x5FBEEB9F] = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0x5FF752EB] = {
+    [`CLOTHING_F_R2_O4_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
-    [0x600CA5CB] = {
+    [`CLOTHING_F_R04_L10_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x603D8F0B] = {
+    [`CLOTHING_F_R05_L20_HAT_001_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O3_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x606C463E] = {
+    [`CLOTHING_F_R1_O2_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0x6079CF81] = {
+    [`CLOTHING_F_R2_O4_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x609B94FD] = {
+    [`CLOTHING_F_R05_L15_JOURNALPOUCH_001_TINT_002`] = {
       `BASE`,
     },
     [0x60D7D04B] = {
@@ -47014,14 +47014,14 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R3_O2_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x612141B7] = {
+    [`CLOTHING_F_R3_O3_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
     [0x6152BC04] = {
       `BASE`,
     },
-    [0x61698C5A] = {
+    [`CLOTHING_F_R04_L10_HAT_000_TINT_001`] = {
       `BASE`,
     },
     [0x61760F6A] = {
@@ -47053,13 +47053,13 @@ local WEARABLE_STATES <const> = {
     [0x61A3A671] = {
       `BASE`,
     },
-    [0x61C966D6] = {
+    [`CLOTHING_F_R1_O3_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0x621F5913] = {
+    [`CLOTHING_F_R2_O1_ACCS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x62745989] = {
+    [`CLOTHING_F_R05_L10_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
     [0x6284C523] = {
@@ -47069,21 +47069,21 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R1_O2_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x63C43082] = {
+    [`CLOTHING_F_R1_O2_SPATS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x63D915DD] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_006_TINT_001`] = {
       `BASE`,
     },
-    [0x64264EE8] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_001`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
     },
-    [0x642E48BC] = {
+    [`CLOTHING_F_R3_O2_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x6493449F] = {
+    [`CLOTHING_F_R05_L15_BOOTS_001_TINT_005`] = {
       `BASE`,
     },
     [0x64963AFB] = {
@@ -47091,47 +47091,47 @@ local WEARABLE_STATES <const> = {
       `BASE_STIFF`,
       `BASE_TUCKED`,
     },
-    [0x64D71DBC] = {
+    [`CLOTHING_F_R2_O4_BRACELET_000_TINT_006`] = {
       `BASE`,
     },
-    [0x651EA44A] = {
+    [`CLOTHING_F_R05_L20_COAT_001_TINT_003`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x65495DB0] = {
+    [`CLOTHING_ITEM_F_HAT_014_ADV_008`] = {
       `BASE`,
     },
-    [0x656D2AE9] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BEAR_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x65B3C111] = {
+    [`CLOTHING_F_R2_O2_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x65C2B4A0] = {
+    [`CLOTHING_F_R04_L20_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x65EA9B32] = {
+    [`CLOTHING_F_R04_L05_HAT_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O1_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x665BDC35] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BUFFALO_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x67053459] = {
+    [`CLOTHING_F_R1_O3_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [0x670867EC] = {
       `BASE`,
     },
-    [0x67333369] = {
+    [`CLOTHING_F_R1_O5_BOOTS_TINT_006`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
@@ -47188,35 +47188,35 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_CORSET`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x68026852] = {
+    [`CLOTHING_F_R05_L10_HAT_001_TINT_001`] = {
       `BASE`,
     },
-    [0x6811D66F] = {
+    [`CLOTHING_F_R1_O5_PANTS_TINT_005`] = {
       `BASE`,
     },
     [0x6843B27B] = {
       `BASE`,
     },
-    [0x6876B36E] = {
+    [`CLOTHING_F_R2_O1_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x687F1B55] = {
+    [`CLOTHING_F_R2_ACCS_COMPASS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x68B9750E] = {
+    [`CLOTHING_F_R04_L10_BELT_000_TINT_001`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x69194F45] = {
+    [`CLOTHING_F_R3_O2_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x6920180A] = {
+    [`CLOTHING_F_R05_L05_BOOTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0x69465764] = {
+    [`CLOTHING_F_R3_O3_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x69E7F34B] = {
+    [`CLOTHING_F_R05_L15_HAT_001_TINT_005`] = {
       `BASE`,
     },
     [0x6A1C20D8] = {
@@ -47249,16 +47249,16 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x6A2530B6] = {
+    [`CLOTHING_F_R05_L05_PANTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x6A2A641F] = {
+    [`CLOTHING_F_R2_O2_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x6A4EF7FF] = {
+    [`CLOTHING_F_R2_O2_ACCS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x6A5B638F] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_ELK_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -47267,7 +47267,7 @@ local WEARABLE_STATES <const> = {
     [0x6A5C0FBF] = {
       `BASE`,
     },
-    [0x6A5C168A] = {
+    [`CLOTHING_F_R04_L15_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
     [0x6AAF861F] = {
@@ -47279,7 +47279,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_CHAPS`,
       `UNDER_SPATS`,
     },
-    [0x6AB27695] = {
+    [`CLOTHING_ITEM_F_PRISON_SHIRT_01`] = {
       0x6821B751,
       `BASE`,
     },
@@ -47293,29 +47293,29 @@ local WEARABLE_STATES <const> = {
       `BASE_PONCHO`,
       `DUMMY`,
     },
-    [0x6B503B40] = {
+    [`CLOTHING_F_R2_O2_VEST_000_TINT_005`] = {
       `BASE`,
     },
     [0x6B617882] = {
       `BASE`,
     },
-    [0x6BB7A0F6] = {
+    [`CLOTHING_F_R04_L10_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x6BC8A685] = {
+    [`CLOTHING_F_R2_O1_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x6C4930AD] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_VEST_400_VAR_000`] = {
       `BASE`,
     },
-    [0x6CAAEA74] = {
+    [`CLOTHING_F_R05_L15_COAT_001_TINT_006`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x6CBECA9C] = {
+    [`CLOTHING_F_R1_O5_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0x6CEB2866] = {
+    [`CLOTHING_F_R05_L20_HAT_001_TINT_001`] = {
       `BASE`,
     },
     [0x6CF54472] = {
@@ -47324,54 +47324,54 @@ local WEARABLE_STATES <const> = {
       `UNDER_CHAPS`,
       `UNDER_SPATS`,
     },
-    [0x6D31D346] = {
+    [`CLOTHING_F_R3_O3_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x6D5DD69E] = {
+    [`CLOTHING_ITEM_F_HAT_003_ADV_002`] = {
       `BASE`,
     },
-    [0x6D79F05A] = {
+    [`CLOTHING_F_R04_L05_SKIRT_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_314_TINT_003`] = {
       `BASE`,
     },
-    [0x6E1A40D4] = {
+    [`CLOTHING_F_R2_O2_VEST_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x6E5904DD] = {
+    [`CLOTHING_F_R1_O3_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x6E91E9CE] = {
+    [`CLOTHING_F_R05_L15_PANTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x6E9FE2A5] = {
+    [`CLOTHING_F_R1_O2_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0x6F27BD45] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BUCK_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x6F449729] = {
+    [`CLOTHING_F_R2_O3_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x6F849FEA] = {
+    [`CLOTHING_F_R04_L10_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x6F8DFA7F] = {
+    [`CLOTHING_F_R04_L05_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
     [0x6FD773B4] = {
@@ -47384,28 +47384,28 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x70512264] = {
+    [`CLOTHING_F_R1_O3_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x708DE4E0] = {
+    [`CLOTHING_F_R3_O3_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x70A5F448] = {
+    [`CLOTHING_F_R2_O4_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0x70B3C05D] = {
-      `BASE`,
-      `BASE_SKIRT`,
-      `DUELWIELD`,
-      `DUELWIELD_SKIRT`,
-    },
-    [0x70E5F149] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BUCK_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x712BC809] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BUFFALO_VAR_003`] = {
+      `BASE`,
+      `BASE_SKIRT`,
+      `DUELWIELD`,
+      `DUELWIELD_SKIRT`,
+    },
+    [`CLOTHING_F_R04_L10_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
     [0x715FD22E] = {
@@ -47419,31 +47419,31 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `DUMMY`,
     },
-    [0x71B149B1] = {
+    [`CLOTHING_F_R1_O3_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [0x71BF8D56] = {
       `BASE`,
     },
-    [0x71CBE9E3] = {
+    [`CLOTHING_F_R1_O5_PANTS_TINT_006`] = {
       `BASE`,
     },
     [0x721D2FEB] = {
       `BASE`,
     },
-    [0x7281D559] = {
+    [`CLOTHING_F_R05_L15_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
     [0x729BE614] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0x72A366A8] = {
+    [`CLOTHING_F_R1_RING_000_TINT_005`] = {
       `BASE`,
     },
-    [0x72B2EC01] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_004`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
@@ -47452,45 +47452,45 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUMMY`,
     },
-    [0x72CEB963] = {
+    [`CLOTHING_F_R05_L15_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
     [0x72EC8A22] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x73263ACA] = {
+    [`CLOTHING_F_R2_O4_BRACELET_000_TINT_004`] = {
       `BASE`,
     },
-    [0x7349FB68] = {
+    [`CLOTHING_F_R2_O1_ACCS_001_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O1_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x7383DDCE] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_006_TINT_001`] = {
       `BASE`,
     },
-    [0x73BFEE5A] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_009_TINT_001`] = {
       `BASE`,
     },
-    [0x73D8AA90] = {
+    [`CLOTHING_F_R1_O3_SPURS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x74068FA7] = {
+    [`CLOTHING_ITEM_F_PONCHO_HIGHROLLER_TINT_001`] = {
       `BASE`,
       `PONCHO_BULKY`,
       `PONCHO_OVERALL`,
       `PONCHO_VEST`,
     },
-    [0x7420395A] = {
+    [`CLOTHING_F_R2_O4_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [0x74311362] = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0x74748761] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_002`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -47512,20 +47512,20 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_FULL_SLEEVE_VEST`,
       `OPEN_COLLAR_FULL_SLEEVE_VEST_COAT_OPEN`,
     },
-    [0x74B84E73] = {
+    [`CLOTHING_F_R1_O5_BOOTS_TINT_004`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
       `UNDER_SKIRT`,
     },
-    [0x74BF04FD] = {
+    [`CLOTHING_F_R04_L05_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0x74D28D44] = {
+    [`CLOTHING_F_R04_L10_BELT_000_TINT_004`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x74E52BA8] = {
+    [`CLOTHING_F_R1_O3_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [0x7562A55F] = {
@@ -47534,19 +47534,19 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R3_O3_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x75A700EC] = {
+    [`CLOTHING_F_R05_L20_PANTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x75BC0CF5] = {
+    [`CLOTHING_ITEM_F_PRISON_PANTS_01`] = {
       `BASE`,
     },
-    [0x75C9322B] = {
+    [`CLOTHING_F_R04_L20_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x762A0F69] = {
+    [`CLOTHING_F_R2_O2_ACCS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x767666DB] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_311_DBL_TINT_001`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
@@ -47555,16 +47555,16 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `FOLDED_COLLAR`,
     },
-    [0x769BE3F1] = {
+    [`CLOTHING_F_R05_L10_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
-    [0x76A4D13C] = {
+    [`CLOTHING_F_R04_L20_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
     [0x76B8A331] = {
       `BASE`,
     },
-    [0x76E63396] = {
+    [`CLOTHING_F_R05_L05_BOOTS_001_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O2_HAT_000_TINT_001`] = {
@@ -47577,25 +47577,25 @@ local WEARABLE_STATES <const> = {
       `BASE_PONCHO`,
       `DUMMY`,
     },
-    [0x7777B0C1] = {
+    [`CLOTHING_F_R04_L15_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x778E9BFD] = {
+    [`CLOTHING_F_R05_L20_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
-    [0x77F1658C] = {
+    [`CLOTHING_F_R2_O2_PANTS_000_TINT_004`] = {
       `BASE`,
     },
     [0x7805AB12] = {
       `BASE`,
     },
-    [0x78125C5A] = {
+    [`CLOTHING_F_R04_L15_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x78293FAF] = {
+    [`CLOTHING_F_R04_L05_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x786F33A1] = {
+    [`CLOTHING_F_R1_O2_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [0x78735E90] = {
@@ -47604,77 +47604,77 @@ local WEARABLE_STATES <const> = {
     [0x78B55A99] = {
       `BASE`,
     },
-    [0x78B6D5F1] = {
+    [`CLOTHING_F_R2_O2_VEST_000_TINT_001`] = {
       `BASE`,
     },
-    [0x78BB860D] = {
+    [`CLOTHING_F_R1_O4_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x78C34DAB] = {
+    [`CLOTHING_F_R3_O2_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x78E942EC] = {
+    [`CLOTHING_F_R2_O4_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x79A1BD9A] = {
+    [`CLOTHING_F_R2_ACCS_COMPASS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x7A31DA19] = {
+    [`CLOTHING_F_R04_L10_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7AD48AC6] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_312_DBL_TINT_002`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0x7B011FFD] = {
+    [`CLOTHING_F_R3_O2_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7B263C0F] = {
+    [`CLOTHING_F_R04_L15_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x7B707740] = {
+    [`CLOTHING_F_R3_O2_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
     [0x7B8E6CE0] = {
       `BASE`,
     },
-    [0x7C071589] = {
+    [`CLOTHING_F_R05_L05_SUSPENDERS_001_TINT_002`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x7C160708] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_ELK_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x7C1A1C9A] = {
+    [`CLOTHING_F_R1_O2_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7C56D708] = {
+    [`CLOTHING_F_R04_L10_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x7CC19DF8] = {
+    [`CLOTHING_F_R1_RING_001_TINT_004`] = {
       `BASE`,
     },
-    [0x7CEA02F6] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_COYOTE_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x7D1789FD] = {
+    [`CLOTHING_F_R2_O2_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x7D225665] = {
+    [`CLOTHING_F_R3_O2_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x7D3844C7] = {
+    [`CLOTHING_F_R2_ACCS_COMPASS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x7D50F61E] = {
+    [`CLOTHING_F_R05_L15_BOOTS_001_TINT_002`] = {
       `BASE`,
     },
     [0x7D531C65] = {
@@ -47684,16 +47684,16 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x7D86CA01] = {
+    [`CLOTHING_F_R2_O1_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x7DDC16C6] = {
+    [`CLOTHING_F_R05_L20_BELT_001_TINT_006`] = {
       `BASE`,
     },
-    [0x7DFD4581] = {
+    [`CLOTHING_F_R04_L10_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x7E2D016B] = {
+    [`CLOTHING_ITEM_F_PREDATOR_SATCHEL_001`] = {
       `BASE`,
       `CRAFTED_HAT_LARGE`,
       `CRAFTED_HAT_MEDIUM`,
@@ -47702,10 +47702,10 @@ local WEARABLE_STATES <const> = {
       `PONCHO_SHIRT`,
       `PONCHO_VEST`,
     },
-    [0x7E548FA9] = {
+    [`CLOTHING_F_R2_O4_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0x7E826E23] = {
+    [`CLOTHING_F_R1_O5_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
     [0x7E8711EF] = {
@@ -47737,36 +47737,36 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
     },
-    [0x7F16AB94] = {
+    [`CLOTHING_ITEM_F_PRISON_SHOES_01`] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0x7F805944] = {
+    [`CLOTHING_F_R2_O3_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x7FB389CD] = {
+    [`CLOTHING_F_R04_L05_ACCS_000_TINT_005`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x7FBFC141] = {
+    [`CLOTHING_F_R1_O3_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x7FDCE459] = {
+    [`CLOTHING_F_R2_O2_VEST_000_TINT_003`] = {
       `BASE`,
     },
-    [0x80006B27] = {
+    [`CLOTHING_F_R04_L05_VEST_000_TINT_002`] = {
       `BASE`,
     },
-    [0x80264EA9] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_005_TINT_001`] = {
       `BASE`,
     },
-    [0x807D025B] = {
+    [`CLOTHING_F_R1_RING_000_TINT_006`] = {
       `BASE`,
     },
-    [0x80A42973] = {
+    [`CLOTHING_F_R1_O3_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x80DF4481] = {
+    [`CLOTHING_F_R1_O2_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [0x8109DFD0] = {
@@ -47782,52 +47782,52 @@ local WEARABLE_STATES <const> = {
       `SHIRT_008`,
       `VEST_017_COAT_OPEN_UP`,
     },
-    [0x81565209] = {
+    [`CLOTHING_F_R04_L05_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x8166574A] = {
+    [`CLOTHING_F_R2_O4_BRACELET_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O1_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x81EC7D0F] = {
+    [`CLOTHING_F_R3_O2_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x81FCEA8E] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_SHIRT_401_VAR_000`] = {
       `BASE`,
     },
-    [0x8207A96D] = {
+    [`CLOTHING_F_R3_O1_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x828B1E4B] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_008_TINT_001`] = {
       `BASE`,
     },
     [0x82943FCE] = {
       `BASE`,
     },
-    [0x82B0CD06] = {
+    [`CLOTHING_F_R1_O3_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
     [0x82BB29BF] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x82D84B73] = {
+    [`CLOTHING_F_R04_L15_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x830F89F5] = {
+    [`CLOTHING_F_R04_L10_SKIRT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x836EED2C] = {
+    [`CLOTHING_F_R1_O3_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x83716C94] = {
+    [`CLOTHING_F_R04_L10_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0x839E95F6] = {
+    [`CLOTHING_F_R2_O4_UPPR_000_TINT_005`] = {
       `BASE`,
     },
     [0x83D6EF57] = {
@@ -47836,31 +47836,31 @@ local WEARABLE_STATES <const> = {
       `SKIRT`,
     },
     [0x83E8C19B] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x84C063E3] = {
+    [`CLOTHING_F_R1_O1_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x850155F6] = {
+    [`CLOTHING_F_R2_O1_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0x850B0C4A] = {
+    [`CLOTHING_F_R2_O3_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x8538B751] = {
+    [`CLOTHING_F_R05_L20_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
-    [0x853CE8D4] = {
+    [`CLOTHING_F_R04_L10_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x8552CC77] = {
+    [`CLOTHING_F_R04_L15_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
     [0x85645782] = {
@@ -47869,20 +47869,20 @@ local WEARABLE_STATES <const> = {
       `LARGE`,
       `WIDER`,
     },
-    [0x85D7D17E] = {
+    [`CLOTHING_F_R04_L15_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x867A8B90] = {
+    [`CLOTHING_F_R2_O3_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
-    [0x86874F95] = {
+    [`CLOTHING_F_R2_O1_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x86D46983] = {
+    [`CLOTHING_F_R3_O1_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x87EF08AF] = {
+    [`CLOTHING_F_R05_L10_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
     [0x88670C1E] = {
@@ -47916,13 +47916,13 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_OVERALLS`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0x888D1FA2] = {
+    [`CLOTHING_F_R1_O1_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x88DA1E62] = {
+    [`CLOTHING_F_R05_L15_PANTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x891DD51A] = {
+    [`CLOTHING_F_R1_O3_SPURS_000_TINT_002`] = {
       `BASE`,
     },
     [0x892B3415] = {
@@ -47935,66 +47935,66 @@ local WEARABLE_STATES <const> = {
     [0x899D26BF] = {
       `BASE`,
     },
-    [0x89A61785] = {
+    [`CLOTHING_F_R05_L05_SPATS_001_TINT_001`] = {
       `BASE`,
     },
-    [0x89CFFFD5] = {
+    [`CLOTHING_F_R04_L15_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x89D4B124] = {
+    [`CLOTHING_F_R05_L05_SUSPENDERS_001_TINT_001`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x8A65CD6B] = {
+    [`CLOTHING_F_R2_O3_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x8A68B937] = {
+    [`CLOTHING_F_R1_O2_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x8A803975] = {
+    [`CLOTHING_F_R1_RING_001_TINT_003`] = {
       `BASE`,
     },
-    [0x8A96E647] = {
+    [`CLOTHING_F_R2_O4_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x8A97297E] = {
+    [`CLOTHING_ITEM_F_SECURITY_GLOVES_000`] = {
       `BASE`,
     },
-    [0x8A981B19] = {
+    [`CLOTHING_F_R1_O1_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x8ABDE39E] = {
+    [`CLOTHING_F_R1_O4_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0x8AE352BA] = {
+    [`CLOTHING_F_R2_O3_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x8B107245] = {
+    [`CLOTHING_F_R3_O2_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0x8B28DDF2] = {
+    [`CLOTHING_F_R1_O3_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O2_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x8B835D9F] = {
+    [`CLOTHING_F_R04_L20_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0x8B9FB24D] = {
+    [`CLOTHING_F_R05_L20_BELT_001_TINT_005`] = {
       `BASE`,
     },
-    [0x8BEDA241] = {
+    [`CLOTHING_F_R04_L05_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x8BF6F523] = {
+    [`CLOTHING_F_R1_O1_NECKERCHIEF_000_TINT_001`] = {
       `BASE`,
     },
-    [0x8CD77F64] = {
+    [`CLOTHING_F_R04_L10_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x8D02A4A0] = {
+    [`CLOTHING_ITEM_F_FAIL_SHIRT_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `BASE_OVERALLS`,
@@ -48004,25 +48004,25 @@ local WEARABLE_STATES <const> = {
       `DUMMY_DRESS_000`,
       `DUMMY_DRESS_001`,
     },
-    [0x8D1B2C8E] = {
+    [`CLOTHING_F_R04_L15_VEST_000_TINT_001`] = {
       `BASE`,
     },
-    [0x8D6C2FF5] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_312_DBL_TINT_001`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0x8D7244C7] = {
+    [`CLOTHING_F_R3_O1_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x8D8454B8] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_006_TINT_001`] = {
       `BASE`,
     },
-    [0x8E302D7A] = {
+    [`CLOTHING_F_R05_L15_COAT_001_TINT_004`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x8E597078] = {
+    [`CLOTHING_F_R05_L15_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
     [0x8E5B3A67] = {
@@ -48030,13 +48030,13 @@ local WEARABLE_STATES <const> = {
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0x8E9C0631] = {
+    [`CLOTHING_F_R1_O2_SPATS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x8EA12D10] = {
+    [`CLOTHING_F_R2_O2_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x8F11A745] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_COYOTE_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -48045,18 +48045,18 @@ local WEARABLE_STATES <const> = {
     [0x8F4328D0] = {
       `BASE`,
     },
-    [0x8F51760D] = {
+    [`CLOTHING_F_R3_O1_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x8F5E425B] = {
+    [`CLOTHING_F_R04_L10_BELT_000_TINT_006`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -48066,68 +48066,68 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `DUMMY`,
     },
-    [0x907FC92A] = {
+    [`CLOTHING_F_R1_O3_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x908E66DF] = {
+    [`CLOTHING_F_R04_L15_ACCS_000_TINT_002`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0x90F0898E] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_BOOTS_400_VAR_000`] = {
       `BASE`,
     },
-    [0x91226843] = {
+    [`CLOTHING_F_R04_L15_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0x91AAB97C] = {
+    [`CLOTHING_F_R05_L10_BOOTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x91AFED23] = {
+    [`CLOTHING_F_R3_RING_000_TINT_006`] = {
       `BASE`,
     },
     [0x91DD3703] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
-    [0x920B8809] = {
+    [`CLOTHING_F_R04_L20_SHIRT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x921624C2] = {
+    [`CLOTHING_F_R2_O3_SPATS_000_TINT_006`] = {
       `BASE`,
     },
-    [0x925F3377] = {
+    [`CLOTHING_F_R2_O4_UPPR_000_TINT_002`] = {
       `BASE`,
     },
-    [0x9275C960] = {
+    [`CLOTHING_F_R1_RING_001_TINT_002`] = {
       `BASE`,
     },
-    [0x92A5680D] = {
+    [`CLOTHING_F_R1_O2_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x934C3660] = {
+    [`CLOTHING_F_R05_L05_HAT_001_TINT_006`] = {
       `BASE`,
     },
-    [0x935D8E79] = {
+    [`CLOTHING_F_R05_L20_JOURNALPOUCH_001_TINT_005`] = {
       `BASE`,
     },
-    [0x939733DC] = {
+    [`CLOTHING_F_R05_L15_PANTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0x93ABF6B4] = {
+    [`CLOTHING_F_R04_L05_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x93D1A9D7] = {
+    [`CLOTHING_F_R2_O3_NECKWEAR_000_TINT_001`] = {
       `BASE`,
     },
-    [0x93F369B8] = {
+    [`CLOTHING_F_R04_L15_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
     [0x941F49FD] = {
       `BASE`,
     },
-    [0x9422709B] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_004_TINT_001`] = {
       `BASE`,
     },
     [0x944AAB0A] = {
@@ -48157,10 +48157,10 @@ local WEARABLE_STATES <const> = {
       `VEST_017_COAT_OPEN`,
     },
     [0x945A1F1C] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -48225,50 +48225,50 @@ local WEARABLE_STATES <const> = {
     [0x9655D58A] = {
       `BASE`,
     },
-    [0x9663BB4F] = {
+    [`CLOTHING_F_R1_O1_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x97038C61] = {
+    [`CLOTHING_F_R04_L10_SHIRT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x97121FF4] = {
+    [`CLOTHING_F_R3_O1_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x97672BE0] = {
+    [`CLOTHING_F_R3_O2_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0x9795B364] = {
+    [`CLOTHING_F_R05_L05_SPATS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x97A703CB] = {
+    [`CLOTHING_F_R2_O4_BRACELET_000_TINT_002`] = {
       `BASE`,
     },
-    [0x97F452FD] = {
+    [`CLOTHING_F_R2_O2_ACCS_001_TINT_004`] = {
       `BASE`,
     },
-    [0x98A9373B] = {
+    [`CLOTHING_F_R1_O1_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0x98E22B7B] = {
+    [`CLOTHING_ITEM_F_HOT_TARGET_COAT_000`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0x98E6F552] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_001_TINT_001`] = {
       `BASE`,
     },
-    [0x98FC7999] = {
+    [`CLOTHING_F_R1_O3_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
     },
     [0x98FEAB5B] = {
       `BASE`,
     },
-    [0x992BF8F0] = {
+    [`CLOTHING_F_R04_L20_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0x994AA83E] = {
+    [`CLOTHING_F_R2_O2_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0x994E5017] = {
+    [`CLOTHING_F_R05_L05_SUSPENDERS_001_TINT_004`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -48283,10 +48283,10 @@ local WEARABLE_STATES <const> = {
       `UNDER_SPATS`,
       `UNDER_SPATS_UNDER_ARMOR`,
     },
-    [0x99A50EA3] = {
+    [`CLOTHING_F_R2_O3_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0x9A0F4C66] = {
+    [`CLOTHING_F_R1_O3_CLOAK_000_TINT_005`] = {
       `BASE`,
     },
     [0x9A279B5A] = {
@@ -48302,16 +48302,16 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0x9A722E1A] = {
+    [`CLOTHING_F_R3_O2_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0x9AB3FB31] = {
+    [`CLOTHING_F_R05_L05_BOOTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0x9B1ECBDB] = {
+    [`CLOTHING_F_R05_L20_PANTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0x9B43E06A] = {
+    [`CLOTHING_F_R3_O1_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [0x9BD10AEB] = {
@@ -48321,19 +48321,19 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0x9BEBA5EF] = {
+    [`CLOTHING_F_R3_O4_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0x9C279DA9] = {
+    [`CLOTHING_ITEM_F_BUCKLE_TRADER_003_TINT_001`] = {
       `BASE`,
     },
-    [0x9C2BC6DF] = {
+    [`CLOTHING_F_R1_O1_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0x9C3F6CCC] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_008_TINT_001`] = {
       `BASE`,
     },
-    [0x9C4FE0FC] = {
+    [`CLOTHING_F_R3_O2_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -48342,27 +48342,27 @@ local WEARABLE_STATES <const> = {
       `OVER_SLEEVE`,
       `UNDER_SLEEVE`,
     },
-    [0x9CB854D3] = {
+    [`CLOTHING_F_R04_L05_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x9D2DD8D3] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_003`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0x9D504F36] = {
+    [`CLOTHING_F_R1_O4_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0x9D6106B9] = {
+    [`CLOTHING_F_R2_O1_UPPR_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O1_HAT_000_TINT_006`] = {
@@ -48371,80 +48371,80 @@ local WEARABLE_STATES <const> = {
     [0x9E7E107A] = {
       `BASE`,
     },
-    [0x9F9BCE13] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_ELK_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x9FB3C881] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_COYOTE_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0x9FFA05BD] = {
+    [`CLOTHING_F_R05_L05_BOOTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0xA00EC847] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_004_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_F_R3_O3_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA09628E6] = {
+    [`CLOTHING_F_R05_L20_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
-    [0xA0A76190] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_HAT_407_VAR_000`] = {
       `BASE`,
     },
-    [0xA104CDC0] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BEAVER_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xA14DE216] = {
+    [`CLOTHING_F_R05_L15_HAT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xA183F156] = {
+    [`CLOTHING_F_R2_O1_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [0xA199EA7A] = {
       `BASE`,
     },
-    [0xA1AB2B14] = {
+    [`CLOTHING_F_R05_L20_JOURNALPOUCH_001_TINT_004`] = {
       `BASE`,
     },
-    [0xA1B5853C] = {
+    [`CLOTHING_F_R04_L15_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA265DFD9] = {
+    [`CLOTHING_F_R05_L20_BELT_001_TINT_004`] = {
       `BASE`,
     },
-    [0xA269572A] = {
+    [`CLOTHING_F_R04_L15_VEST_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA2695AF9] = {
+    [`CLOTHING_F_R05_L10_BOOTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0xA27FE07E] = {
+    [`CLOTHING_F_R04_L05_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xA29FD507] = {
+    [`CLOTHING_F_R05_L05_HAT_001_TINT_005`] = {
       `BASE`,
     },
-    [0xA2A7B671] = {
+    [`CLOTHING_F_R1_O5_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0xA2BFC799] = {
+    [`CLOTHING_F_R04_L10_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA2F59FEF] = {
+    [`CLOTHING_F_R05_L20_COAT_001_TINT_005`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xA3A3F2AD] = {
+    [`CLOTHING_ITEM_F_HOT_TARGET_PANTS_000`] = {
       `BASE`,
       `UNDER_BOOTS`,
       `UNDER_CHAPS`,
@@ -48454,19 +48454,19 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xA4D7BB7F] = {
+    [`CLOTHING_F_R3_O1_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA4EA252D] = {
+    [`CLOTHING_F_R2_O3_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA4EFF20A] = {
+    [`CLOTHING_F_R1_O3_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA51B4C48] = {
+    [`CLOTHING_F_R04_L15_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA520EDA9] = {
+    [`CLOTHING_F_R04_L05_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
     [0xA52C0F4B] = {
@@ -48484,21 +48484,21 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xA5426E23] = {
+    [`CLOTHING_F_R04_L10_BELT_000_TINT_003`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xA55C2EAA] = {
+    [`CLOTHING_F_R04_L20_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xA5619085] = {
+    [`CLOTHING_F_R04_L15_ACCS_000_TINT_006`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xA5CB81D1] = {
+    [`CLOTHING_F_R1_O3_SPATS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xA6015668] = {
+    [`CLOTHING_F_R04_L05_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
@@ -48508,52 +48508,52 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `BASE_COAT_OPEN_AWARD`,
     },
-    [0xA643F609] = {
+    [`CLOTHING_F_R2_O2_UPPR_000_TINT_001`] = {
       `BASE`,
     },
     [0xA6C63B35] = {
       `BASE`,
     },
-    [0xA7033700] = {
+    [`CLOTHING_F_R04_L20_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xA7045CC1] = {
+    [`CLOTHING_F_R2_O4_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xA725C9C7] = {
+    [`CLOTHING_F_R05_L15_BOOTS_001_TINT_004`] = {
       `BASE`,
     },
-    [0xA7502A86] = {
+    [`CLOTHING_F_R3_O1_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA75C0757] = {
+    [`CLOTHING_F_R2_O3_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA76301CD] = {
+    [`CLOTHING_F_R2_O1_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xA7A37D07] = {
+    [`CLOTHING_ITEM_F_SECURITY_VEST_000`] = {
       `BASE`,
       `BASE_COAT_302`,
       `BASE_COAT_OPEN`,
       `BASE_PONCHO`,
       `DUMMY`,
     },
-    [0xA82AE572] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_312_DBL_TINT_003`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0xA83CF4EE] = {
+    [`CLOTHING_F_R1_RING_001_TINT_001`] = {
       `BASE`,
     },
-    [0xA896E975] = {
+    [`CLOTHING_F_R1_O3_CLOAK_000_TINT_006`] = {
       `BASE`,
     },
-    [0xA94388A7] = {
+    [`CLOTHING_F_R05_L05_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
-    [0xA99A2E19] = {
+    [`CLOTHING_F_R3_O3_SKIRT_000_TINT_003`] = {
       `BASE`,
     },
     [0xAA22B2E3] = {
@@ -48564,96 +48564,96 @@ local WEARABLE_STATES <const> = {
     [0xAA25ECA7] = {
       `BASE`,
     },
-    [0xAAE27223] = {
+    [`CLOTHING_ITEM_F_HAT_009_ADV_005`] = {
       `BASE`,
     },
-    [0xAB0F3246] = {
+    [`CLOTHING_F_R3_O2_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xAB18C686] = {
+    [`CLOTHING_F_R05_L15_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_F_R3_O1_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xABBBDB3B] = {
+    [`CLOTHING_F_R3_O3_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xABE56D68] = {
+    [`CLOTHING_F_R05_L20_PANTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0xABEC2B9D] = {
+    [`CLOTHING_F_R05_L15_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
-    [0xABFE6A54] = {
+    [`CLOTHING_F_R04_L15_VEST_000_TINT_003`] = {
       `BASE`,
     },
-    [0xAC35EDCD] = {
+    [`CLOTHING_F_R04_L05_SKIRT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xAC57E200] = {
+    [`CLOTHING_F_R3_O4_RING_000_TINT_001`] = {
       `BASE`,
     },
-    [0xAC71ED79] = {
+    [`CLOTHING_F_R1_O4_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xACD52E27] = {
+    [`CLOTHING_F_R2_O4_BRACELET_000_TINT_003`] = {
       `BASE`,
     },
-    [0xAD35DACA] = {
+    [`CLOTHING_F_R3_O2_NECKWEAR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xAD74EFC1] = {
+    [`CLOTHING_F_R2_O1_ACCS_001_TINT_001`] = {
       `BASE`,
     },
     [0xAD96379C] = {
       `BASE`,
     },
-    [0xAD9E1434] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_MOOSE_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xADA63706] = {
+    [`CLOTHING_F_R2_O2_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xADD31E68] = {
+    [`CLOTHING_F_R1_O2_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xAE16090B] = {
+    [`CLOTHING_F_R05_L20_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
-    [0xAE789C10] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_GOLD`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
     [`CLOTHING_F_R3_O3_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xAE821EC5] = {
+    [`CLOTHING_F_R1_O3_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xAEB7C9A4] = {
+    [`CLOTHING_F_R04_L15_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xAEE606FC] = {
+    [`CLOTHING_F_R04_L20_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xAF9221E6] = {
+    [`CLOTHING_F_R1_O2_BELT_000_TINT_006`] = {
       `BASE`,
     },
     [0xAFA82CBD] = {
       `BASE`,
       `UNDER_SLEEVE`,
     },
-    [0xAFAF1C51] = {
+    [`CLOTHING_F_R2_O3_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xAFAF2B55] = {
+    [`CLOTHING_F_R2_O1_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0xAFD07E18] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_004`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
@@ -48681,73 +48681,73 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_CORSET`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
     },
-    [0xB01DE411] = {
+    [`CLOTHING_F_R04_L10_SKIRT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB0207667] = {
+    [`CLOTHING_F_R05_L10_BOOTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0xB0207DBB] = {
+    [`CLOTHING_F_R05_L05_SUSPENDERS_001_TINT_003`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xB0247B56] = {
+    [`CLOTHING_F_R05_L20_BELT_001_TINT_003`] = {
       `BASE`,
     },
-    [0xB025A2D1] = {
+    [`CLOTHING_F_R2_O1_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xB0486AF6] = {
+    [`CLOTHING_F_R04_L05_ACCS_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
     },
     [`CLOTHING_F_R1_O1_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xB07271FE] = {
+    [`CLOTHING_F_R05_L15_COAT_001_TINT_005`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xB0940574] = {
+    [`CLOTHING_F_R1_RING_001_TINT_005`] = {
       `BASE`,
     },
     [0xB09E02FA] = {
       `BASE`,
     },
-    [0xB0AF3B62] = {
+    [`CLOTHING_F_R05_L20_COAT_001_TINT_004`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xB0B989D3] = {
+    [`CLOTHING_F_R3_O2_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xB0E68632] = {
+    [`CLOTHING_F_R1_O2_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
     [0xB0F11B57] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xB16272EB] = {
+    [`CLOTHING_F_R2_O3_COAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xB215CD41] = {
+    [`CLOTHING_F_R04_L20_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xB2350E63] = {
+    [`CLOTHING_F_R2_O2_UPPR_000_TINT_006`] = {
       `BASE`,
     },
     [0xB29FD79C] = {
       `BASE`,
     },
-    [0xB2BE5B25] = {
+    [`CLOTHING_F_R2_O2_PANTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB2CE42D1] = {
+    [`CLOTHING_F_R1_O1_NECKERCHIEF_000_TINT_005`] = {
       `BASE`,
     },
-    [0xB2E38541] = {
+    [`CLOTHING_F_R05_L15_HAT_001_TINT_001`] = {
       `BASE`,
     },
     [0xB2F3D31B] = {
@@ -48758,20 +48758,20 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xB31DC03F] = {
+    [`CLOTHING_F_R05_L20_COAT_001_TINT_002`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xB369E8E5] = {
+    [`CLOTHING_F_R04_L15_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xB38A82CF] = {
+    [`CLOTHING_F_R1_O2_PANTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xB3B22FD4] = {
+    [`CLOTHING_ITEM_F_HOT_TARGET_HAT_000`] = {
       `BASE`,
     },
-    [0xB3C52409] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BOAR_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -48780,20 +48780,20 @@ local WEARABLE_STATES <const> = {
     [0xB45AF080] = {
       `BASE`,
     },
-    [0xB475CE31] = {
+    [`CLOTHING_F_R1_O5_BOOTS_TINT_002`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
       `UNDER_SKIRT`,
     },
-    [0xB479F8BB] = {
+    [`CLOTHING_F_R05_L05_HAT_001_TINT_004`] = {
       `BASE`,
     },
-    [0xB4B86199] = {
+    [`CLOTHING_F_R04_L20_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xB4E0DAE3] = {
+    [`CLOTHING_F_R1_O5_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
     [0xB52AFFE6] = {
@@ -48803,10 +48803,10 @@ local WEARABLE_STATES <const> = {
       `BASE_PONCHO`,
       `DUMMY`,
     },
-    [0xB55F6B0E] = {
+    [`CLOTHING_F_R1_O2_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xB57831D8] = {
+    [`CLOTHING_F_R04_L20_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
     [0xB59CD9A5] = {
@@ -48815,38 +48815,38 @@ local WEARABLE_STATES <const> = {
       `PONCHO_OVERALL`,
       `PONCHO_VEST`,
     },
-    [0xB5E58099] = {
+    [`CLOTHING_F_R04_L15_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xB70350F0] = {
+    [`CLOTHING_F_R1_O1_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
     [0xB7061BD2] = {
       `BASE`,
     },
-    [0xB70F55DC] = {
+    [`CLOTHING_F_R05_L20_JOURNALPOUCH_001_TINT_003`] = {
       `BASE`,
     },
-    [0xB7204999] = {
+    [`CLOTHING_F_R2_O3_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xB73B93D4] = {
+    [`CLOTHING_F_R3_O1_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xB7426FE5] = {
+    [`CLOTHING_F_R1_RING_000_TINT_001`] = {
       `BASE`,
     },
-    [0xB7463CB2] = {
+    [`CLOTHING_F_R1_O4_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0xB774F322] = {
+    [`CLOTHING_F_R05_L05_SPATS_001_TINT_002`] = {
       `BASE`,
     },
     [0xB7772FA8] = {
       `BASE`,
     },
-    [0xB7789258] = {
+    [`CLOTHING_F_R04_L05_SHIRT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_401_TINT_009`] = {
@@ -48859,19 +48859,19 @@ local WEARABLE_STATES <const> = {
     [0xB7FD4C6A] = {
       `BASE`,
     },
-    [0xB84593F7] = {
+    [`CLOTHING_F_R2_O2_ACCS_001_TINT_002`] = {
       `BASE`,
     },
-    [0xB8F45D0A] = {
+    [`CLOTHING_F_R04_L05_VEST_000_TINT_005`] = {
       `BASE`,
     },
-    [0xB92C6DD4] = {
+    [`CLOTHING_F_R05_L15_BOOTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xB932E487] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_004_TINT_001`] = {
       `BASE`,
     },
-    [0xB96B632B] = {
+    [`CLOTHING_F_R05_L15_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
     [0xB9863DBB] = {
@@ -48890,95 +48890,95 @@ local WEARABLE_STATES <const> = {
       `UNDER_CHAPS`,
       `UNDER_SPATS`,
     },
-    [0xB9AB4106] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BIGHORNRAM_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xB9B8B64F] = {
+    [`CLOTHING_F_R1_O3_SPURS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xBA05B108] = {
+    [`CLOTHING_F_R05_TRINKET_000_TINT_006`] = {
       `BASE`,
     },
-    [0xBA17DD28] = {
+    [`CLOTHING_F_R1_O2_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xBA6008CC] = {
+    [`CLOTHING_F_R2_O2_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xBA71891C] = {
+    [`CLOTHING_F_R05_L05_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xBA92939C] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_005`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xBA97CF72] = {
+    [`CLOTHING_F_R2_O3_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xBAEB5AD8] = {
+    [`CLOTHING_F_R1_O5_BOOTS_TINT_005`] = {
       `BASE`,
       `SHORT_PANTS`,
       `UNDER_PANTS`,
       `UNDER_SKIRT`,
     },
     [0xBAF43E7A] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xBB1974CD] = {
+    [`CLOTHING_F_R2_O3_BANDOLIER_000_TINT_004`] = {
       `BASE`,
     },
-    [0xBB33B828] = {
+    [`CLOTHING_F_R1_O3_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [0xBBD7488A] = {
       `BASE`,
       `OVER_SPATS`,
     },
-    [0xBC0424E7] = {
+    [`CLOTHING_F_R05_L20_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
-    [0xBC1D49C9] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_008_TINT_001`] = {
       `BASE`,
     },
-    [0xBC625D63] = {
+    [`CLOTHING_F_R2_O2_VEST_000_TINT_006`] = {
       `BASE`,
     },
-    [0xBC70A211] = {
+    [`CLOTHING_F_R04_L20_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xBD32739A] = {
+    [`CLOTHING_F_R3_O2_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xBD4BBC84] = {
+    [`CLOTHING_F_R04_L20_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xBD8856EC] = {
+    [`CLOTHING_F_R3_O2_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xBDE07F84] = {
+    [`CLOTHING_F_R3_O3_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xBDE8AA1B] = {
+    [`CLOTHING_F_R2_O1_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xBDECB8CC] = {
+    [`CLOTHING_F_R2_O3_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xBE1210CB] = {
+    [`CLOTHING_F_R05_L10_NECKWEAR_001_TINT_006`] = {
       `BASE`,
     },
-    [0xBE510340] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_008`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
     },
-    [0xBE6B6460] = {
+    [`CLOTHING_ITEM_F_ROUGHRIDER_BELT_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `DUMMY`,
@@ -48989,52 +48989,52 @@ local WEARABLE_STATES <const> = {
     [0xBEB8F6CF] = {
       `BASE`,
     },
-    [0xBEF564BF] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_007_TINT_001`] = {
       `BASE`,
     },
-    [0xBEFB1393] = {
+    [`CLOTHING_F_R05_L20_PANTS_001_TINT_001`] = {
       `BASE`,
     },
-    [0xBEFE2261] = {
+    [`CLOTHING_F_R1_O2_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xBF4B7CF5] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_COUGAR_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xBFA11421] = {
+    [`CLOTHING_F_R2_O1_ACCS_001_TINT_006`] = {
       `BASE`,
     },
-    [0xC076014A] = {
+    [`CLOTHING_F_R3_O2_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xC0936D5B] = {
+    [`CLOTHING_F_R04_L15_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xC0A539E9] = {
+    [`CLOTHING_F_R2_O3_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC0AE117E] = {
+    [`CLOTHING_F_R2_O3_COAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC0D9812A] = {
-      `BASE`,
-      `BASE_SKIRT`,
-    },
-    [0xC0F42741] = {
+    [`CLOTHING_F_R3_O3_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xC19AE193] = {
-      `BASE`,
-    },
-    [0xC1B52708] = {
+    [`CLOTHING_F_R3_O1_CLOSECOAT_000_TINT_006`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xC1F389CF] = {
+    [`CLOTHING_F_R04_L10_SHIRT_000_TINT_004`] = {
+      `BASE`,
+    },
+    [`CLOTHING_F_R04_L10_BELT_000_TINT_005`] = {
+      `BASE`,
+      `BASE_SKIRT`,
+    },
+    [`CLOTHING_F_R1_O1_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O2_HAT_000_TINT_004`] = {
@@ -49048,22 +49048,22 @@ local WEARABLE_STATES <const> = {
       `UNDER_BOOTS`,
       `UNDER_SPATS`,
     },
-    [0xC2D3A0B4] = {
+    [`CLOTHING_F_R05_L20_BELT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xC3189CC1] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_002_TINT_001`] = {
       `BASE`,
     },
     [0xC3284826] = {
       `BASE`,
     },
-    [0xC34DD51E] = {
+    [`CLOTHING_F_R05_L20_HAT_001_TINT_004`] = {
       `BASE`,
     },
-    [0xC3AD3A61] = {
+    [`CLOTHING_F_R2_O1_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xC3B42322] = {
+    [`CLOTHING_F_R1_O2_PANTS_000_TINT_002`] = {
       `BASE`,
     },
     [0xC3BFA017] = {
@@ -49080,39 +49080,39 @@ local WEARABLE_STATES <const> = {
       `UNDER_PANTS`,
       `UNDER_RIPPED_PANTS`,
     },
-    [0xC3CA51DE] = {
+    [`CLOTHING_F_R2_ACCS_COMPASS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xC3F270DE] = {
+    [`CLOTHING_F_R04_L20_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [0xC460E442] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xC48AE64A] = {
+    [`CLOTHING_F_R1_O1_NECKERCHIEF_000_TINT_004`] = {
       `BASE`,
     },
-    [0xC4B1F121] = {
+    [`CLOTHING_F_R05_L20_JOURNALPOUCH_001_TINT_002`] = {
       `BASE`,
     },
-    [0xC4F58002] = {
+    [`CLOTHING_F_R05_L10_VEST_001_TINT_004`] = {
       `BASE`,
     },
     [0xC5588A11] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -49121,33 +49121,33 @@ local WEARABLE_STATES <const> = {
     [0xC60AE885] = {
       `BASE`,
     },
-    [0xC6409C48] = {
+    [`CLOTHING_F_R05_L05_HAT_001_TINT_003`] = {
       `BASE`,
     },
-    [0xC660DAE7] = {
+    [`CLOTHING_F_R1_O4_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0xC6B2F3B3] = {
+    [`CLOTHING_F_R1_O3_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [0xC6B5C871] = {
       `BASE`,
     },
-    [0xC6C785B7] = {
+    [`CLOTHING_F_R04_L20_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xC6C9E9BB] = {
+    [`CLOTHING_F_R3_O2_UPPR_000_TINT_001`] = {
       `BASE`,
     },
-    [0xC6CB6EAC] = {
+    [`CLOTHING_F_R05_L15_NECKWEAR_001_TINT_002`] = {
       `BASE`,
     },
-    [0xC719B693] = {
+    [`CLOTHING_F_R3_O2_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xC7367F8E] = {
+    [`CLOTHING_F_R1_O5_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
     [0xC80493EF] = {
@@ -49161,23 +49161,23 @@ local WEARABLE_STATES <const> = {
       `DUMMY_DRESS_000`,
       `DUMMY_DRESS_001`,
     },
-    [0xC85DE538] = {
+    [`CLOTHING_F_R2_O4_BRACELET_000_TINT_005`] = {
       `BASE`,
     },
-    [0xC87CEC52] = {
+    [`CLOTHING_F_R2_O3_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xC8BA01CC] = {
+    [`CLOTHING_F_R05_L15_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xC8DE7AB5] = {
+    [`CLOTHING_F_R1_O2_SPATS_000_TINT_002`] = {
       `BASE`,
     },
     [0xC9061F73] = {
       0x6821B751,
       `BASE`,
     },
-    [0xC93998C1] = {
+    [`CLOTHING_F_R1_O5_PANTS_TINT_002`] = {
       `BASE`,
     },
     [0xC9768DB7] = {
@@ -49225,128 +49225,128 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST`,
       `OPEN_COLLAR_ROLLED_SLEEVE_VEST_PONCHO`,
     },
-    [0xC9B11577] = {
+    [`CLOTHING_F_R04_L15_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xC9EE3748] = {
+    [`CLOTHING_F_R2_O2_ACCS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xC9EED59E] = {
+    [`CLOTHING_F_R1_O3_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xCA113C38] = {
+    [`CLOTHING_F_R1_O3_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xCABA1785] = {
+    [`CLOTHING_F_R04_L15_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xCB425871] = {
+    [`CLOTHING_F_R04_L20_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xCB74973C] = {
+    [`CLOTHING_F_R1_O2_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xCB9217B9] = {
+    [`CLOTHING_F_R2_O3_SPATS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xCBF4E599] = {
-      `BASE`,
-      `BASE_SKIRT`,
-      `DUELWIELD`,
-      `DUELWIELD_SKIRT`,
-    },
-    [0xCC59ACBF] = {
-      `BASE`,
-    },
-    [0xCC949787] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BIGHORNRAM_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xCC9EDF3B] = {
+    [`CLOTHING_F_R2_O2_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xCCA52D83] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_COUGAR_VAR_003`] = {
+      `BASE`,
+      `BASE_SKIRT`,
+      `DUELWIELD`,
+      `DUELWIELD_SKIRT`,
+    },
+    [`CLOTHING_F_R04_L15_SHIRT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xCCADC341] = {
+    [`CLOTHING_F_R05_L05_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
-    [0xCCBB36F0] = {
+    [`CLOTHING_F_R3_O2_PANTS_000_TINT_005`] = {
+      `BASE`,
+    },
+    [`CLOTHING_F_R05_L05_SUSPENDERS_001_TINT_005`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xCD0C5FDA] = {
+    [`CLOTHING_F_R04_L15_ACCS_000_TINT_004`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xCD101E58] = {
+    [`CLOTHING_F_R05_L05_SPATS_001_TINT_005`] = {
       `BASE`,
     },
-    [0xCD1B152A] = {
+    [`CLOTHING_F_R1_O4_CLOAK_000_TINT_003`] = {
       `BASE`,
     },
-    [0xCD30B9DB] = {
+    [`CLOTHING_F_R05_L15_HAT_001_TINT_004`] = {
       `BASE`,
     },
-    [0xCD4B32DD] = {
+    [`CLOTHING_F_R1_O3_CLOAK_000_TINT_001`] = {
       `BASE`,
     },
-    [0xCDB4301A] = {
+    [`CLOTHING_F_R04_L15_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [0xCDC4CC1C] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xCDDD8D8A] = {
+    [`CLOTHING_F_R3_O1_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_401_TINT_001`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xCE30D95E] = {
+    [`CLOTHING_F_R05_TRINKET_000_TINT_005`] = {
       `BASE`,
     },
-    [0xCE4097A6] = {
+    [`CLOTHING_F_R3_O4_UPPR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xCECCC215] = {
+    [`CLOTHING_ITEM_F_FAIL_PANTS_000`] = {
       `BASE`,
       `UNDER_BOOTS`,
       `UNDER_CHAPS`,
       `UNDER_SPATS`,
     },
-    [0xCEDB46E6] = {
+    [`CLOTHING_F_R04_L20_HAT_000_TINT_005`] = {
       `BASE`,
     },
     [0xCEEAE284] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xCF141154] = {
+    [`CLOTHING_F_R04_L10_VEST_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_314_TINT_002`] = {
       `BASE`,
     },
-    [0xCF16A415] = {
+    [`CLOTHING_F_R1_O1_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
     },
     [0xCF27B97E] = {
       `BASE`,
     },
-    [0xCF76B38E] = {
+    [`CLOTHING_F_R1_O4_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xCF7A97E5] = {
+    [`CLOTHING_F_R05_L10_SHIRT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xCF8195BB] = {
+    [`CLOTHING_F_R05_L10_JOURNALPOUCH_001_TINT_002`] = {
       `BASE`,
     },
     [0xCFBCDCAF] = {
@@ -49365,7 +49365,7 @@ local WEARABLE_STATES <const> = {
       `SHIRT_007_COAT_OPEN`,
       `SHIRT_COAT_OPEN`,
     },
-    [0xD0574EF8] = {
+    [`CLOTHING_F_R2_O1_BELT_000_TINT_005`] = {
       `BASE`,
     },
     [0xD0674F2E] = {
@@ -49376,7 +49376,7 @@ local WEARABLE_STATES <const> = {
       `COAT_OPEN`,
       `COAT_OPEN_CORSET`,
     },
-    [0xD06F9F79] = {
+    [`CLOTHING_F_R2_O3_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
     [0xD0E3D144] = {
@@ -49388,73 +49388,73 @@ local WEARABLE_STATES <const> = {
       `UNDER_CHAPS`,
       `UNDER_SPATS`,
     },
-    [0xD13B683F] = {
+    [`CLOTHING_F_R05_L05_BOOTS_001_TINT_005`] = {
       `BASE`,
     },
-    [0xD168DF50] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BOAR_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xD19071A3] = {
+    [`CLOTHING_F_R05_L20_HAT_001_TINT_003`] = {
       `BASE`,
     },
     [0xD1A29F17] = {
       `BASE`,
     },
-    [0xD2549F39] = {
+    [`CLOTHING_F_R1_O4_CLOAK_000_TINT_001`] = {
       `BASE`,
     },
     [0xD28B409C] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xD29A9B48] = {
+    [`CLOTHING_F_R05_L10_VEST_001_TINT_005`] = {
       `BASE`,
     },
-    [0xD2BD1395] = {
+    [`CLOTHING_F_R3_O4_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD2D1DE42] = {
+    [`CLOTHING_F_R2_O3_PANTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xD2DA2C52] = {
+    [`CLOTHING_ITEM_F_SASH_001_ADV_007`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
       `SKIRT`,
     },
-    [0xD2E1B5E5] = {
+    [`CLOTHING_F_R2_O3_COAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xD2FF9EE0] = {
+    [`CLOTHING_F_R3_O3_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xD31BDC71] = {
+    [`CLOTHING_F_R1_O3_SPATS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD3548506] = {
+    [`CLOTHING_F_R04_L10_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD360F42F] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_005_TINT_001`] = {
       `BASE`,
     },
-    [0xD3EA81B6] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_006_TINT_001`] = {
       `BASE`,
     },
-    [0xD4187023] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_PANTS_401_VAR_000`] = {
       `BASE`,
     },
-    [0xD41C3CE3] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_007_TINT_001`] = {
       `BASE`,
     },
-    [0xD4B8063C] = {
+    [`CLOTHING_F_R1_O1_NECKERCHIEF_000_TINT_003`] = {
       `BASE`,
     },
     [0xD4CC965C] = {
@@ -49484,48 +49484,48 @@ local WEARABLE_STATES <const> = {
     [0xD4DB29CC] = {
       `BASE`,
     },
-    [0xD50B5276] = {
+    [`CLOTHING_F_R3_O2_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xD53FC0BD] = {
+    [`CLOTHING_F_R05_L10_BOOTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0xD5D22C02] = {
+    [`CLOTHING_F_R3_O2_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xD60B8F00] = {
+    [`CLOTHING_F_R1_O1_BANDOLIER_000_TINT_003`] = {
       `BASE`,
     },
-    [0xD62A226B] = {
+    [`CLOTHING_F_R05_L10_VEST_001_TINT_001`] = {
       `BASE`,
     },
     [0xD6399ED3] = {
       `BASE`,
     },
-    [0xD6536CE5] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_004_TINT_001`] = {
       `BASE`,
     },
-    [0xD772ED2A] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_007_TINT_001`] = {
       `BASE`,
     },
-    [0xD7985170] = {
+    [`CLOTHING_F_R05_HEADBAND_000_TINT_004`] = {
       `BASE`,
       `CUT`,
       `LARGE`,
       `WIDER`,
     },
-    [0xD7C2B19A] = {
+    [`CLOTHING_F_R04_L15_PANTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD80BB228] = {
+    [`CLOTHING_F_R04_L15_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xD810A849] = {
+    [`CLOTHING_F_R04_L20_CLOSECOAT_000_TINT_005`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xD918E538] = {
+    [`CLOTHING_F_R2_O1_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
     [0xD92D9EB8] = {
@@ -49534,20 +49534,20 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xD9AF33B1] = {
+    [`CLOTHING_F_R1_O2_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xD9C4B509] = {
+    [`CLOTHING_F_R1_RING_000_TINT_002`] = {
       `BASE`,
     },
-    [0xD9CB0D99] = {
+    [`CLOTHING_F_R05_L20_COAT_001_TINT_001`] = {
       `BASE`,
       `DUELWIELD`,
     },
-    [0xD9CB30A3] = {
+    [`CLOTHING_F_R3_O2_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xD9D9759F] = {
+    [`CLOTHING_F_R04_L20_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
     [0xD9EE7744] = {
@@ -49556,93 +49556,93 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `BASE_COAT_OPEN_AWARD`,
     },
-    [0xDA09C3DA] = {
+    [`CLOTHING_F_R05_L05_HAT_001_TINT_002`] = {
       `BASE`,
     },
-    [0xDA5558F6] = {
+    [`CLOTHING_F_R1_RING_001_TINT_006`] = {
       `BASE`,
     },
-    [0xDA5B6300] = {
+    [`CLOTHING_F_R2_O1_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xDA7A49C2] = {
+    [`CLOTHING_F_R04_L15_BOOTS_000_TINT_004`] = {
       `BASE`,
     },
-    [0xDAAA10B4] = {
+    [`CLOTHING_F_R2_O3_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xDAD47BA6] = {
+    [`CLOTHING_F_R04_L15_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xDAE010BC] = {
+    [`CLOTHING_F_R3_O3_SKIRT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xDB5B31DB] = {
+    [`CLOTHING_F_R3_O4_UPPR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xDB9D2909] = {
+    [`CLOTHING_F_R3_O1_BELT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xDBDF30AE] = {
+    [`CLOTHING_F_R05_L10_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
-    [0xDBEAF4D2] = {
+    [`CLOTHING_F_R05_TRINKET_000_TINT_004`] = {
       `BASE`,
     },
     [0xDC1282C7] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xDC1E5BA3] = {
+    [`CLOTHING_F_R04_L05_SHIRT_000_TINT_002`] = {
       `BASE`,
     },
     [0xDC2EC4D3] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xDC51F125] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_005_TINT_001`] = {
       `BASE`,
     },
-    [0xDC739CD8] = {
+    [`CLOTHING_F_R04_L20_SHIRT_000_TINT_006`] = {
       `BASE`,
     },
     [0xDC9D82D6] = {
       `BASE`,
     },
-    [0xDCB2469B] = {
+    [`CLOTHING_F_R05_L15_EYEWEAR_001_TINT_006`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xDCCA957A] = {
+    [`CLOTHING_F_R3_O1_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xDCE42A20] = {
+    [`CLOTHING_F_R05_L15_SHIRT_001_TINT_003`] = {
       `BASE`,
     },
-    [0xDCF8280B] = {
+    [`CLOTHING_F_R3_O4_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xDD373126] = {
+    [`CLOTHING_F_R05_L10_JOURNALPOUCH_001_TINT_001`] = {
       `BASE`,
     },
-    [0xDD6CF93B] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_003_TINT_001`] = {
       `BASE`,
     },
-    [0xDD77F38E] = {
+    [`CLOTHING_F_R2_O3_PANTS_000_TINT_003`] = {
       `BASE`,
     },
     [0xDD9D0F94] = {
       `BASE`,
     },
-    [0xDDBDB56C] = {
+    [`CLOTHING_ITEM_F_BANDOLIER_311_DBL_TINT_004`] = {
       `BASE`,
       `PONCHO_000`,
       `PONCHO_002`,
     },
-    [0xDDD59113] = {
+    [`CLOTHING_F_R2_O4_BELT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xDDE363DC] = {
+    [`CLOTHING_F_R1_O3_PANTS_000_TINT_006`] = {
       `BASE`,
     },
     [0xDDF355D8] = {
@@ -49652,16 +49652,16 @@ local WEARABLE_STATES <const> = {
     [0xDE2AD562] = {
       `BASE`,
     },
-    [0xDE7F5C78] = {
+    [`CLOTHING_F_R05_L15_HAT_001_TINT_003`] = {
       `BASE`,
     },
-    [0xDE923818] = {
+    [`CLOTHING_F_R1_O4_CLOAK_000_TINT_004`] = {
       `BASE`,
     },
-    [0xDF020781] = {
+    [`CLOTHING_F_R04_L10_HAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xDF679A88] = {
+    [`CLOTHING_F_R2_O2_BELT_000_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_401_TINT_000`] = {
@@ -49674,55 +49674,55 @@ local WEARABLE_STATES <const> = {
     [0xDFC9B76A] = {
       `BASE`,
     },
-    [0xE05CED98] = {
+    [`CLOTHING_F_R05_L20_NECKWEAR_001_TINT_003`] = {
       `BASE`,
     },
     [0xE06CB339] = {
       `BASE`,
     },
-    [0xE0996597] = {
+    [`CLOTHING_F_R1_O2_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_F_R2_O2_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xE0ED6B0A] = {
+    [`CLOTHING_F_R04_L20_HAT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE154252F] = {
+    [`CLOTHING_F_R2_O1_NECKWEAR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE1ABE6A5] = {
+    [`CLOTHING_F_R1_O3_BANDOLIER_000_TINT_001`] = {
       `BASE`,
     },
-    [0xE1B0C804] = {
+    [`CLOTHING_F_R05_L20_SHIRT_001_TINT_006`] = {
       `BASE`,
     },
-    [0xE2380C13] = {
+    [`CLOTHING_F_R1_O3_CLOSECOAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xE267DA6C] = {
+    [`CLOTHING_F_R05_L20_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xE2949F6B] = {
+    [`CLOTHING_F_R2_O3_BELT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xE294D9D0] = {
+    [`CLOTHING_F_R05_L10_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0xE2FBA2C3] = {
+    [`CLOTHING_F_R1_O1_NECKERCHIEF_000_TINT_002`] = {
       `BASE`,
     },
-    [0xE2FF15F8] = {
+    [`CLOTHING_ITEM_F_HAT_007_ADV_004`] = {
       `BASE`,
     },
-    [0xE314CC11] = {
+    [`CLOTHING_F_R1_O1_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
     },
     [0xE31B59D6] = {
       `BASE`,
     },
-    [0xE38C5F5F] = {
+    [`CLOTHING_F_R1_O3_CLOAK_000_TINT_002`] = {
       `BASE`,
     },
     [0xE3A73D84] = {
@@ -49730,86 +49730,86 @@ local WEARABLE_STATES <const> = {
       `BASE_COAT_OPEN`,
       `SKIRT`,
     },
-    [0xE3F9C851] = {
+    [`CLOTHING_F_R3_O2_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xE40FD841] = {
+    [`CLOTHING_F_R2_O3_COAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xE4697F0C] = {
+    [`CLOTHING_F_R1_O3_SPATS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xE4D34A3B] = {
+    [`CLOTHING_F_R2_O3_SPATS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xE50E487A] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_COUGAR_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xE56B87D3] = {
+    [`CLOTHING_F_R05_TRINKET_000_TINT_003`] = {
       `BASE`,
     },
-    [0xE57947FF] = {
+    [`CLOTHING_F_R3_O2_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAT_314_TINT_001`] = {
       `BASE`,
     },
-    [0xE5C519FC] = {
+    [`CLOTHING_F_R04_L05_NECKWEAR_000_TINT_004`] = {
       `BASE`,
     },
-    [0xE5CC6912] = {
+    [`CLOTHING_F_R05_L05_SUSPENDERS_001_TINT_006`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xE60889BE] = {
+    [`CLOTHING_F_R3_O3_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
     [0xE64C5466] = {
       `BASE`,
     },
-    [0xE6AC5AB4] = {
+    [`CLOTHING_F_R05_L10_PANTS_001_TINT_006`] = {
       `BASE`,
     },
-    [0xE7179CB5] = {
+    [`CLOTHING_F_R05_L20_HAT_001_TINT_006`] = {
       `BASE`,
     },
-    [0xE79BEDAE] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_000`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xE7C7117A] = {
+    [`CLOTHING_F_R04_L20_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xE7EB51EF] = {
+    [`CLOTHING_F_R04_L10_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0xE80E519C] = {
+    [`CLOTHING_F_R1_RING_000_TINT_003`] = {
       `BASE`,
     },
-    [0xE84975EF] = {
+    [`CLOTHING_F_R3_O1_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xE85FE4F8] = {
+    [`CLOTHING_F_R05_L05_SHIRT_001_TINT_001`] = {
       `BASE`,
     },
-    [0xE8BF664C] = {
+    [`CLOTHING_F_R04_L15_BOOTS_000_TINT_005`] = {
       `BASE`,
     },
-    [0xE8C0BD90] = {
+    [`CLOTHING_ITEM_F_BUCKLE_COLLECTOR_012_TINT_001`] = {
       `BASE`,
     },
     [0xE8C9C7ED] = {
@@ -49826,7 +49826,7 @@ local WEARABLE_STATES <const> = {
       `DUMMY_DRESS_000`,
       `DUMMY_DRESS_001`,
     },
-    [0xE92BD68F] = {
+    [`CLOTHING_F_R05_L05_SPATS_001_TINT_003`] = {
       `BASE`,
     },
     [0xE94A904D] = {
@@ -49859,16 +49859,16 @@ local WEARABLE_STATES <const> = {
     [0xE961B026] = {
       `BASE`,
     },
-    [0xE97744BD] = {
+    [`CLOTHING_F_R3_O1_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_SEASONAL_003_BELT_000`] = {
       `BASE`,
     },
-    [0xEA14B53E] = {
+    [`CLOTHING_F_R05_L15_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
-    [0xEA504CC8] = {
+    [`CLOTHING_F_R04_L20_CLOSECOAT_000_TINT_002`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -49885,25 +49885,25 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R3_O1_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xEB87CCBB] = {
+    [`CLOTHING_F_R2_O2_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xEB934541] = {
+    [`CLOTHING_F_R3_O4_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xEBD76775] = {
+    [`CLOTHING_F_R05_L05_HAT_001_TINT_001`] = {
       `BASE`,
     },
-    [0xEC8DB417] = {
+    [`CLOTHING_F_R3_O3_SKIRT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xEC92A2A2] = {
+    [`CLOTHING_F_R04_L10_HAT_000_TINT_005`] = {
       `BASE`,
     },
-    [0xECD707F7] = {
+    [`CLOTHING_F_R2_O1_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xECE8385C] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BUCK_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -49912,7 +49912,7 @@ local WEARABLE_STATES <const> = {
     [0xED02E7EB] = {
       `BASE`,
     },
-    [0xED0DFD82] = {
+    [`CLOTHING_F_R04_L05_SHIRT_000_TINT_005`] = {
       `BASE`,
     },
     [0xEDA7B750] = {
@@ -49936,79 +49936,79 @@ local WEARABLE_STATES <const> = {
       `OPEN_COLLAR_FULL_SLEEVE_VEST`,
       `OPEN_COLLAR_FULL_SLEEVE_VEST_COAT_OPEN`,
     },
-    [0xEDEDB73B] = {
+    [`CLOTHING_F_R2_O3_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xEE466842] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BEAVER_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xEE65B8B0] = {
+    [`CLOTHING_F_R3_O1_NECKWEAR_000_TINT_002`] = {
       `BASE`,
     },
-    [0xEE7D38B3] = {
+    [`CLOTHING_F_R2_O2_BELT_000_TINT_006`] = {
       `BASE`,
     },
-    [0xEEAA32BC] = {
+    [`CLOTHING_F_R2_O4_BELT_000_TINT_004`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_401_TINT_007`] = {
       `BASE`,
       `UNDER_BANDANA`,
     },
-    [0xEEE8B83E] = {
+    [`CLOTHING_F_R1_O1_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xEEF85E43] = {
+    [`CLOTHING_F_R1_O2_BOOTS_000_TINT_002`] = {
       `BASE`,
     },
-    [0xEF83E3AA] = {
+    [`CLOTHING_F_R05_L20_SHIRT_001_TINT_005`] = {
       `BASE`,
     },
-    [0xEFBE429D] = {
+    [`CLOTHING_F_R1_O1_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
     [0xEFCDBC06] = {
       `BASE`,
     },
-    [0xF071AE92] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BIGHORNRAM_VAR_001`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xF09089A2] = {
+    [`CLOTHING_F_R05_L05_JOURNALPOUCH_001_TINT_006`] = {
       `BASE`,
     },
-    [0xF1083979] = {
+    [`CLOTHING_F_R3_O1_BOOTS_000_TINT_001`] = {
       `BASE`,
     },
-    [0xF1341193] = {
+    [`CLOTHING_ITEM_F_BUCKLE_BOUNTY_HUNTER_002_TINT_001`] = {
       `BASE`,
     },
-    [0xF14A010A] = {
+    [`CLOTHING_ITEM_F_JUGGERNAUT_ARMOR_001`] = {
       `BASE`,
       `BASE_COAT_OPEN`,
     },
-    [0xF16745B7] = {
+    [`CLOTHING_F_R1_O1_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0xF191564E] = {
+    [`CLOTHING_F_R04_L10_VEST_000_TINT_006`] = {
       `BASE`,
     },
     [0xF1BCEC51] = {
       `BASE`,
       `SHORT_BOOTS_UNDER_PANTS`,
     },
-    [0xF1EC5EFD] = {
+    [`CLOTHING_F_R3_O4_UPPR_000_TINT_006`] = {
       `BASE`,
     },
-    [0xF22279E1] = {
+    [`CLOTHING_F_R05_L20_PANTS_001_TINT_002`] = {
       `BASE`,
     },
-    [0xF235328F] = {
+    [`CLOTHING_F_R1_O4_BANDOLIER_000_TINT_006`] = {
       `BASE`,
     },
     [0xF254CFDA] = {
@@ -50018,20 +50018,20 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_ITEM_F_HAT_404_TINT_007`] = {
       `BASE`,
     },
-    [0xF331235E] = {
+    [`CLOTHING_F_R05_TRINKET_000_TINT_002`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_coat_206_tint_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xF393E001] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_006_TINT_001`] = {
       `BASE`,
     },
     [0xF3B4D9C9] = {
@@ -50044,107 +50044,107 @@ local WEARABLE_STATES <const> = {
     [0xF3E1001C] = {
       `BASE`,
     },
-    [0xF45C7D5F] = {
+    [`CLOTHING_F_R05_L10_NECKWEAR_001_TINT_005`] = {
       `BASE`,
     },
-    [0xF467E964] = {
+    [`CLOTHING_F_R2_O3_SPATS_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O1_HAT_000_TINT_001`] = {
       `BASE`,
     },
-    [0xF4C36F6E] = {
+    [`CLOTHING_F_R1_O1_CLOSECOAT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xF4CA228B] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_MOOSE_VAR_003`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xF4E3FC46] = {
+    [`CLOTHING_F_R04_L20_ACCS_000_TINT_001`] = {
       `BASE`,
       `DUMMY`,
     },
-    [0xF5BEF9CD] = {
+    [`CLOTHING_F_R1_O4_RING_000_TINT_001`] = {
       `BASE`,
     },
-    [0xF5FE6531] = {
+    [`CLOTHING_F_R3_O2_BOOTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xF5FFBA71] = {
+    [`CLOTHING_F_R04_L05_NECKWEAR_000_TINT_003`] = {
       `BASE`,
     },
-    [0xF6513B28] = {
+    [`CLOTHING_F_R05_L20_HAT_001_TINT_005`] = {
       `BASE`,
     },
-    [0xF66CFE2A] = {
-      `BASE`,
-      `BASE_SKIRT`,
-    },
-    [0xF7026B11] = {
-      `BASE`,
-    },
-    [0xF71502CC] = {
-      `BASE`,
-    },
-    [0xF7219828] = {
-      `BASE`,
-    },
-    [0xF731E032] = {
-      `BASE`,
-    },
-    [0xF77C1999] = {
-      `BASE`,
-    },
-    [0xF78E7F3E] = {
-      `BASE`,
-    },
-    [0xF7C700EA] = {
+    [`CLOTHING_F_R04_L05_BELT_000_TINT_006`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
-    [0xF7EB53C7] = {
+    [`CLOTHING_F_R3_O2_BELT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xF804B6A4] = {
+    [`CLOTHING_F_R05_L10_NECKWEAR_001_TINT_001`] = {
       `BASE`,
     },
-    [0xF81BF250] = {
+    [`CLOTHING_F_R3_O2_PANTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xF850390F] = {
+    [`CLOTHING_F_R3_O1_BELT_000_TINT_004`] = {
       `BASE`,
     },
-    [0xF8534D3C] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_008_TINT_001`] = {
       `BASE`,
     },
-    [0xF856D334] = {
+    [`CLOTHING_F_R2_O3_COAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xF88A838F] = {
+    [`CLOTHING_F_R04_L05_BELT_000_TINT_001`] = {
+      `BASE`,
+      `BASE_SKIRT`,
+    },
+    [`CLOTHING_F_R04_L20_SHIRT_000_TINT_004`] = {
+      `BASE`,
+    },
+    [`CLOTHING_F_R04_L20_NECKWEAR_000_TINT_001`] = {
+      `BASE`,
+    },
+    [`CLOTHING_F_R04_L10_NECKWEAR_000_TINT_003`] = {
+      `BASE`,
+    },
+    [`CLOTHING_ITEM_F_HOT_TARGET_HAT_001`] = {
+      `BASE`,
+    },
+    [`CLOTHING_F_R05_L05_PANTS_001_TINT_002`] = {
+      `BASE`,
+    },
+    [`CLOTHING_F_R2_O1_NECKWEAR_000_TINT_003`] = {
+      `BASE`,
+    },
+    [`CLOTHING_F_R04_L20_ACCS_000_TINT_003`] = {
       `BASE`,
       `DUMMY`,
     },
     [0xF88E78EA] = {
       `BASE`,
     },
-    [0xF8CA702A] = {
+    [`CLOTHING_F_R2_O3_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0xF9796C19] = {
+    [`CLOTHING_ITEM_F_BUCKLE_MOONSHINER_003_TINT_001`] = {
       `BASE`,
     },
     [`CLOTHING_F_R1_O3_HAT_000_TINT_002`] = {
       `BASE`,
     },
-    [0xF9A27536] = {
+    [`CLOTHING_ITEM_F_SEASONAL_006_SPURS_400_VAR_000`] = {
       `BASE`,
     },
-    [0xF9B28663] = {
+    [`CLOTHING_F_R2_O4_BANDOLIER_000_TINT_002`] = {
       `BASE`,
     },
-    [0xF9C8E1AC] = {
+    [`CLOTHING_F_R3_O4_BELT_000_TINT_002`] = {
       `BASE`,
     },
     [0xF9F7A7DE] = {
@@ -50160,7 +50160,7 @@ local WEARABLE_STATES <const> = {
       `DUMMY_DRESS_000`,
       `DUMMY_DRESS_001`,
     },
-    [0xF9F908A3] = {
+    [`CLOTHING_F_R04_L15_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
     [0xFA5B6994] = {
@@ -50169,34 +50169,34 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xFAEE181B] = {
+    [`CLOTHING_F_R05_HEADBAND_000_TINT_006`] = {
       `BASE`,
       `CUT`,
       `LARGE`,
       `WIDER`,
     },
-    [0xFAF46ED8] = {
+    [`CLOTHING_F_R05_L10_SHIRT_001_TINT_004`] = {
       `BASE`,
     },
-    [0xFB3A32F2] = {
+    [`CLOTHING_ITEM_F_COAT_LEGENDARY_BOAR_VAR_002`] = {
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
-    [0xFB3BFAAF] = {
+    [`CLOTHING_F_R05_L05_SPATS_001_TINT_006`] = {
       `BASE`,
     },
-    [0xFB55F19F] = {
+    [`CLOTHING_F_R1_O4_CLOAK_000_TINT_002`] = {
       `BASE`,
     },
     [0xFBAFA80E] = {
       `BASE`,
     },
-    [0xFBDE0468] = {
+    [`CLOTHING_F_R05_L15_PANTS_001_TINT_003`] = {
       `BASE`,
     },
-    [0xFC1D53F3] = {
+    [`CLOTHING_F_R2_O2_BELT_000_TINT_003`] = {
       `BASE`,
     },
     [0xFC2090D1] = {
@@ -50226,10 +50226,10 @@ local WEARABLE_STATES <const> = {
     [`CLOTHING_F_R2_O2_HAT_000_TINT_003`] = {
       `BASE`,
     },
-    [0xFC3BD98C] = {
+    [`CLOTHING_F_R05_L15_NECKWEAR_001_TINT_004`] = {
       `BASE`,
     },
-    [0xFC752F23] = {
+    [`CLOTHING_F_R1_O3_SPATS_000_TINT_001`] = {
       `BASE`,
     },
     [0xFC8BE6D4] = {
@@ -50251,19 +50251,19 @@ local WEARABLE_STATES <const> = {
       `SHIRT_007_COAT_OPEN`,
       `SHIRT_COAT_OPEN`,
     },
-    [0xFCBA4F1C] = {
+    [`CLOTHING_ITEM_F_BUCKLE_NATURALIST_004_TINT_001`] = {
       `BASE`,
     },
-    [0xFD3DFACE] = {
+    [`CLOTHING_F_R1_O2_BOOTS_000_TINT_003`] = {
       `BASE`,
     },
-    [0xFD5248C9] = {
+    [`CLOTHING_F_R1_O4_BANDOLIER_000_TINT_005`] = {
       `BASE`,
     },
-    [0xFD597C32] = {
+    [`CLOTHING_F_R1_RING_000_TINT_004`] = {
       `BASE`,
     },
-    [0xFD747310] = {
+    [`CLOTHING_F_R04_L20_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -50274,10 +50274,10 @@ local WEARABLE_STATES <const> = {
       `BASE_PONCHO`,
       `DUMMY`,
     },
-    [0xFDBBFB2A] = {
+    [`CLOTHING_ITEM_F_HAT_005_ADV_003`] = {
       `BASE`,
     },
-    [0xFDEC1791] = {
+    [`CLOTHING_F_R1_O2_PANTS_000_TINT_005`] = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_402_TINT_001`] = {
@@ -50289,10 +50289,10 @@ local WEARABLE_STATES <const> = {
       `UNDER_GAUNTLET`,
       `UNDER_SLEEVE`,
     },
-    [0xFE7DF820] = {
+    [`CLOTHING_F_R3_O4_UPPR_000_TINT_005`] = {
       `BASE`,
     },
-    [0xFE97037B] = {
+    [`CLOTHING_F_R1_O5_PANTS_TINT_003`] = {
       `BASE`,
     },
     [0xFEE83D18] = {
@@ -50335,10 +50335,10 @@ local WEARABLE_STATES <const> = {
     [0xFF4F8995] = {
       `BASE`,
     },
-    [0xFFBBA958] = {
+    [`CLOTHING_F_R3_O1_PANTS_000_TINT_006`] = {
       `BASE`,
     },
-    [0xFFFBFF6E] = {
+    [`CLOTHING_F_R3_O3_CLOSECOAT_000_TINT_003`] = {
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -50346,7 +50346,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `MASK_UP`,
     },
-    [0x1481E304] = {
+    [`CLOTHING_F_R1_O4_HAT_000_TINT_006`] = {
       `BASE`,
     },
     [`CLOTHING_F_HALLOWEEN_BLINDFOLD_001_TINT_001`] = {
@@ -50555,32 +50555,32 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_F_R1_EYEWEAR_000_TINT_001`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_F_R1_EYEWEAR_000_TINT_002`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_F_R1_EYEWEAR_000_TINT_003`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_F_R1_EYEWEAR_000_TINT_004`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_F_R1_EYEWEAR_000_TINT_005`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_F_R1_EYEWEAR_000_TINT_006`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -57336,62 +57336,62 @@ local WEARABLE_STATES <const> = {
       `DUMMY_DRESS_001`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_001`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_002`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_003`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_004`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_005`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_006`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_007`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_008`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_009`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_000_TINT_010`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -57456,62 +57456,62 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_001`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_002`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_003`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_004`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_005`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_006`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_007`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_008`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_009`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_005_TINT_010`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -57556,62 +57556,62 @@ local WEARABLE_STATES <const> = {
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_001`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_002`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_003`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_004`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_005`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_006`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_007`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_008`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_009`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_CLOSECOAT_007_TINT_010`] = {
-      0x2C1BA29E,
-      0xB792C8CE,
+      `BASE_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
     },
@@ -57893,100 +57893,100 @@ local WEARABLE_STATES <const> = {
       `BASE_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_000_TINT_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -58667,262 +58667,262 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_018_TINT_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_021_TINT_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_002`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_003`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_004`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_005`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_006`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_007`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_008`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_009`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_022_TINT_010`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
@@ -59239,140 +59239,140 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_011`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_012`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_013`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_031_TINT_014`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -59583,100 +59583,100 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_201_TINT_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -59783,200 +59783,200 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_207_TINT_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_208_TINT_010`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -60293,122 +60293,122 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_307_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_308_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_309_TINT_001`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_000`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_001`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_002`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_003`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_004`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_005`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_006`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_007`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_008`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_400_TINT_009`] = {
-      0x2C1BA29E,
-      0x521490B7,
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_SKIRT_LOADOUT`,
+      `DUELWIELD_SKIRT_LOADOUT`,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `BASE_SKIRT`,
       `DUELWIELD`,
@@ -60421,8 +60421,8 @@ local WEARABLE_STATES <const> = {
       `DUELWIELD_SKIRT`,
     },
     [`CLOTHING_ITEM_F_COAT_403_VAR_000`] = {
-      0xB792C8CE,
-      0xF9764344,
+      `BASE_LOADOUT`,
+      `DUELWIELD_LOADOUT`,
       `BASE`,
       `DUELWIELD`,
     },
@@ -60992,52 +60992,52 @@ local WEARABLE_STATES <const> = {
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_000`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_001`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_002`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_003`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_004`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_005`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_006`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_007`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_008`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_EYEWEAR_400_TINT_009`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -62805,139 +62805,139 @@ local WEARABLE_STATES <const> = {
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_DARKEST_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_DARK_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_DARK_GINGER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_DARK_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_GINGER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_JET_BLACK`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_LIGHT_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_LIGHT_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_LIGHT_GINGER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_LIGHT_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_MEDIUM_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_SALT_PEPPER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_STRAWBERRY_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_012_UNCLE_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_DARKEST_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_DARK_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_DARK_GINGER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_DARK_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_GINGER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_JET_BLACK`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_LIGHT_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_LIGHT_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_LIGHT_GINGER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_LIGHT_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_MEDIUM_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_SALT_PEPPER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_STRAWBERRY_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_013_UNCLE_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_014_BLONDE`] = {
@@ -63689,71 +63689,71 @@ local WEARABLE_STATES <const> = {
       `BASE_TUCKED`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_DARKEST_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_DARK_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_DARK_GINGER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_DARK_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_GINGER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_JET_BLACK`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_LIGHT_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_LIGHT_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_LIGHT_GINGER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_LIGHT_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_MEDIUM_BROWN`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_SALT_PEPPER`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_STRAWBERRY_BLONDE`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_026_UNCLE_GREY`] = {
-      0x609AD427,
+      `BASE_TUCKED3`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_027_BLONDE`] = {
@@ -63893,71 +63893,71 @@ local WEARABLE_STATES <const> = {
       `BASE_TUCKED`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_DARKEST_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_DARK_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_DARK_GINGER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_DARK_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_GINGER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_JET_BLACK`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_LIGHT_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_LIGHT_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_LIGHT_GINGER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_LIGHT_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_MEDIUM_BROWN`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_SALT_PEPPER`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_STRAWBERRY_BLONDE`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_301_UNCLE_GREY`] = {
-      0x9030B352,
+      `BASE_TUCKED2`,
       `BASE`,
     },
     [`CLOTHING_ITEM_F_HAIR_302_BLONDE`] = {
@@ -64029,9 +64029,9 @@ local WEARABLE_STATES <const> = {
       `BASE_TUCKED`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_001`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64067,9 +64067,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_002`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64105,9 +64105,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_003`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64143,9 +64143,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_004`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64181,9 +64181,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_005`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64219,9 +64219,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_006`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64257,9 +64257,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_007`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64295,9 +64295,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_008`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64333,9 +64333,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_009`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64371,9 +64371,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_001_TINT_010`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64409,9 +64409,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_001`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64449,9 +64449,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_002`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64489,9 +64489,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_003`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64529,9 +64529,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_004`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64569,9 +64569,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_005`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64609,9 +64609,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_006`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64649,9 +64649,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_007`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64689,9 +64689,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_008`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64729,9 +64729,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_009`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64769,9 +64769,9 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_002_TINT_010`] = {
-      0x4BFFA318,
+      `HAIRSTYLE_004_TUCK`,
       0x6097B025,
-      0xB9339948,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64809,8 +64809,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_001`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64848,8 +64848,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_002`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64887,8 +64887,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_003`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64926,8 +64926,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_004`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -64965,8 +64965,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_005`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -65004,8 +65004,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_006`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -65043,8 +65043,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_007`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -65082,8 +65082,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_008`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -65121,8 +65121,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_009`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -65160,8 +65160,8 @@ local WEARABLE_STATES <const> = {
       `HAIRSTYLE_303`,
     },
     [`CLOTHING_ITEM_F_HAIR_ACCS_003_TINT_010`] = {
-      0x4BFFA318,
-      0xB9339948,
+      `HAIRSTYLE_004_TUCK`,
+      `HAIRSTYLE_016_TUCK`,
       `BASE`,
       `HAIRSTYLE_002`,
       `HAIRSTYLE_003`,
@@ -75261,7 +75261,7 @@ local WEARABLE_STATES <const> = {
       `UNDER_BANDANA`,
     },
     [`CLOTHING_ITEM_F_SEASON_EYEWEAR_001_TINT_001`] = {
-      0xEFB8B488,
+      `HAIR_020`,
       `BASE`,
       `UNDER_BANDANA`,
     },
@@ -86774,7 +86774,7 @@ local WEARABLE_STATES <const> = {
       `BASE_PONCHO`,
       `DUMMY`,
     },
-    [0xC37CCCC2] = {
+    [`CLOTHING_F_R05_L05_BOOTS_001_TINT_004`] = {
       `BASE`,
     },
   },
@@ -86783,10 +86783,10 @@ local WEARABLE_STATES <const> = {
   },  
   
   animal_mp = {
-    [0x003897CA] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_004`] = {
       `BASE`,
     },
-    [0x004BBEED] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_CURLED_003`] = {
       `BASE`,
     },
     [0x0086BEA7] = {
@@ -86803,77 +86803,77 @@ local WEARABLE_STATES <const> = {
     [0x0205E696] = {
       `BASE`,
     },
-    [0x0235DBF1] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_006`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x031FED8D] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_023`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x0354F6B7] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_009`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x0385E306] = {
       `BASE`,
     },
-    [0x04951F22] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_001`] = {
       `BASE`,
     },
-    [0x0512377B] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0x054A3CB0] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_010`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x0607E6DD] = {
-      `BASE`,
-    },
-    [0x0632F2B7] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_009`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x066C266F] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_001`] = {
       `BASE`,
     },
-    [0x073073A2] = {
-      `BASE`,
-    },
-    [0x073CA0C3] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_013`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x075510E0] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_009`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_TAIL_LONG_015`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_MANE_REGULAR_048`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_MANE_REGULAR_061`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x0791AC50] = {
       `BASE`,
     },
-    [0x0817C4AB] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_009`] = {
       `BASE`,
     },
-    [0x084D6B90] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_005`] = {
       `BASE`,
     },
     [0x0865A270] = {
       `BASE`,
     },
-    [0x0960D117] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_CURLED_004`] = {
       `BASE`,
     },
-    [0x09836E71] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0x09A640A3] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_003`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x09B5FADD] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_012`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_MANE_LONG_021`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -86881,7 +86881,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x0A7115F0] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_030`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -86889,14 +86889,14 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x0AFB492C] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_010`] = {
       `BASE`,
     },
-    [0x0AFB7C24] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_015`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x0B52F0BC] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_013`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -86906,10 +86906,10 @@ local WEARABLE_STATES <const> = {
     [0x0BD4C573] = {
       `BASE`,
     },
-    [0x0BFF9C93] = {
+    [`HORSE_EQUIPMENT_HORSE_COLLECTORSADDLEBAGUPGRADE_001_NEW_002`] = {
       `BASE`,
     },
-    [0x0C283176] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_000`] = {
       `BASE`,
     },
     [0x0C48F261] = {
@@ -86918,13 +86918,13 @@ local WEARABLE_STATES <const> = {
     [0x0CBA8E54] = {
       `BASE`,
     },
-    [0x0D88946F] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_006_NEW_007`] = {
       `BASE`,
     },
     [0x0D8DEEA1] = {
       `BASE`,
     },
-    [0x0DCF5321] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_008`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -86932,20 +86932,20 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x0F2DB7B5] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_005`] = {
       `BASE`,
     },
-    [0x0FAE487F] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_001`] = {
       `BASE`,
     },
-    [0x102E87AA] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_029`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x110144FD] = {
       `BASE`,
     },
-    [0x11C0A6DF] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_052`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -86953,14 +86953,14 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x12DBBBAF] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_000`] = {
       `BASE`,
     },
-    [0x130E341A] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_000`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x14098229] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_016`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -86968,43 +86968,43 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x15DB6032] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_006`] = {
       `BASE`,
     },
-    [0x162191A0] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_017`] = {
       `BASE`,
     },
     [0x168845BB] = {
       `BASE`,
     },
-    [0x16923E26] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_016`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x17EB79D3] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_009`] = {
       `BASE`,
     },
-    [0x18199F48] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_016`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x18A6655C] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_000`] = {
       `BASE`,
     },
     [0x18D41981] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x191DB6CF] = {
+    [`HORSE_EQUIPMENT_HORSE_COLLECTORSADDLEBAGUPGRADE_001_NEW_003`] = {
       `BASE`,
     },
-    [0x19FFCB58] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_003`] = {
       `BASE`,
     },
-    [0x1A3B721B] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_011`] = {
       `BASE`,
     },
-    [0x1A5A45B6] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_015`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87014,43 +87014,43 @@ local WEARABLE_STATES <const> = {
     [0x1B0CE7F4] = {
       `BASE`,
     },
-    [0x1B9F384C] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_031`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x1BB5EAA1] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_011`] = {
       `BASE`,
     },
     [0x1BDFED93] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x1C289C3E] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_030`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x1CE65326] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_004`] = {
       `BASE`,
     },
-    [0x1DF21752] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_007`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x1E9A18C2] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_004`] = {
       `BASE`,
     },
     [0x1ED05FAE] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x1F7A99EA] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_009`] = {
       `BASE`,
     },
-    [0x1FDC6D0F] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_011`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x1FE89D6A] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_020`] = {
       `BASE`,
     },
     [0x1FFA4C3F] = {
@@ -87066,14 +87066,14 @@ local WEARABLE_STATES <const> = {
     [0x204C1921] = {
       `BASE`,
     },
-    [0x219DE87C] = {
+    [`HORSE_EQUIPMENT_TRADERSADDLE_001_IMPROVED_NEW_SADDLE_000`] = {
       `BASE`,
     },
-    [0x21AD55A4] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_047`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x2286EE30] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_004`] = {
       `BASE`,
     },
     [0x23063239] = {
@@ -87084,7 +87084,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x241D7FBD] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_009`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87092,18 +87092,18 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x25627B98] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_016`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x25B51566] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_001`] = {
       `BASE`,
     },
     [0x25E6FAA8] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x25F94F4C] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_059`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87114,14 +87114,14 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x27D5B5D8] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_018`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x281A6D81] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_HANDLEBAR_001`] = {
       `BASE`,
     },
-    [0x2881B850] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_026`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87138,39 +87138,39 @@ local WEARABLE_STATES <const> = {
     [0x2A5AD412] = {
       `BASE`,
     },
-    [0x2B676918] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_046`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x2C1E693E] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_018`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x2D47B5FD] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_004`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x2E378E8A] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_005`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x2E753874] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_002`] = {
       `BASE`,
     },
     [0x2F62D3A4] = {
       `BASE`,
     },
-    [0x2FCAF0CB] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_012`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x30603BB5] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_008`] = {
       `BASE`,
     },
     [0x317A705D] = {
       `BASE`,
     },
-    [0x31FB5D54] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_006_NEW_009`] = {
       `BASE`,
     },
     [0x32085E61] = {
@@ -87180,13 +87180,13 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x334F83D3] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_HANDLEBAR_004`] = {
       `BASE`,
     },
-    [0x33E7B1CB] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_000`] = {
       `BASE`,
     },
-    [0x34859D86] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_003`] = {
       `BASE`,
     },
     [0x34CC8CDF] = {
@@ -87196,117 +87196,117 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x35744ED1] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_033`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x3590514D] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_019`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x3685C57A] = {
       `BASE`,
     },
-    [0x36A5FD2D] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_029`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x36C306DF] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_009`] = {
       `BASE`,
     },
     [0x371CBE0B] = {
       `BASE`,
     },
-    [0x383E86F3] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_010`] = {
       `BASE`,
     },
-    [0x388E4B32] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0x38BC5565] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_014`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x3918F467] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_032`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x397F831C] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_060`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x3A758C4B] = {
-      `BASE`,
-    },
-    [0x3A7C2C86] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_022`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x3A9E79D0] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_006`] = {
       `BASE`,
     },
-    [0x3AC55CD7] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_000`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x3AE050B5] = {
+    [`HORSE_EQUIPMENT_HORSE_COLLECTORSADDLEBAGUPGRADE_001_NEW_001`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_MANE_LONG_027`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_TAIL_LONG_003`] = {
       `BASE`,
     },
     [0x3B04C75F] = {
       `BASE`,
     },
-    [0x3B27D1DD] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_006`] = {
       `BASE`,
     },
     [0x3B472220] = {
       `BASE`,
     },
-    [0x3B8A8D0C] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_005`] = {
       `BASE`,
     },
-    [0x3BFE2A17] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_004`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x3C4AFBDD] = {
       `BASE`,
     },
-    [0x3D1F13D4] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_006`] = {
       `BASE`,
     },
-    [0x3D212D77] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_013`] = {
       `BASE`,
     },
     [0x3D2B5410] = {
       `BASE`,
     },
-    [0x3DAC0C59] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_017`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x3F1FEE4C] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_004`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x40E71A1B] = {
       `BASE`,
     },
-    [0x4124CC49] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_005`] = {
       `BASE`,
     },
-    [0x419D9470] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0x41D52CD8] = {
-      `BASE`,
-    },
-    [0x41EA9196] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_011`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x427C8606] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_005`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_MANE_REGULAR_009`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_MANE_REGULAR_034`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87323,17 +87323,17 @@ local WEARABLE_STATES <const> = {
     [0x43FC9BB6] = {
       `BASE`,
     },
-    [0x4401A15C] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_008`] = {
       `BASE`,
     },
     [0x445FEF15] = {
       `BASE`,
     },
-    [0x446A6F01] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_016`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x454BA1F7] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_005`] = {
       `BASE`,
     },
     [0x457BD7C4] = {
@@ -87344,27 +87344,27 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x475D7417] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_018`] = {
       `BASE`,
     },
-    [0x47F57737] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_024`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x483AC803] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_001`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x48D64E92] = {
       `BASE`,
     },
-    [0x49CD2991] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_004`] = {
       `BASE`,
     },
-    [0x4B51B039] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_005`] = {
       `BASE`,
     },
-    [0x4BCA27B1] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_021`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87375,34 +87375,34 @@ local WEARABLE_STATES <const> = {
     [0x4F031B50] = {
       `BASE`,
     },
-    [0x4F087BA9] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_021`] = {
       `BASE`,
     },
-    [0x4F148D45] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0x4F5268A4] = {
-      `BASE`,
-    },
-    [0x4FCC51B3] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_011`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x5062FC53] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_004`] = {
       `BASE`,
     },
-    [0x508AD44A] = {
-      `BASE`,
-    },
-    [0x50AC7CC6] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_007`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x51314715] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_007`] = {
       `BASE`,
     },
-    [0x513156DD] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_015`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_006`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_BOUNTYSADDLE_001_IMPROVED_NEW_SADDLE_000`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_005`] = {
       `BASE`,
     },
     [0x51EB3AC6] = {
@@ -87412,53 +87412,53 @@ local WEARABLE_STATES <const> = {
     [0x529D5458] = {
       `BASE`,
     },
-    [0x52DC15C8] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_005`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x5365D651] = {
       `BASE`,
     },
-    [0x53739DBF] = {
+    [`HORSE_EQUIPMENT_SADDLE_012_STOCK_NEW_SADDLE_002`] = {
       `BASE`,
     },
-    [0x53EEEBD4] = {
+    [`HORSE_EQUIPMENT_MASK_HALLOWEEN_000_TINT_001`] = {
       `BASE`,
     },
-    [0x543203ED] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_000`] = {
       `BASE`,
     },
-    [0x54402BD9] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_058`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x5445B9C0] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_014`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x54461E47] = {
       `BASE`,
     },
-    [0x5497E784] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_CURLED_001`] = {
       `BASE`,
     },
     [0x54A5B6E9] = {
       `BASE`,
     },
-    [0x54F6AAFA] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_035`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x56DA4514] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_008`] = {
       `BASE`,
     },
-    [0x574BC82D] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_008`] = {
       `BASE`,
     },
-    [0x5785A868] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_006_NEW_006`] = {
       `BASE`,
     },
-    [0x5811C97C] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_003`] = {
       `BASE`,
     },
     [0x5840D0DA] = {
@@ -87474,22 +87474,22 @@ local WEARABLE_STATES <const> = {
     [0x5BC3AC4D] = {
       `BASE`,
     },
-    [0x5CD349C3] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_024`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x5D596CCD] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_006`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x5D7FA043] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_012`] = {
       `BASE`,
     },
-    [0x5DE62AE8] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_010`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x5EB0F1DC] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_002`] = {
       `BASE`,
     },
     [0x5EB8810E] = {
@@ -87498,18 +87498,18 @@ local WEARABLE_STATES <const> = {
     [0x5EBFDFAB] = {
       `BASE`,
     },
-    [0x5EC8FD2D] = {
+    [`HORSE_EQUIPMENT_SADDLE_013_STOCK_NEW_SADDLE_005`] = {
       `BASE`,
     },
-    [0x5ED14B9F] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0x5F0395A3] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_006`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x5F4871C5] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_003`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_TAIL_SHORT_012`] = {
       `BASE`,
     },
     [0x5F61FDE6] = {
@@ -87520,29 +87520,29 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x5FE29755] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_001`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6038F7FF] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_002`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x607956E9] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_003`] = {
       `BASE`,
     },
     [0x61EAC83A] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x622583DE] = {
+    [`HORSE_EQUIPMENT_SADDLE_013_STOCK_NEW_SADDLE_001`] = {
       `BASE`,
     },
     [0x62BD2154] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x63222A34] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_034`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87552,16 +87552,16 @@ local WEARABLE_STATES <const> = {
     [0x634BE419] = {
       `BASE`,
     },
-    [0x6380DE5D] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_002`] = {
       `BASE`,
     },
     [0x63899BC6] = {
       `BASE`,
     },
-    [0x6465A66B] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_022`] = {
       `BASE`,
     },
-    [0x648A3924] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_006`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87569,17 +87569,17 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x66215D77] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_013`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x66B2E37B] = {
       `BASE`,
     },
-    [0x67590D8F] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_BUSHY_001`] = {
       `BASE`,
     },
-    [0x67C848ED] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_006_NEW_008`] = {
       `BASE`,
     },
     [0x67ECBA72] = {
@@ -87590,19 +87590,19 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6862D558] = {
+    [`HORSE_EQUIPMENT_HORSE_COLLECTORSADDLEBAGUPGRADE_001_NEW_004`] = {
       `BASE`,
     },
-    [0x695B2E3F] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_001`] = {
       `BASE`,
     },
-    [0x69756C80] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_007`] = {
       `BASE`,
     },
-    [0x69D2ECCA] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_001`] = {
       `BASE`,
     },
-    [0x6B3A6471] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_007`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87614,33 +87614,33 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6CB65CC5] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_056`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6CB9310E] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_004`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6D9412B5] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_004`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6DB6F164] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_002`] = {
       `BASE`,
     },
     [0x6DE910A2] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6E3AF3D1] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_001`] = {
       `BASE`,
     },
-    [0x6F28EE6E] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_023`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x6F4510C4] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_000`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87648,11 +87648,11 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x7098D141] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_007`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x7161F3C4] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_019`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87660,23 +87660,23 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x73957E8A] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_007`] = {
       `BASE`,
     },
-    [0x740701A3] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_001`] = {
       `BASE`,
     },
-    [0x744A78D3] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_005_NEW_005`] = {
       `BASE`,
     },
     [0x746E78FC] = {
       `BASE`,
     },
-    [0x74FE4E10] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_031`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x7522834F] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_015`] = {
       `BASE`,
     },
     [0x754C3F4B] = {
@@ -87686,34 +87686,34 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x75C4C716] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_005`] = {
       `BASE`,
     },
-    [0x76787049] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_057`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x77A4AEDC] = {
+    [`HORSE_EQUIPMENT_SADDLE_013_STOCK_NEW_SADDLE_002`] = {
       `BASE`,
     },
-    [0x7838F17E] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_032`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x78CD59E6] = {
       `BASE`,
     },
-    [0x791482E6] = {
+    [`HORSE_EQUIPMENT_COLLECTORSADDLE_001_IMPROVED_NEW_SADDLE_000`] = {
       `BASE`,
     },
-    [0x793984BF] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_040`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x7956475F] = {
       `BASE`,
     },
-    [0x7A248ABE] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_014`] = {
       `BASE`,
     },
     [0x7A255377] = {
@@ -87723,7 +87723,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x7CB2E0D9] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_028`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87734,7 +87734,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x7D902D5A] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_001`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87753,30 +87753,30 @@ local WEARABLE_STATES <const> = {
     [0x7FC85282] = {
       `BASE`,
     },
-    [0x7FF31745] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_009`] = {
       `BASE`,
     },
-    [0x8035108A] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_026`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x80BB92BC] = {
       `BASE`,
     },
-    [0x810A5CE0] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_007`] = {
       `BASE`,
     },
-    [0x817B10F6] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_008`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x81CEFBFC] = {
       `BASE`,
     },
-    [0x82DB38EE] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_014`] = {
       `BASE`,
     },
-    [0x83563E39] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_005`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87787,11 +87787,11 @@ local WEARABLE_STATES <const> = {
     [0x835DAEC2] = {
       `BASE`,
     },
-    [0x83760A4C] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_050`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x838E5EB8] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_005`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87799,45 +87799,45 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x84269E43] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_008`] = {
       `BASE`,
     },
     [0x843A3A5B] = {
       `BASE`,
     },
-    [0x846B4869] = {
+    [`HORSE_EQUIPMENT_SADDLE_013_STOCK_NEW_SADDLE_003`] = {
       `BASE`,
     },
-    [0x84ADE4E4] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_003`] = {
       `BASE`,
     },
-    [0x86457C9A] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_000`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x86568D25] = {
       `BASE`,
     },
-    [0x8679685F] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_005`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x874F0363] = {
       `BASE`,
     },
-    [0x876B27E0] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_014`] = {
       `BASE`,
     },
     [0x880FE4D2] = {
       `BASE`,
     },
-    [0x88A2AA53] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_016`] = {
       `BASE`,
     },
-    [0x894C290D] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_013`] = {
       `BASE`,
     },
-    [0x8A47959B] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_033`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87862,29 +87862,29 @@ local WEARABLE_STATES <const> = {
     [0x8F6714AA] = {
       `BASE`,
     },
-    [0x9054977C] = {
+    [`HORSE_EQUIPMENT_SADDLE_012_STOCK_NEW_SADDLE_004`] = {
       `BASE`,
     },
     [0x90C786CE] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x91887491] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_UNDERSTATED_001`] = {
       `BASE`,
     },
     [0x9209FC2C] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x92A3B567] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_025`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x92A63558] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_020`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x92B2579E] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_002`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87896,14 +87896,14 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x94F58186] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_007`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0x95ADA020] = {
       `BASE`,
     },
-    [0x95B8AED1] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_051`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87914,22 +87914,22 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x960C1B33] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_015`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x96EDC3D1] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_009`] = {
       `BASE`,
     },
-    [0x96FE6589] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0x97105EF6] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_006`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x972AC447] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_010`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_007`] = {
       `BASE`,
     },
     [0x972AD502] = {
@@ -87946,7 +87946,7 @@ local WEARABLE_STATES <const> = {
     [0x97A9A8C3] = {
       `BASE`,
     },
-    [0x97D095F4] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_010`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -87954,7 +87954,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x98C71B0F] = {
+    [`HORSE_EQUIPMENT_BOUNTYSADDLE_002_IMPROVED_NEW_SADDLE_000`] = {
       `BASE`,
     },
     [0x99884CB3] = {
@@ -87964,17 +87964,17 @@ local WEARABLE_STATES <const> = {
     [0x99EE35DA] = {
       `BASE`,
     },
-    [0x99F5A3FA] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_001`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x9ADAF492] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_BUSHY_003`] = {
       `BASE`,
     },
     [0x9B4862F5] = {
       `BASE`,
     },
-    [0x9C2977E5] = {
+    [`HORSE_EQUIPMENT_SADDLE_013_STOCK_NEW_SADDLE_004`] = {
       `BASE`,
     },
     [0x9C73677E] = {
@@ -87984,14 +87984,14 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x9CB1CFD8] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_012`] = {
       `BASE`,
     },
-    [0x9DF8175C] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_001`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0x9E163303] = {
+    [`HORSE_EQUIPMENT_SADDLE_012_STOCK_NEW_SADDLE_001`] = {
       `BASE`,
     },
     [0x9E7F8E3B] = {
@@ -88000,7 +88000,7 @@ local WEARABLE_STATES <const> = {
     [0x9E930716] = {
       `BASE`,
     },
-    [0x9F60D111] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_044`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88014,27 +88014,27 @@ local WEARABLE_STATES <const> = {
     [0xA023523A] = {
       `BASE`,
     },
-    [0xA0775A83] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_004`] = {
       `BASE`,
     },
     [0xA0DD0F3E] = {
       `BASE`,
     },
-    [0xA0F4F423] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_003`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xA193A97A] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_011`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xA2C55EEA] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_007`] = {
       `BASE`,
     },
-    [0xA3DA055A] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_014`] = {
       `BASE`,
     },
-    [0xA44ED8BD] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_028`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88044,44 +88044,44 @@ local WEARABLE_STATES <const> = {
     [0xA4D3D842] = {
       `BASE`,
     },
-    [0xA4E1B8DE] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_014`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xA4F0E056] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_011`] = {
       `BASE`,
     },
     [0xA56B702D] = {
       `BASE`,
     },
-    [0xA5A844AC] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_006_NEW_005`] = {
       `BASE`,
     },
-    [0xA62C9657] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_008`] = {
       `BASE`,
     },
-    [0xA64BFD6D] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0xA6F8603C] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_011`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xA7438C29] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_041`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_016`] = {
       `BASE`,
     },
     [0xA78E9B7F] = {
       `BASE`,
     },
-    [0xA7A4DD49] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_002`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xA8A4673A] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_006`] = {
       `BASE`,
     },
-    [0xAA3FAC1A] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_008`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88094,24 +88094,24 @@ local WEARABLE_STATES <const> = {
     [0xAB909F14] = {
       `BASE`,
     },
-    [0xABA8475F] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_002`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xABAA6716] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_005_NEW_006`] = {
       `BASE`,
     },
-    [0xAC459767] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_BUSHY_002`] = {
       `BASE`,
     },
-    [0xACA2B4B1] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_000`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xAD4A6355] = {
+    [`HORSE_EQUIPMENT_NUEVOPARAISO_STOCK_SADDLE_000`] = {
       `BASE`,
     },
-    [0xAF2A2FD8] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_UNDERSTATED_003`] = {
       `BASE`,
     },
     [0xAF96C329] = {
@@ -88121,13 +88121,13 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xB03CD750] = {
+    [`HORSE_EQUIPMENT_SADDLE_012_STOCK_NEW_SADDLE_000`] = {
       `BASE`,
     },
-    [0xB05AFA15] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_006`] = {
       `BASE`,
     },
-    [0xB13D134B] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_014`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88135,38 +88135,38 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xB244FE1E] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_003`] = {
       `BASE`,
     },
-    [0xB251191B] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_008`] = {
       `BASE`,
     },
-    [0xB288D42C] = {
-      `BASE`,
-      `UNDER_MASK`,
-    },
-    [0xB2FB934B] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_013`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xB4374DB1] = {
-      `BASE`,
-    },
-    [0xB4AB3354] = {
-      `BASE`,
-    },
-    [0xB5F379E6] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_014`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xB6007C20] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_011`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_007`] = {
+      `BASE`,
+    },
+    [`HORSE_EQUIPMENT_MANE_REGULAR_003`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xB755402E] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_027`] = {
+      `BASE`,
+      `UNDER_MASK`,
+    },
+    [`HORSE_EQUIPMENT_MUSTACHE_UNDERSTATED_002`] = {
       `BASE`,
     },
-    [0xB881489D] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_009`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88177,23 +88177,23 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xBB3BFB09] = {
+    [`HORSE_EQUIPMENT_HORSE_COLLECTORSADDLEBAGUPGRADE_001_NEW_000`] = {
       `BASE`,
     },
     [0xBC3DF1CE] = {
       `BASE`,
     },
-    [0xBCD412B1] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_011`] = {
       `BASE`,
     },
-    [0xBD16FB35] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_038`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xBD255BDC] = {
       `BASE`,
     },
-    [0xBD7B6B05] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_003`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88203,10 +88203,10 @@ local WEARABLE_STATES <const> = {
     [0xBDDDEAF4] = {
       `BASE`,
     },
-    [0xBDF78BB0] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_005_NEW_007`] = {
       `BASE`,
     },
-    [0xC0085B74] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_008`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88214,43 +88214,43 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xC0AF3489] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_016`] = {
       `BASE`,
     },
-    [0xC15371C1] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_012`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xC1A0FA18] = {
+    [`HORSE_EQUIPMENT_SADDLE_012_STOCK_NEW_SADDLE_003`] = {
       `BASE`,
     },
     [0xC207B6C9] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xC2FA4FF2] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_006`] = {
       `BASE`,
     },
-    [0xC304EB4C] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_010`] = {
       `BASE`,
     },
-    [0xC3C189AA] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_062`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xC481A076] = {
       `BASE`,
     },
-    [0xC4886BDC] = {
+    [`HORSE_EQUIPMENT_MASK_HALLOWEEN_001_TINT_001`] = {
       `BASE`,
     },
-    [0xC4C732B2] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_003`] = {
       `BASE`,
     },
-    [0xC4E32120] = {
+    [`HORSE_EQUIPMENT_SADDLE_011_STOCK_NEW_SADDLE_000`] = {
       `BASE`,
     },
-    [0xC5F59E3A] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_042`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88261,24 +88261,24 @@ local WEARABLE_STATES <const> = {
     [0xC6C18A58] = {
       `BASE`,
     },
-    [0xC74FCC45] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_012`] = {
       `BASE`,
     },
     [0xC8182ACF] = {
       `BASE`,
     },
-    [0xC8646863] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_002`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xC883BF6A] = {
       `BASE`,
     },
-    [0xC929BFA7] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_013`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xC9D16B31] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_000`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88292,35 +88292,35 @@ local WEARABLE_STATES <const> = {
     [0xCC1096B0] = {
       `BASE`,
     },
-    [0xCCA21CA3] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_055`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xCD4CFC95] = {
       `BASE`,
     },
-    [0xCDC9C8E7] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_015`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xCDFF359A] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_000`] = {
       `BASE`,
     },
-    [0xCE62B5CE] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_010`] = {
       `BASE`,
     },
     [0xCEF38CBC] = {
       `BASE`,
     },
-    [0xCF434F57] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_015`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xCF4C9FA0] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_039`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xCFBA5E50] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_BUSHY_004`] = {
       `BASE`,
     },
     [0xCFEDE17C] = {
@@ -88330,35 +88330,35 @@ local WEARABLE_STATES <const> = {
     [0xCFFBF4B5] = {
       `BASE`,
     },
-    [0xD01DB28A] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_045`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xD03EB03E] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_005_NEW_008`] = {
       `BASE`,
     },
-    [0xD114A330] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_036`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xD143E02D] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_015`] = {
       `BASE`,
     },
-    [0xD152FE09] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_009`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xD1D7988F] = {
       `BASE`,
     },
-    [0xD21B0A64] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_017`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xD22757E2] = {
       `BASE`,
     },
-    [0xD43503D5] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_002`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88366,45 +88366,45 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xD4E65BE5] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_008`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xD6E279B1] = {
+    [`HORSE_EQUIPMENT_MASK_HALLOWEEN_002_TINT_001`] = {
       `BASE`,
     },
     [0xD7ABBCB5] = {
       `BASE`,
     },
-    [0xD7D68A7B] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_000`] = {
       `BASE`,
     },
-    [0xD894BF28] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_005`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xD9288D47] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_004`] = {
       `BASE`,
     },
     [0xD9B8A432] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xD9CE8DB4] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_012`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xD9EA1916] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_014`] = {
       `BASE`,
     },
     [0xDB236FBB] = {
       `BASE`,
     },
-    [0xDC62E996] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_012`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xDC895660] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_HANDLEBAR_003`] = {
       `BASE`,
     },
     [0xDCB71C0A] = {
@@ -88415,61 +88415,61 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xDCE41557] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_008`] = {
       `BASE`,
     },
-    [0xDD9F5447] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_013`] = {
       `BASE`,
     },
-    [0xDDB48566] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_003`] = {
       `BASE`,
     },
     [0xE006B4ED] = {
       `BASE`,
     },
-    [0xE02377D6] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_003`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xE0BC27A6] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_014`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xE12C9C64] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_010`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xE1392DA2] = {
       `BASE`,
     },
-    [0xE1430217] = {
+    [`HORSE_EQUIPMENT_SADDLE_013_STOCK_NEW_SADDLE_000`] = {
       `BASE`,
     },
-    [0xE1435081] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_001`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xE166AA1B] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_025`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xE1CDA19B] = {
       `BASE`,
     },
-    [0xE27A54B5] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAGUPGRADE_005_NEW_009`] = {
       `BASE`,
     },
-    [0xE283AA65] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_019`] = {
       `BASE`,
     },
-    [0xE2CF46A5] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_037`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xE3139FF7] = {
       `BASE`,
     },
-    [0xE38F5D96] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_016`] = {
       `BASE`,
     },
     [0xE428F17A] = {
@@ -88483,7 +88483,7 @@ local WEARABLE_STATES <const> = {
     [0xE600E0BE] = {
       `BASE`,
     },
-    [0xE77A8371] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_007`] = {
       `BASE`,
     },
     [0xE8FCC18A] = {
@@ -88497,50 +88497,50 @@ local WEARABLE_STATES <const> = {
     [0xE9D46CB4] = {
       `BASE`,
     },
-    [0xE9FE04D0] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_013`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xEA46E28C] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_004`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xEAA5EEE7] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_002`] = {
       `BASE`,
     },
-    [0xEAB72F85] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_015`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xEABBBAB9] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_013`] = {
       `BASE`,
     },
-    [0xEAEAB164] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_009`] = {
       `BASE`,
     },
-    [0xEAEEF32B] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_HANDLEBAR_002`] = {
       `BASE`,
     },
-    [0xEB4D0AAA] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_001`] = {
       `BASE`,
     },
     [0xEB8AB425] = {
       `BASE`,
     },
-    [0xEBC7218B] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_002`] = {
       `BASE`,
     },
-    [0xEC1D5B99] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_053`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xED0397AC] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_010`] = {
       `BASE`,
     },
-    [0xED787168] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_015`] = {
       `BASE`,
     },
-    [0xED8D1970] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_CURLED_002`] = {
       `BASE`,
     },
     [0xEDF82EF6] = {
@@ -88549,14 +88549,14 @@ local WEARABLE_STATES <const> = {
     [0xEF0CDA78] = {
       `BASE`,
     },
-    [0xEF396307] = {
+    [`HORSE_EQUIPMENT_HORSE_COLLECTORSADDLEBAGUPGRADE_001_NEW_005`] = {
       `BASE`,
     },
-    [0xEF69C645] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_020`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xEFA67855] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_012`] = {
       `BASE`,
     },
     [0xF0D53B7A] = {
@@ -88572,25 +88572,25 @@ local WEARABLE_STATES <const> = {
     [0xF2CA0CC6] = {
       `BASE`,
     },
-    [0xF2E555D8] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_008`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xF304C014] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_011`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xF3724E32] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_022`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xF4294320] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_002`] = {
       `BASE`,
     },
-    [0xF4A3443C] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_006`] = {
       `BASE`,
     },
-    [0xF4B77BBD] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_043`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88598,26 +88598,26 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xF6B0AB06] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_013`] = {
       `BASE`,
     },
-    [0xF7203FC3] = {
+    [`HORSE_EQUIPMENT_MUSTACHE_UNDERSTATED_004`] = {
       `BASE`,
     },
     [0xF772CED6] = {
       `BASE`,
     },
-    [0xF867D611] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_016`] = {
       `BASE`,
     },
-    [0xFA6BF836] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_054`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xFB2178EC] = {
       `BASE`,
     },
-    [0xFB66AB49] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_001_NEW_004`] = {
       `BASE`,
     },
     [0xFB906D30] = {
@@ -88631,23 +88631,23 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xFC74DF3B] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_012`] = {
       `BASE`,
       `UNDER_MASK`,
     },
     [0xFD31EA31] = {
       `BASE`,
     },
-    [0xFDB0F237] = {
+    [`HORSE_EQUIPMENT_SADDLE_012_STOCK_NEW_SADDLE_005`] = {
       `BASE`,
     },
-    [0xFDC114DC] = {
+    [`HORSE_EQUIPMENT_HORSE_SADDLEBAG_002_NEW_002`] = {
       `BASE`,
     },
-    [0xFDF4250B] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_002`] = {
       `BASE`,
     },
-    [0xFE878F59] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_049`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88662,11 +88662,11 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xFF020F3A] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_010`] = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xFF17AB82] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_016`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -88674,7 +88674,7 @@ local WEARABLE_STATES <const> = {
       `BASE`,
       `UNDER_MASK`,
     },
-    [0xFFF3B76A] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_007`] = {
       `BASE`,
       `UNDER_MASK`,
     },
@@ -89767,583 +89767,583 @@ local WEARABLE_STATES <const> = {
   },
 
   animal_sp = {
-    [0x0235DBF1] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_006`] = {
       `BASE`,
     },
-    [0x0354F6B7] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_009`] = {
       `BASE`,
     },
-    [0x04951F22] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_001`] = {
       `BASE`,
     },
-    [0x0512377B] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_010`] = {
       `BASE`,
     },
-    [0x054A3CB0] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_009`] = {
       `BASE`,
     },
-    [0x0607E6DD] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_001`] = {
       `BASE`,
     },
-    [0x0632F2B7] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_013`] = {
       `BASE`,
     },
-    [0x066C266F] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_009`] = {
       `BASE`,
     },
-    [0x073073A2] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_015`] = {
       `BASE`,
     },
-    [0x084D6B90] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_005`] = {
       `BASE`,
     },
-    [0x09836E71] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_003`] = {
       `BASE`,
     },
-    [0x09A640A3] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_012`] = {
       `BASE`,
     },
-    [0x0AFB492C] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_010`] = {
       `BASE`,
     },
-    [0x0AFB7C24] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_015`] = {
       `BASE`,
     },
-    [0x0B52F0BC] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_013`] = {
       `BASE`,
     },
-    [0x0DCF5321] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_008`] = {
       `BASE`,
     },
-    [0x0FAE487F] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_001`] = {
       `BASE`,
     },
-    [0x12DBBBAF] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_000`] = {
       `BASE`,
     },
-    [0x130E341A] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_000`] = {
       `BASE`,
     },
-    [0x14098229] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_016`] = {
       `BASE`,
     },
-    [0x16923E26] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_016`] = {
       `BASE`,
     },
-    [0x17EB79D3] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_009`] = {
       `BASE`,
     },
-    [0x18199F48] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_016`] = {
       `BASE`,
     },
-    [0x1A3B721B] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_011`] = {
       `BASE`,
     },
-    [0x1A5A45B6] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_015`] = {
       `BASE`,
     },
-    [0x1BB5EAA1] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_011`] = {
       `BASE`,
     },
-    [0x1DF21752] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_007`] = {
       `BASE`,
     },
-    [0x1E9A18C2] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_004`] = {
       `BASE`,
     },
-    [0x1F7A99EA] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_009`] = {
       `BASE`,
     },
-    [0x1FDC6D0F] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_011`] = {
       `BASE`,
     },
-    [0x2286EE30] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_004`] = {
       `BASE`,
     },
-    [0x241D7FBD] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_009`] = {
       `BASE`,
     },
-    [0x25627B98] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_016`] = {
       `BASE`,
     },
-    [0x25B51566] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_001`] = {
       `BASE`,
     },
-    [0x2D47B5FD] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_004`] = {
       `BASE`,
     },
-    [0x2E378E8A] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_005`] = {
       `BASE`,
     },
-    [0x2E753874] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_002`] = {
       `BASE`,
     },
-    [0x2FCAF0CB] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_012`] = {
       `BASE`,
     },
-    [0x30603BB5] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_008`] = {
       `BASE`,
     },
-    [0x33E7B1CB] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_000`] = {
       `BASE`,
     },
-    [0x383E86F3] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_010`] = {
       `BASE`,
     },
-    [0x388E4B32] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_014`] = {
       `BASE`,
     },
-    [0x3A7C2C86] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_000`] = {
       `BASE`,
     },
-    [0x3AE050B5] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_003`] = {
       `BASE`,
     },
-    [0x3B27D1DD] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_006`] = {
       `BASE`,
     },
-    [0x3B8A8D0C] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_005`] = {
       `BASE`,
     },
-    [0x3BFE2A17] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_004`] = {
       `BASE`,
     },
-    [0x3D1F13D4] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_006`] = {
       `BASE`,
     },
-    [0x3D212D77] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_013`] = {
       `BASE`,
     },
-    [0x3F1FEE4C] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_004`] = {
       `BASE`,
     },
-    [0x4124CC49] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_005`] = {
       `BASE`,
     },
-    [0x419D9470] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_011`] = {
       `BASE`,
     },
-    [0x41D52CD8] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_005`] = {
       `BASE`,
     },
-    [0x41EA9196] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_009`] = {
       `BASE`,
     },
-    [0x446A6F01] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_016`] = {
       `BASE`,
     },
-    [0x483AC803] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_001`] = {
       `BASE`,
     },
-    [0x49CD2991] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_004`] = {
       `BASE`,
     },
-    [0x4B51B039] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_005`] = {
       `BASE`,
     },
-    [0x4F148D45] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_011`] = {
       `BASE`,
     },
-    [0x4F5268A4] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_004`] = {
       `BASE`,
     },
-    [0x4FCC51B3] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_007`] = {
       `BASE`,
     },
-    [0x5062FC53] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_007`] = {
       `BASE`,
     },
-    [0x508AD44A] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_015`] = {
       `BASE`,
     },
-    [0x50AC7CC6] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_006`] = {
       `BASE`,
     },
-    [0x52DC15C8] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_005`] = {
       `BASE`,
     },
-    [0x543203ED] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_000`] = {
       `BASE`,
     },
-    [0x5445B9C0] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_014`] = {
       `BASE`,
     },
-    [0x574BC82D] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_008`] = {
       `BASE`,
     },
-    [0x5D596CCD] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_006`] = {
       `BASE`,
     },
-    [0x5D7FA043] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_012`] = {
       `BASE`,
     },
-    [0x5DE62AE8] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_010`] = {
       `BASE`,
     },
-    [0x5ED14B9F] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_006`] = {
       `BASE`,
     },
-    [0x5F0395A3] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_003`] = {
       `BASE`,
     },
-    [0x5F4871C5] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_012`] = {
       `BASE`,
     },
-    [0x5FE29755] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_001`] = {
       `BASE`,
     },
-    [0x6038F7FF] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_002`] = {
       `BASE`,
     },
-    [0x607956E9] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_003`] = {
       `BASE`,
     },
-    [0x648A3924] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_006`] = {
       `BASE`,
     },
-    [0x66215D77] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_013`] = {
       `BASE`,
     },
-    [0x695B2E3F] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_001`] = {
       `BASE`,
     },
-    [0x69756C80] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_007`] = {
       `BASE`,
     },
-    [0x6B3A6471] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_007`] = {
       `BASE`,
     },
-    [0x6CB9310E] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_004`] = {
       `BASE`,
     },
-    [0x6D9412B5] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_004`] = {
       `BASE`,
     },
-    [0x6DB6F164] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_002`] = {
       `BASE`,
     },
-    [0x6F4510C4] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_000`] = {
       `BASE`,
     },
-    [0x7098D141] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_007`] = {
       `BASE`,
     },
-    [0x740701A3] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_001`] = {
       `BASE`,
     },
-    [0x7522834F] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_015`] = {
       `BASE`,
     },
-    [0x75C4C716] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_005`] = {
       `BASE`,
     },
-    [0x7A248ABE] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_014`] = {
       `BASE`,
     },
-    [0x7D902D5A] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_001`] = {
       `BASE`,
     },
-    [0x810A5CE0] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_007`] = {
       `BASE`,
     },
-    [0x817B10F6] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_008`] = {
       `BASE`,
     },
-    [0x82DB38EE] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_014`] = {
       `BASE`,
     },
-    [0x83563E39] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_005`] = {
       `BASE`,
     },
-    [0x838E5EB8] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_005`] = {
       `BASE`,
     },
-    [0x84269E43] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_008`] = {
       `BASE`,
     },
-    [0x84ADE4E4] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_003`] = {
       `BASE`,
     },
-    [0x86457C9A] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_000`] = {
       `BASE`,
     },
-    [0x8679685F] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_005`] = {
       `BASE`,
     },
-    [0x876B27E0] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_014`] = {
       `BASE`,
     },
-    [0x88A2AA53] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_016`] = {
       `BASE`,
     },
-    [0x894C290D] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_013`] = {
       `BASE`,
     },
-    [0x92B2579E] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_002`] = {
       `BASE`,
     },
-    [0x94F58186] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_007`] = {
       `BASE`,
     },
-    [0x960C1B33] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_015`] = {
       `BASE`,
     },
-    [0x96EDC3D1] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_009`] = {
       `BASE`,
     },
-    [0x96FE6589] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_006`] = {
       `BASE`,
     },
-    [0x97105EF6] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_010`] = {
       `BASE`,
     },
-    [0x972AC447] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_007`] = {
       `BASE`,
     },
-    [0x97D095F4] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_010`] = {
       `BASE`,
     },
-    [0x99F5A3FA] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_001`] = {
       `BASE`,
     },
-    [0x9CB1CFD8] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_012`] = {
       `BASE`,
     },
-    [0x9DF8175C] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_001`] = {
       `BASE`,
     },
-    [0xA0775A83] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_004`] = {
       `BASE`,
     },
-    [0xA0F4F423] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_003`] = {
       `BASE`,
     },
-    [0xA193A97A] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_011`] = {
       `BASE`,
     },
-    [0xA3DA055A] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_014`] = {
       `BASE`,
     },
-    [0xA4E1B8DE] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_014`] = {
       `BASE`,
     },
-    [0xA4F0E056] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_011`] = {
       `BASE`,
     },
-    [0xA62C9657] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_008`] = {
       `BASE`,
     },
-    [0xA64BFD6D] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_011`] = {
       `BASE`,
     },
-    [0xA7438C29] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_016`] = {
       `BASE`,
     },
-    [0xA7A4DD49] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_002`] = {
       `BASE`,
     },
-    [0xA8A4673A] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_006`] = {
       `BASE`,
     },
-    [0xAA3FAC1A] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_008`] = {
       `BASE`,
     },
-    [0xABA8475F] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_002`] = {
       `BASE`,
     },
-    [0xACA2B4B1] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_000`] = {
       `BASE`,
     },
-    [0xAD4A6355] = {
+    [`HORSE_EQUIPMENT_NUEVOPARAISO_STOCK_SADDLE_000`] = {
       `BASE`,
     },
-    [0xB13D134B] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_014`] = {
       `BASE`,
     },
-    [0xB244FE1E] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_003`] = {
       `BASE`,
     },
-    [0xB288D42C] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_013`] = {
       `BASE`,
     },
-    [0xB2FB934B] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_014`] = {
       `BASE`,
     },
-    [0xB4374DB1] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_011`] = {
       `BASE`,
     },
-    [0xB4AB3354] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_007`] = {
       `BASE`,
     },
-    [0xB5F379E6] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_003`] = {
       `BASE`,
     },
-    [0xB881489D] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_009`] = {
       `BASE`,
     },
-    [0xBCD412B1] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_011`] = {
       `BASE`,
     },
-    [0xBD7B6B05] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_003`] = {
       `BASE`,
     },
-    [0xC0085B74] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_008`] = {
       `BASE`,
     },
-    [0xC0AF3489] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_016`] = {
       `BASE`,
     },
-    [0xC15371C1] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_012`] = {
       `BASE`,
     },
-    [0xC2FA4FF2] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_006`] = {
       `BASE`,
     },
-    [0xC304EB4C] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_010`] = {
       `BASE`,
     },
-    [0xC4C732B2] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_003`] = {
       `BASE`,
     },
-    [0xC74FCC45] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_012`] = {
       `BASE`,
     },
-    [0xC8646863] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_002`] = {
       `BASE`,
     },
-    [0xC929BFA7] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_013`] = {
       `BASE`,
     },
-    [0xC9D16B31] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_000`] = {
       `BASE`,
     },
-    [0xCDC9C8E7] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_015`] = {
       `BASE`,
     },
-    [0xCDFF359A] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_000`] = {
       `BASE`,
     },
-    [0xCE62B5CE] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_010`] = {
       `BASE`,
     },
-    [0xCF434F57] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_015`] = {
       `BASE`,
     },
-    [0xD143E02D] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_015`] = {
       `BASE`,
     },
-    [0xD152FE09] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_009`] = {
       `BASE`,
     },
-    [0xD43503D5] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_002`] = {
       `BASE`,
     },
-    [0xD4E65BE5] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_008`] = {
       `BASE`,
     },
-    [0xD7D68A7B] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_000`] = {
       `BASE`,
     },
-    [0xD894BF28] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_005`] = {
       `BASE`,
     },
-    [0xD9288D47] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_004`] = {
       `BASE`,
     },
-    [0xD9CE8DB4] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_012`] = {
       `BASE`,
     },
-    [0xD9EA1916] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_014`] = {
       `BASE`,
     },
-    [0xDC62E996] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_012`] = {
       `BASE`,
     },
-    [0xDCE41557] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_008`] = {
       `BASE`,
     },
-    [0xDD9F5447] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_013`] = {
       `BASE`,
     },
-    [0xDDB48566] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_003`] = {
       `BASE`,
     },
-    [0xE02377D6] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_003`] = {
       `BASE`,
     },
-    [0xE0BC27A6] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_014`] = {
       `BASE`,
     },
-    [0xE12C9C64] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_010`] = {
       `BASE`,
     },
-    [0xE1435081] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_001`] = {
       `BASE`,
     },
-    [0xE38F5D96] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_016`] = {
       `BASE`,
     },
-    [0xE9FE04D0] = {
+    [`HORSE_EQUIPMENT_MANE_BRAIDED_013`] = {
       `BASE`,
     },
-    [0xEA46E28C] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_004`] = {
       `BASE`,
     },
-    [0xEAA5EEE7] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_002`] = {
       `BASE`,
     },
-    [0xEAB72F85] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_015`] = {
       `BASE`,
     },
-    [0xEABBBAB9] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_013`] = {
       `BASE`,
     },
-    [0xEAEAB164] = {
+    [`HORSE_EQUIPMENT_TAIL_SHORT_009`] = {
       `BASE`,
     },
-    [0xEBC7218B] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_002`] = {
       `BASE`,
     },
-    [0xED0397AC] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_010`] = {
       `BASE`,
     },
-    [0xED787168] = {
+    [`HORSE_EQUIPMENT_TAIL_REGULAR_015`] = {
       `BASE`,
     },
-    [0xEFA67855] = {
+    [`HORSE_EQUIPMENT_TAIL_DREADLOCKED_012`] = {
       `BASE`,
     },
-    [0xF2E555D8] = {
+    [`HORSE_EQUIPMENT_MANE_SHORT_008`] = {
       `BASE`,
     },
-    [0xF304C014] = {
+    [`HORSE_EQUIPMENT_MANE_MOHAWK_011`] = {
       `BASE`,
     },
-    [0xF4294320] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_002`] = {
       `BASE`,
     },
-    [0xF4A3443C] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_006`] = {
       `BASE`,
     },
-    [0xF6B0AB06] = {
+    [`HORSE_EQUIPMENT_TAIL_BRAIDED_013`] = {
       `BASE`,
     },
-    [0xF867D611] = {
+    [`HORSE_EQUIPMENT_TAIL_LONG_016`] = {
       `BASE`,
     },
-    [0xFC74DF3B] = {
+    [`HORSE_EQUIPMENT_MANE_LONG_012`] = {
       `BASE`,
     },
-    [0xFDF4250B] = {
+    [`HORSE_EQUIPMENT_TRAPPER_BLANKET_002`] = {
       `BASE`,
     },
-    [0xFF020F3A] = {
+    [`HORSE_EQUIPMENT_MANE_REGULAR_010`] = {
       `BASE`,
     },
-    [0xFF17AB82] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_016`] = {
       `BASE`,
     },
-    [0xFFF3B76A] = {
+    [`HORSE_EQUIPMENT_MANE_DREADLOCKED_007`] = {
       `BASE`,
     },
     [`HORSE_EQUIPMENT_BIGVALLEY_DOUBLEFORK_SADDLE_000`] = {
