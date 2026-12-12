@@ -27,18 +27,18 @@ local metaped_outfits = {
 	["a_c_alligator_03"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x376A26DC}, -- META_ANIMAL_OUTFIT_ALLIGATOR3_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x250D8223}, -- META_ANIMAL_OUTFIT_ALLIGATOR3_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_armadillo_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -62,15 +62,15 @@ local metaped_outfits = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0x5F6CBEE3},
+	    {0x5F6CBEE3}, -- meta_outfit_discoverables_dead_bear
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0x952F6981},
+	    {0x952F6981}, -- meta_outfit_animal_albino_bear
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xBEF0A800},
+	    {0xBEF0A800}, -- bear_02
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
@@ -82,7 +82,7 @@ local metaped_outfits = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xDF250DB0},
+	    {0xDF250DB0}, -- meta_outfit_camp_dead_bear
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
@@ -104,138 +104,138 @@ local metaped_outfits = {
 	["a_c_beaver_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xB7BB0CCF}, -- META_OUTFIT_ANIMAL_ALBINO_BEAVER
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x85FF21BA}, -- META_ANIMAL_OUTFIT_BEAVER_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xF70C83F7}, -- META_ANIMAL_OUTFIT_BEAVER_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_bighornram_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5DB3F7CB}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEP_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x2A2410AC}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEP_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x92ACA082}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEPROCKY
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x31BBAEA4}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEPROCKY_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x7FCBCAC7}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEPROCKY_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xF6B2E232}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEPDESERT
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x9C986F6B}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEPDESERT_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x8EC553C5}, -- META_ANIMAL_OUTFIT_BIGHORNSHEEPDESERT_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x297FA5D2}, -- META_ANIMAL_OUTFIT_BIGHORNRAM
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xF63ADEEB}, -- META_ANIMAL_OUTFIT_BIGHORNRAM_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x291644A1}, -- META_ANIMAL_OUTFIT_BIGHORNRAM_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x52D17A09}, -- META_OUTFIT_ANIMAL_ALBINO_BIGHORNRAM
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xCB23F480}, -- META_ANIMAL_OUTFIT_BIGHORNRAMROCKY
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xE993C4E4}, -- META_ANIMAL_OUTFIT_BIGHORNRAMROCKY_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xBB5E687A}, -- META_ANIMAL_OUTFIT_BIGHORNRAMROCKY_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xD74F4335}, -- META_ANIMAL_OUTFIT_BIGHORNRAMDESERT
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xAE379E0B}, -- META_ANIMAL_OUTFIT_BIGHORNRAMDESERT_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x81D64549}, -- META_ANIMAL_OUTFIT_BIGHORNRAMDESERT_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_boar_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -257,26 +257,26 @@ local metaped_outfits = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x27C641A5}, -- META_ANIMAL_OUTFIT_BUCK_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x59A22560}, -- META_ANIMAL_OUTFIT_BUCK_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x809476A5}, -- META_OUTFIT_ANIMAL_ALBINO_BUCK
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x770E54B4}, -- META_OUTFIT_ANIMAL_POISON_BUCK
 	    {0x5C9D4962}, -- META_OUTFIT_ANIMAL_SPIRIT_BUCK
 	},
@@ -297,7 +297,7 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x12EB21D8}, -- META_OUTFIT_FIELD_DRESSING_003
-	    {0x10A869AE},
+	    {0x10A869AE}, -- discoverables_white_buffalo
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
@@ -335,13 +335,13 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x12EB21D8}, -- META_OUTFIT_FIELD_DRESSING_003
-	    {0x896A8E91},
-	    {0xB3F7E3A3},
-	    {0xA5BD472E},
-	    {0x97A22AF8},
+	    {0x896A8E91}, -- meta_animal_outfit_buffalo_scavenged_000
+	    {0xB3F7E3A3}, -- meta_animal_outfit_buffalo_scavenged_001
+	    {0xA5BD472E}, -- meta_animal_outfit_buffalo_scavenged_002
+	    {0x97A22AF8}, -- meta_animal_outfit_buffalo_scavenged_003
 	},
 	["a_c_buffalo_tatanka_01"] = {
-	    {0x02D550BC},
+	    {0x02D550BC}, -- meta_outfit_animal_tatanka_buffalo
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
@@ -402,31 +402,31 @@ local metaped_outfits = {
 	["a_c_cougar_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
-	    {0x0FB8A58C},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
+	    {0x0FB8A58C}, -- meta_outfit_animal_albino_cougar
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
-	    {0x414A3624},
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
+	    {0x414A3624}, -- meta_outfit_animal_painted_cougar
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xEEE1D38F}, -- META_OUTFIT_ANIMAL_COUGAR_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xFD1B7002}, -- META_OUTFIT_ANIMAL_COUGAR_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xCDDD0ACF}, -- COUGAR_LEGENDARY
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_cow"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -492,39 +492,39 @@ local metaped_outfits = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
-	    {0x96E198AD},
+	    {0x96E198AD}, -- meta_outfit_animal_cowmilking
 	},
 	["a_c_coyote_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xE25B69BD},
-	    {0xCFE044C7},
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xE25B69BD}, -- meta_outfit_scavenge_000
+	    {0xCFE044C7}, -- meta_outfit_scavenge_001
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x16631B62}, -- COYOTE_LEGENDARY
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xACE4F43C}, -- META_OUTFIT_ANIMAL_COYOTE_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x9BD25217}, -- META_OUTFIT_ANIMAL_COYOTE_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xE25B69BD},
-	    {0xCFE044C7},
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xE25B69BD}, -- meta_outfit_scavenge_000
+	    {0xCFE044C7}, -- meta_outfit_scavenge_001
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x0D08AB17}, -- META_OUTFIT_ANIMAL_POISON_COYOTE
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0xF9F72FFD}, -- META_OUTFIT_ANIMAL_SPIRIT_COYOTE_A
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_cranewhooping_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -540,134 +540,134 @@ local metaped_outfits = {
 	["a_c_deer_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
-	    {0x815137C7},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
+	    {0x815137C7}, -- meta_outfit_animal_albino_deer
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x6FCE82B3}, -- META_OUTFIT_ANIMAL_DEER_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xED387D85}, -- META_OUTFIT_ANIMAL_DEER_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x8C6AD74E}, -- META_OUTFIT_ANIMAL_POISON_DEER
 	},
 	["a_c_dogamericanfoxhound_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xD3BF23F4},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xD3BF23F4}, -- meta_outfit_normal
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0xC211D18F},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogaustraliansheperd_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogbluetickcoonhound_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xDC567AF8},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xDC567AF8}, -- default_a_c_dogbluetickcoonhound_01
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x1077332B},
 	    {0xB9770FBE}, -- META_OUTFIT_ANIMAL_POISON_DOGBLUETICKCOONHOUND
-	    {0xF9B4DF25},
-	    {0xA5A7DDF6},
-	    {0xF9B4DF25},
-	    {0x9B851476},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xA5A7DDF6}, -- meta_outfit_animal_dograbid01
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0x9B851476}, -- meta_outfit_animal_poison
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogcatahoulacur_01"] = {
-	    {0xF9B4DF25},
-	    {0x01741E02},
-	    {0xF9B4DF25},
-	    {0x81149D45},
-	    {0xF9B4DF25},
-	    {0x91467ED0},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0x01741E02}, -- unnamed_outfit_001
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0x81149D45}, -- unnamed_outfit_002
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0x91467ED0}, -- meta_outfit_camp_friendly_dog
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogchesbayretriever_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogcollie_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_doghobo_01"] = {
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_doghound_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xBDB6627F},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xBDB6627F}, -- meta_outfit_animal_law
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0xC2F6C15A}, -- META_OUTFIT_ANIMAL_POISON_DOGHOUND
-	    {0xF9B4DF25},
-	    {0x90972122},
-	    {0xF9B4DF25},
-	    {0xC6468C80},
-	    {0xF9B4DF25},
-	    {0xB410E815},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0x90972122}, -- meta_outfit_animal_law_000
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xC6468C80}, -- meta_outfit_animal_law_001
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xB410E815}, -- meta_outfit_animal_law_002
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_doghusky_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_doglab_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x6026B909},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x2362964C}, -- META_ANIMAL_OUTFIT_DOGLABYELLOW
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x04FD85D5}, -- META_ANIMAL_OUTFIT_DOGLABCHOC
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x45D79A14}, -- META_ANIMAL_OUTFIT_DOGLABBLACK
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_doglion_01"] = {
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x91008CE7},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogpoodle_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogrufus_01"] = {
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_dogstreet_01"] = {
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_donkey_01"] = {
 	    {0x4B96E611}, -- META_HORSE_SADDLE_ONLY
-	    {0x25FCC7FD},
-	    {0xC81D2897},
+	    {0x25FCC7FD}, -- meta_donkey_harness_only
+	    {0xC81D2897}, -- meta_horse_harness_only
 	    {0xF56D6711},
-	    {0x096D094C},
+	    {0x096D094C}, -- scavenged_carcass
 	    {0x7D1D2696},
-	    {0x68D00BFF},
+	    {0x68D00BFF}, -- meta_horse_rope_bridle_only
 	},
 	["a_c_duck_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -692,7 +692,7 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x12EB21D8}, -- META_OUTFIT_FIELD_DRESSING_003
-	    {0x6447536C},
+	    {0x6447536C}, -- meta_outfit_animal_spirit_eagle
 	},
 	["a_c_egret_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -758,61 +758,61 @@ local metaped_outfits = {
 	    {0x741A13DD},
 	},
 	["a_c_fishchannelcatfish_01_lg"] = {
-	    {0x809B271F},
-	    {0x809B271F},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishchannelcatfish_01_xl"] = {
 	    {0x4F2CCECE}, -- META_OUTFIT_ANIMAL_LEGENDARY_CHANNELCATFISH
 	},
 	["a_c_fishlakesturgeon_01_lg"] = {
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0x7FB27187}, -- META_OUTFIT_ANIMAL_LEGENDARY_LAKESTURGEON
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0x58F6A415}, -- META_OUTFIT_ANIMAL_POISON_LAKESTURGEON
 	    {0x741A13DD},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishlargemouthbass_01_lg"] = {
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0x8BC2401B}, -- META_OUTFIT_ANIMAL_LEGENDARY_LARGEMOUTHBASS
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishlongnosegar_01_lg"] = {
-	    {0x809B271F},
-	    {0x809B271F},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0x9F835E38}, -- META_OUTFIT_ANIMAL_LEGENDARY_LONGNOSEGAR
-	    {0x809B271F},
-	    {0x809B271F},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishmuskie_01_lg"] = {
-	    {0x809B271F},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0xEA42FAC4}, -- META_OUTFIT_ANIMAL_LEGENDARY_MUSKIE
-	    {0x809B271F},
-	    {0x809B271F},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishnorthernpike_01_lg"] = {
-	    {0x809B271F},
-	    {0x809B271F},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0xFFB9DF3C}, -- META_OUTFIT_ANIMAL_LEGENDARY_NORTHERNPIKE
-	    {0x809B271F},
-	    {0x809B271F},
-	    {0x809B271F},
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishperch_01_ms"] = {
 	    {0x419BE4C4}, -- META_OUTFIT_ANIMAL_LEGENDARY_PERCH
 	    {0x741A13DD},
 	},
 	["a_c_fishrainbowtrout_01_lg"] = {
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0x796B847C}, -- META_OUTFIT_ANIMAL_LEGENDARY_STEELHEADTROUT
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishredfinpickerel_01_ms"] = {
 	    {0x5B02492C}, -- META_OUTFIT_ANIMAL_LEGENDARY_REDFINPICKEREL
@@ -829,47 +829,47 @@ local metaped_outfits = {
 	    {0x741A13DD},
 	},
 	["a_c_fishsalmonsockeye_01_lg"] = {
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0xBE103E8E}, -- META_OUTFIT_ANIMAL_LEGENDARY_SOCKEYESALMON
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fishsmallmouthbass_01_lg"] = {
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	    {0x565D1B48}, -- META_OUTFIT_ANIMAL_LEGENDARY_SMALLMOUTHBASS
-	    {0x809B271F},
+	    {0x809B271F}, -- meta_outfit_animal_stow
 	},
 	["a_c_fox_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x18ACF94B}, -- META_OUTFIT_ANIMAL_FOXGRAY
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x2EC01E0C}, -- META_OUTFIT_ANIMAL_FOXSILVER
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x2B39005E}, -- META_OUTFIT_ANIMAL_ALBINO_FOX
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xAD8E65C0}, -- META_OUTFIT_ANIMAL_FOX_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xDEB4C80C}, -- META_OUTFIT_ANIMAL_FOX_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xE9B4FBCE}, -- META_OUTFIT_ANIMAL_POISON_FOX
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_frogbull_01"] = {
 	    {0xB3234B4D}, -- META_OUTFIT_ANIMAL_POISON_FROGBULL
@@ -885,16 +885,16 @@ local metaped_outfits = {
 	},
 	["a_c_goat_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_c_goosecanada_01"] = {
@@ -931,25 +931,25 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_c_horse_americanpaint_overo"] = {
-	    {0x94CE3C61},
+	    {0x94CE3C61}, -- meta_horse_saddle_native_03
 	},
 	["a_c_horse_americanpaint_tobiano"] = {
-	    {0x830398CC},
+	    {0x830398CC}, -- meta_horse_saddle_native_04
 	},
 	["a_c_horse_americanstandardbred_buckskin"] = {
-	    {0x9F275113},
+	    {0x9F275113}, -- meta_horse_saddle_native_06
 	},
 	["a_c_horse_appaloosa_leopardblanket"] = {
-	    {0xAFFCF2BE},
+	    {0xAFFCF2BE}, -- meta_horse_saddle_native_05
 	},
 	["a_c_horse_arabian_white"] = {
-	    {0xA739E94C},
-	    {0xE4C27509},
-	    {0x7DB112EB},
+	    {0xA739E94C}, -- a_c_horse_arabian_heavy
+	    {0xE4C27509}, -- a_c_horse_arabian_neutral
+	    {0x7DB112EB}, -- a_c_horse_arabian_skinny
 	},
 	["a_c_horse_buell_warvets"] = {
-	    {0xD6CFE9FE},
-	    {0x7B6366F1},
+	    {0xD6CFE9FE}, -- meta_horse_leg_only
+	    {0x7B6366F1}, -- meta_horse_saddle_and_leg
 	    {0x4B96E611}, -- META_HORSE_SADDLE_ONLY
 	},
 	["a_c_horse_eagleflies"] = {
@@ -1027,10 +1027,10 @@ local metaped_outfits = {
 	    {0x4B96E611}, -- META_HORSE_SADDLE_ONLY
 	},
 	["a_c_horse_nokota_blueroan"] = {
-	    {0x69F966C8},
+	    {0x69F966C8}, -- meta_horse_saddle_native_01
 	},
 	["a_c_horse_nokota_whiteroan"] = {
-	    {0x5827C325},
+	    {0x5827C325}, -- meta_horse_saddle_native_02
 	},
 	["a_c_horse_winter02_01"] = {
 	    {0x4B96E611}, -- META_HORSE_SADDLE_ONLY
@@ -1058,7 +1058,7 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_c_lionmangy_01"] = {
-	    {0xC03C90DD},
+	    {0xC03C90DD}, -- meta_outfit_animal_lionmangy_pawremoved
 	},
 	["a_c_loon_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -1147,28 +1147,28 @@ local metaped_outfits = {
 	["a_c_panther_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xA42510AC}, -- PANTHER_LEGENDARY
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xF2EB40BD}, -- META_OUTFIT_ANIMAL_PANTHER_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x05B7E656}, -- META_OUTFIT_ANIMAL_PANTHER_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x3F1A3217}, -- META_OUTFIT_ANIMAL_PANTHERFLORIDA
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_parrot_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -1206,17 +1206,17 @@ local metaped_outfits = {
 	    {0x201F862B}, -- META_OUTFIT_ANIMAL_PIGBIGCHINA
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xAD385160}, -- META_OUTFIT_ANIMAL_PIGOLDSPOT
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_pigeon"] = {
 	    {0xE15B24E0}, -- META_OUTFIT_ANIMAL_PIGEONBANDTAIL
@@ -1240,121 +1240,121 @@ local metaped_outfits = {
 	["a_c_pronghorn_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0xE8FABF8D}, -- META_OUTFIT_ANIMAL_ALBINO_PRONGHORN
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x7727A34D}, -- META_OUTFIT_ANIMAL_PRONGHORN_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0xD4705DDD}, -- META_OUTFIT_ANIMAL_PRONGHORN_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x1739D61C}, -- META_ANIMAL_OUTFIT_PRONGHORNSONO
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0xFAC45E61}, -- META_ANIMAL_OUTFIT_PRONGHORNSONO_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x79B7DC4E}, -- META_ANIMAL_OUTFIT_PRONGHORNSONO_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x824E837B}, -- META_ANIMAL_OUTFIT_PRONGHORNBAJA
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x7144BC88}, -- META_ANIMAL_OUTFIT_PRONGHORNBAJA_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x7DB6556B}, -- META_ANIMAL_OUTFIT_PRONGHORNBAJA_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x19CDABD1}, -- META_ANIMAL_OUTFIT_PRONGHORNM
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x74472198}, -- META_ANIMAL_OUTFIT_PRONGHORNM_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x29958C36}, -- META_ANIMAL_OUTFIT_PRONGHORNM_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x432618BF}, -- META_ANIMAL_OUTFIT_PRONGHORNSONOM
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0xC0F61156}, -- META_ANIMAL_OUTFIT_PRONGHORNSONOM_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0xB654FC10}, -- META_ANIMAL_OUTFIT_PRONGHORNSONOM_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x3C44FC8A}, -- META_ANIMAL_OUTFIT_PRONGHORNBAJAM
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0xC65A425D}, -- META_ANIMAL_OUTFIT_PRONGHORNBAJAM_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x7D0FAFC9}, -- META_ANIMAL_OUTFIT_PRONGHORNBAJAM_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	},
 	["a_c_quail_01"] = {
@@ -1376,15 +1376,15 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0xB2873801}, -- META_OUTFIT_ANIMAL_POISON_RABBIT
 	    {0x741A13DD},
-	    {0xBB3F1024},
+	    {0xBB3F1024}, -- meta_outfit_animal_albino_rabbit
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_c_raccoon_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xC636E98D},
-	    {0x096D094C},
+	    {0xC636E98D}, -- carcass
+	    {0x096D094C}, -- scavenged_carcass
 	    {0x7D1D2696},
 	    {0x739A5D57}, -- META_OUTFIT_ANIMAL_RACCOON_000
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -1396,7 +1396,7 @@ local metaped_outfits = {
 	    {0x741A13DD},
 	},
 	["a_c_rat_01"] = {
-	    {0xE0D0EE92},
+	    {0xE0D0EE92}, -- mangy_rat
 	    {0xCFBEF518}, -- META_OUTFIT_ANIMAL_RAT_000
 	    {0xBDFE5197}, -- META_OUTFIT_ANIMAL_RAT_001
 	},
@@ -1443,40 +1443,40 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_c_sheep_01"] = {
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xED3B95D3},
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xED3B95D3}, -- meta_outfit_animal_sheepblack
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0x86A4A316},
+	    {0x86A4A316}, -- discoverable_dead_sheep
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	},
 	["a_c_skunk_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -1498,7 +1498,7 @@ local metaped_outfits = {
 	    {0x6DEA91C5}, -- META_ANIMAL_OUTFIT_SNAKETIMBERRATTLE
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0x26696759},
+	    {0x26696759}, -- meta_outfit_discoverable_dead_snake
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
@@ -1539,7 +1539,7 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0x9A014772},
+	    {0x9A014772}, -- meta_animal_outfit_snaketimberrattle2
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
@@ -1637,13 +1637,13 @@ local metaped_outfits = {
 	["a_c_turtlesnapping_01"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	},
 	["a_c_vulture_01"] = {
 	    {0xCC007F72}, -- META_OUTFIT_ANIMAL_VULTUREEAST
@@ -1659,139 +1659,139 @@ local metaped_outfits = {
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x40B17D64}, -- META_OUTFIT_FIELD_DRESSING_002
 	    {0x12EB21D8}, -- META_OUTFIT_FIELD_DRESSING_003
-	    {0x805BD3C3},
+	    {0x805BD3C3}, -- meta_outfit_animal_spirit_vulture
 	},
 	["a_c_wolf_medium"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
-	    {0xF98DA1FE},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
+	    {0xF98DA1FE}, -- meta_outfit_animal_legendary
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x59400AE9}, -- META_OUTFIT_ANIMAL_WOLFTIMBER
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xEB038876},
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F21C78C}, -- META_OUTFIT_ANIMAL_WOLFMEDIUM_000
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x6CED6323}, -- META_OUTFIT_ANIMAL_WOLFMEDIUM_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_c_wolf_small"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xDCF158A5}, -- META_OUTFIT_ANIMAL_WOLFSMALL_000
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0xEEB2FC28}, -- META_OUTFIT_ANIMAL_WOLFSMALL_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_c_wolf"] = {
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x36F505E6}, -- META_OUTFIT_ANIMAL_LEGENDARY_WOLF
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xEB038876},
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0xC2066266}, -- META_OUTFIT_ANIMAL_WOLFLARGE_000
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	    {0x92758345}, -- META_OUTFIT_ANIMAL_WOLFLARGE_001
-	    {0xF9B4DF25},
-	    {0xE364A979},
+	    {0xF9B4DF25}, -- meta_outfit_bound
+	    {0xE364A979}, -- meta_outfit_bound_carcass
 	    {0x5F46BA8E}, -- META_OUTFIT_FIELD_DRESSING_000
 	    {0x2EF3D9E9}, -- META_OUTFIT_FIELD_DRESSING_001
 	},
 	["a_f_m_rhdtownfolk_01"] = {
-	    {0x05AB316C},
-	    {0xF86696E3},
-	    {0x852B432A},
+	    {0x05AB316C}, -- loansharking_undertaker_old_woman_01
+	    {0xF86696E3}, -- loansharking_undertaker_old_woman_02
+	    {0x852B432A}, -- loansharking_undertaker_young_woman_01
 	},
 	["a_f_m_unicorpse_01"] = {
-	    {0x9753E344},
-	    {0x8D25CEE8},
+	    {0x9753E344}, -- bh_skinnersearch_corpse_01
+	    {0x8D25CEE8}, -- bh_skinnersearch_corpse_02
 	    {0x52057ACE},
-	    {0xA5B873C6},
-	    {0x96F1D639},
-	    {0x49713B2D},
-	    {0xC674610F},
-	    {0x78D608FB},
-	    {0x334C8230},
-	    {0xA5658CD7},
-	    {0xF5170B54},
-	    {0xF907637F},
-	    {0x7D0E0A44},
+	    {0xA5B873C6}, -- meta_outfit_dead_caucasian_001
+	    {0x96F1D639}, -- meta_outfit_dead_caucasian_002
+	    {0x49713B2D}, -- meta_outfit_dead_caucasian_003
+	    {0xC674610F}, -- meta_outfit_dead_loansharking_undertaker
+	    {0x78D608FB}, -- meta_outfit_discoverable_barrel_lady_01
+	    {0x334C8230}, -- meta_outfit_discoverable_catherine
+	    {0xA5658CD7}, -- meta_outfit_discoverable_chelonians_01
+	    {0xF5170B54}, -- meta_outfit_discoverable_civil_war_bride
+	    {0xF907637F}, -- meta_outfit_discoverable_donkey_lady
+	    {0x7D0E0A44}, -- meta_outfit_discoverable_waterdiviner_01
 	    {0xEAB6BC9D},
 	    {0xF697545E},
 	    {0xB4192C38},
-	    {0xAA41BF51},
-	    {0x3B01F577},
-	    {0xDE47A5DA},
-	    {0x42542645},
-	    {0x6C1D79D7},
+	    {0xAA41BF51}, -- meta_outfit_shack_frozen_explorer_01
+	    {0x3B01F577}, -- meta_outfit_shack_happy_family_grandmother
+	    {0xDE47A5DA}, -- meta_outfit_shack_happy_family_mother
+	    {0x42542645}, -- meta_outfit_shack_love_triangle_01
+	    {0x6C1D79D7}, -- meta_outfit_shack_love_triangle_02
 	    {0x8FD722BC},
 	    {0x98E725CC},
 	    {0x6A9FC93A},
-	    {0xBA53E562},
-	    {0xF017D0ED},
-	    {0xDAF99D2E},
-	    {0xE9243983},
+	    {0xBA53E562}, -- rcsp_dutch3_oldcorpse_01
+	    {0xF017D0ED}, -- rcsp_dutch3_oldcorpse_02
+	    {0xDAF99D2E}, -- rcsp_dutch3_skeleton_01
+	    {0xE9243983}, -- rcsp_dutch3_skeleton_02
 	    {0x9DAAF6C4},
 	    {0x77DBAB26},
 	    {0xCA09CF81},
@@ -1808,17 +1808,17 @@ local metaped_outfits = {
 	    {0x7DE93711},
 	    {0x702F1B9D},
 	    {0xA6C908D0},
-	    {0xF8D4E075},
-	    {0x5AFD24C4},
-	    {0x48C2804F},
+	    {0xF8D4E075}, -- re_outlawlooter_corpse_01
+	    {0x5AFD24C4}, -- re_outlawlooter_corpse_02
+	    {0x48C2804F}, -- re_outlawlooter_corpse_03
 	    {0x926AA442},
 	},
 	["a_f_m_vhttownfolk_01"] = {
 	    {0x3EFBB06D},
 	    {0xDEE0D3C1},
-	    {0xFDEF147A},
-	    {0xB25FF44A},
-	    {0xC0859099},
+	    {0xFDEF147A}, -- re_murdersuicide_wife_01
+	    {0xB25FF44A}, -- re_prisonwagon_01
+	    {0xC0859099}, -- re_prisonwagon_02
 	},
 	["a_f_m_waptownfolk_01"] = {
 	    {0x9F4EE988},
@@ -1848,145 +1848,145 @@ local metaped_outfits = {
 	    {0x12DCBFA6}, -- META_OUTFIT_BLACKWATER_VAR_01
 	    {0xD892CB13}, -- META_OUTFIT_BLACKWATER_VAR_02
 	    {0xE640E66F}, -- META_OUTFIT_BLACKWATER_VAR_03
-	    {0xBC10120E},
-	    {0xCBD2B193},
-	    {0x1A054DE7},
-	    {0x27BEE95A},
-	    {0x004B1A73},
-	    {0x0F0137DF},
-	    {0x1C80D1B6},
-	    {0x2E527559},
-	    {0x001C18ED},
-	    {0xA09B39A1},
-	    {0x59E82C3C},
-	    {0x446A0140},
-	    {0x740DE087},
-	    {0x6657451A},
-	    {0x17F1A850},
-	    {0x09B80BDD},
-	    {0x3D8E7389},
-	    {0x2F4BD704},
-	    {0x34A8DE46},
-	    {0x42FA7AE9},
-	    {0xCA2C094E},
+	    {0xBC10120E}, -- meta_outfit_blackwater_var_04
+	    {0xCBD2B193}, -- meta_outfit_blackwater_var_05
+	    {0x1A054DE7}, -- meta_outfit_blackwater_var_06
+	    {0x27BEE95A}, -- meta_outfit_blackwater_var_07
+	    {0x004B1A73}, -- meta_outfit_blackwater_var_08
+	    {0x0F0137DF}, -- meta_outfit_blackwater_var_09
+	    {0x1C80D1B6}, -- meta_outfit_blackwater_var_10
+	    {0x2E527559}, -- meta_outfit_blackwater_var_11
+	    {0x001C18ED}, -- meta_outfit_blackwater_var_12
+	    {0xA09B39A1}, -- meta_outfit_flatneck_var_01
+	    {0x59E82C3C}, -- meta_outfit_flatneck_var_02
+	    {0x446A0140}, -- meta_outfit_flatneck_var_03
+	    {0x740DE087}, -- meta_outfit_flatneck_var_04
+	    {0x6657451A}, -- meta_outfit_flatneck_var_05
+	    {0x17F1A850}, -- meta_outfit_flatneck_var_06
+	    {0x09B80BDD}, -- meta_outfit_flatneck_var_07
+	    {0x3D8E7389}, -- meta_outfit_flatneck_var_08
+	    {0x2F4BD704}, -- meta_outfit_flatneck_var_09
+	    {0x34A8DE46}, -- meta_outfit_flatneck_var_10
+	    {0x42FA7AE9}, -- meta_outfit_flatneck_var_11
+	    {0xCA2C094E}, -- meta_outfit_flatneck_var_12
 	    {0xA996266C}, -- META_OUTFIT_RHODES_VAR_01
 	    {0x655A9DF2}, -- META_OUTFIT_RHODES_VAR_02
 	    {0x8704E146}, -- META_OUTFIT_RHODES_VAR_03
-	    {0x40DDD4F9},
-	    {0x74333BA3},
-	    {0x2E052F48},
-	    {0x4FC572C8},
-	    {0xECD7AD2A},
-	    {0xB67E4078},
-	    {0x3EA8D1A7},
-	    {0xF053B4F2},
-	    {0xD4B27DB0},
+	    {0x40DDD4F9}, -- meta_outfit_rhodes_var_04
+	    {0x74333BA3}, -- meta_outfit_rhodes_var_05
+	    {0x2E052F48}, -- meta_outfit_rhodes_var_06
+	    {0x4FC572C8}, -- meta_outfit_rhodes_var_07
+	    {0xECD7AD2A}, -- meta_outfit_rhodes_var_08
+	    {0xB67E4078}, -- meta_outfit_rhodes_var_09
+	    {0x3EA8D1A7}, -- meta_outfit_rhodes_var_10
+	    {0xF053B4F2}, -- meta_outfit_rhodes_var_11
+	    {0xD4B27DB0}, -- meta_outfit_rhodes_var_12
 	    {0x040F8AAE}, -- META_OUTFIT_SAINTDENIS_VAR_01
 	    {0x365E6F4B}, -- META_OUTFIT_SAINTDENIS_VAR_02
 	    {0x2582CD94}, -- META_OUTFIT_SAINTDENIS_VAR_03
-	    {0x51B92600},
-	    {0x4B551938},
-	    {0x7D87FD9D},
-	    {0x689AD3C3},
-	    {0x9914B4B6},
-	    {0x8A1416B5},
-	    {0xCF16221C},
-	    {0xFD5F7EAE},
-	    {0xEB98DB21},
+	    {0x51B92600}, -- meta_outfit_saintdenis_var_04
+	    {0x4B551938}, -- meta_outfit_saintdenis_var_05
+	    {0x7D87FD9D}, -- meta_outfit_saintdenis_var_06
+	    {0x689AD3C3}, -- meta_outfit_saintdenis_var_07
+	    {0x9914B4B6}, -- meta_outfit_saintdenis_var_08
+	    {0x8A1416B5}, -- meta_outfit_saintdenis_var_09
+	    {0xCF16221C}, -- meta_outfit_saintdenis_var_10
+	    {0xFD5F7EAE}, -- meta_outfit_saintdenis_var_11
+	    {0xEB98DB21}, -- meta_outfit_saintdenis_var_12
 	    {0x7D1B41B3}, -- META_OUTFIT_TUMBLEWEED_VAR_01
 	    {0x6DA3A2C4}, -- META_OUTFIT_TUMBLEWEED_VAR_02
 	    {0x288E189A}, -- META_OUTFIT_TUMBLEWEED_VAR_03
-	    {0x8F2EE5DA},
-	    {0x4603D385},
-	    {0x3A5ABC33},
-	    {0xF1A4AAC8},
-	    {0x579B76B4},
-	    {0x12EFED5E},
-	    {0x734FACBC},
-	    {0x1D0A0032},
-	    {0x92B4EB86},
+	    {0x8F2EE5DA}, -- meta_outfit_tumbleweed_var_04
+	    {0x4603D385}, -- meta_outfit_tumbleweed_var_05
+	    {0x3A5ABC33}, -- meta_outfit_tumbleweed_var_06
+	    {0xF1A4AAC8}, -- meta_outfit_tumbleweed_var_07
+	    {0x579B76B4}, -- meta_outfit_tumbleweed_var_08
+	    {0x12EFED5E}, -- meta_outfit_tumbleweed_var_09
+	    {0x734FACBC}, -- meta_outfit_tumbleweed_var_10
+	    {0x1D0A0032}, -- meta_outfit_tumbleweed_var_11
+	    {0x92B4EB86}, -- meta_outfit_tumbleweed_var_12
 	    {0xE60A141C}, -- META_OUTFIT_VALENTINE_VAR_01
 	    {0xF85438B0}, -- META_OUTFIT_VALENTINE_VAR_02
 	    {0x0D7C6300}, -- META_OUTFIT_VALENTINE_VAR_03
-	    {0xE3820F24},
-	    {0xF46230E4},
-	    {0x06B8D591},
-	    {0x187FF91F},
-	    {0xAD5022BD},
-	    {0xBF30C67E},
-	    {0x7C8DCFA9},
-	    {0x6AC72C1C},
-	    {0x55020092},
+	    {0xE3820F24}, -- meta_outfit_valentine_var_04
+	    {0xF46230E4}, -- meta_outfit_valentine_var_05
+	    {0x06B8D591}, -- meta_outfit_valentine_var_06
+	    {0x187FF91F}, -- meta_outfit_valentine_var_07
+	    {0xAD5022BD}, -- meta_outfit_valentine_var_08
+	    {0xBF30C67E}, -- meta_outfit_valentine_var_09
+	    {0x7C8DCFA9}, -- meta_outfit_valentine_var_10
+	    {0x6AC72C1C}, -- meta_outfit_valentine_var_11
+	    {0x55020092}, -- meta_outfit_valentine_var_12
 	    {0x4733C1B1}, -- META_OUTFIT_VANHORN_VAR_01
 	    {0x7CCD2CE3}, -- META_OUTFIT_VANHORN_VAR_02
 	    {0xA1B476B1}, -- META_OUTFIT_VANHORN_VAR_03
-	    {0x8F7AD23E},
-	    {0xC6573FFA},
-	    {0xB3EE9B29},
-	    {0xE1D0F6ED},
-	    {0xCF635212},
-	    {0x063DBFC6},
-	    {0xA2E1F824},
-	    {0x93F75A4F},
-	    {0xAAB487CD},
+	    {0x8F7AD23E}, -- meta_outfit_vanhorn_var_04
+	    {0xC6573FFA}, -- meta_outfit_vanhorn_var_05
+	    {0xB3EE9B29}, -- meta_outfit_vanhorn_var_06
+	    {0xE1D0F6ED}, -- meta_outfit_vanhorn_var_07
+	    {0xCF635212}, -- meta_outfit_vanhorn_var_08
+	    {0x063DBFC6}, -- meta_outfit_vanhorn_var_09
+	    {0xA2E1F824}, -- meta_outfit_vanhorn_var_10
+	    {0x93F75A4F}, -- meta_outfit_vanhorn_var_11
+	    {0xAAB487CD}, -- meta_outfit_vanhorn_var_12
 	},
 	["a_m_m_chelonian_01"] = {
-	    {0xA5658CD7},
-	    {0xD72AF061},
-	    {0xC9BF558A},
-	    {0xFB81B90E},
+	    {0xA5658CD7}, -- meta_outfit_discoverable_chelonians_01
+	    {0xD72AF061}, -- meta_outfit_discoverable_chelonians_02
+	    {0xC9BF558A}, -- meta_outfit_discoverable_chelonians_03
+	    {0xFB81B90E}, -- meta_outfit_discoverable_chelonians_04
 	},
 	["a_m_m_dominoesplayers_01"] = {
 	    {0x12DCBFA6}, -- META_OUTFIT_BLACKWATER_VAR_01
 	    {0xD892CB13}, -- META_OUTFIT_BLACKWATER_VAR_02
 	    {0xE640E66F}, -- META_OUTFIT_BLACKWATER_VAR_03
-	    {0xBC10120E},
-	    {0xCBD2B193},
-	    {0x1A054DE7},
+	    {0xBC10120E}, -- meta_outfit_blackwater_var_04
+	    {0xCBD2B193}, -- meta_outfit_blackwater_var_05
+	    {0x1A054DE7}, -- meta_outfit_blackwater_var_06
 	    {0xC1D3AA83}, -- META_OUTFIT_EMERALDRANCH_VAR_01
 	    {0xCD0540E6}, -- META_OUTFIT_EMERALDRANCH_VAR_02
 	    {0x4ECAC46F}, -- META_OUTFIT_EMERALDRANCH_VAR_03
-	    {0x615BE991},
-	    {0xF3148D04},
-	    {0x15FAD2D0},
+	    {0x615BE991}, -- meta_outfit_emeraldranch_var_04
+	    {0xF3148D04}, -- meta_outfit_emeraldranch_var_05
+	    {0x15FAD2D0}, -- meta_outfit_emeraldranch_var_06
 	    {0x040F8AAE}, -- META_OUTFIT_SAINTDENIS_VAR_01
 	    {0x365E6F4B}, -- META_OUTFIT_SAINTDENIS_VAR_02
 	    {0x2582CD94}, -- META_OUTFIT_SAINTDENIS_VAR_03
-	    {0x51B92600},
-	    {0x4B551938},
-	    {0x7D87FD9D},
+	    {0x51B92600}, -- meta_outfit_saintdenis_var_04
+	    {0x4B551938}, -- meta_outfit_saintdenis_var_05
+	    {0x7D87FD9D}, -- meta_outfit_saintdenis_var_06
 	},
 	["a_m_m_fivefingerfilletplayers_01"] = {
 	    {0x686E38E8}, -- META_OUTFIT_STRAWBERRY_VAR_01
 	    {0x7808D81D}, -- META_OUTFIT_STRAWBERRY_VAR_02
 	    {0x8BC37F92}, -- META_OUTFIT_STRAWBERRY_VAR_03
-	    {0x1D93A330},
+	    {0x1D93A330}, -- meta_outfit_strawberry_var_04
 	    {0xE60A141C}, -- META_OUTFIT_VALENTINE_VAR_01
 	    {0xF85438B0}, -- META_OUTFIT_VALENTINE_VAR_02
 	    {0x0D7C6300}, -- META_OUTFIT_VALENTINE_VAR_03
-	    {0xE3820F24},
+	    {0xE3820F24}, -- meta_outfit_valentine_var_04
 	    {0x4733C1B1}, -- META_OUTFIT_VANHORN_VAR_01
 	    {0x7CCD2CE3}, -- META_OUTFIT_VANHORN_VAR_02
 	    {0xA1B476B1}, -- META_OUTFIT_VANHORN_VAR_03
-	    {0x8F7AD23E},
+	    {0x8F7AD23E}, -- meta_outfit_vanhorn_var_04
 	},
 	["a_m_m_guatownfolk_01"] = {
-	    {0x57A954B6},
-	    {0x66E3F32B},
+	    {0x57A954B6}, -- msp_guarma2_chaincaptive_01
+	    {0x66E3F32B}, -- msp_guarma2_chaincaptive_02
 	},
 	["a_m_m_jamesonguard_01"] = {
-	    {0x347B30C7},
-	    {0xD02E26DF},
-	    {0x12A803F5},
-	    {0x244FA758},
-	    {0x1D1598E4},
-	    {0x0EABFC11},
+	    {0x347B30C7}, -- msp_trainrobbery2_coach_driver
+	    {0xD02E26DF}, -- msp_trainrobbery2_coach_shotgun
+	    {0x12A803F5}, -- msp_trainrobbery2_coachguard_01
+	    {0x244FA758}, -- msp_trainrobbery2_coachguard_02
+	    {0x1D1598E4}, -- msp_trainrobbery2_coachguard_03
+	    {0x0EABFC11}, -- msp_trainrobbery2_coachguard_04
 	},
 	["a_m_m_skpprisonline_01"] = {
 	    {0x2D4F2E13},
-	    {0x450F30B3},
-	    {0xDF51E52E},
-	    {0xD01446B3},
+	    {0x450F30B3}, -- re_chaingang_prisoner_01
+	    {0xDF51E52E}, -- re_chaingang_prisoner_02
+	    {0xD01446B3}, -- re_chaingang_prisoner_03
 	},
 	["a_m_m_smhthug_01"] = {
 	    {0xABAD493A},
@@ -1995,86 +1995,86 @@ local metaped_outfits = {
 	    {0xF4C25B63},
 	},
 	["a_m_m_strtownfolk_01"] = {
-	    {0xBD4ECC5E},
-	    {0xCBB16923},
-	    {0x2FDE317F},
-	    {0x3E9B4EF9},
-	    {0x14F87BB4},
+	    {0xBD4ECC5E}, -- str_fisherman_01
+	    {0xCBB16923}, -- str_fisherman_02
+	    {0x2FDE317F}, -- str_fisherman_03
+	    {0x3E9B4EF9}, -- str_fisherman_04
+	    {0x14F87BB4}, -- str_fisherman_05
 	},
 	["a_m_m_unicorpse_01"] = {
-	    {0x8D25CEE8},
-	    {0x3AC6AA2B},
-	    {0x497AC78F},
+	    {0x8D25CEE8}, -- bh_skinnersearch_corpse_02
+	    {0x3AC6AA2B}, -- bh_skinnersearch_corpse_03
+	    {0x497AC78F}, -- bh_skinnersearch_corpse_04
 	    {0x4258D4BC},
 	    {0x875BEA79},
 	    {0x717BD5AE},
-	    {0x70DB2D32},
-	    {0xA48758A2},
-	    {0x24ABD8ED},
-	    {0x16613C58},
-	    {0x00D01136},
-	    {0xF3A076D3},
+	    {0x70DB2D32}, -- meta_outfit_apfdeadman_01
+	    {0xA48758A2}, -- meta_outfit_bh_skinner_search_01
+	    {0x24ABD8ED}, -- meta_outfit_bh_skinner_search_02
+	    {0x16613C58}, -- meta_outfit_bh_skinner_search_03
+	    {0x00D01136}, -- meta_outfit_bh_skinner_search_04
+	    {0xF3A076D3}, -- meta_outfit_bh_skinner_search_05
 	    {0x52057ACE},
 	    {0xCF4CE660},
-	    {0xA5B873C6},
-	    {0x96F1D639},
-	    {0x49713B2D},
-	    {0xFBE93352},
-	    {0xF22E1FDC},
-	    {0xD705697B},
-	    {0xFD20EAE6},
-	    {0x1B807345},
-	    {0x393593A7},
-	    {0x691D46A6},
-	    {0xA5658CD7},
-	    {0xD72AF061},
-	    {0xC9BF558A},
-	    {0xFB81B90E},
-	    {0xB0100A26},
-	    {0x970A6FC6},
-	    {0x7F086187},
-	    {0x4C263082},
-	    {0x3B930F5C},
-	    {0x1B8BCAF4},
-	    {0x6C5AA43C},
-	    {0xA91380CE},
-	    {0xB37E95A4},
-	    {0xE858FF90},
-	    {0xD6505B7F},
-	    {0xC40636EB},
-	    {0xB1909200},
-	    {0x69B652D8},
-	    {0x789ACF72},
-	    {0x389751BB},
-	    {0x6FFC1230},
-	    {0x2ACC5E3E},
-	    {0xE09949D5},
-	    {0x4EAB0D09},
-	    {0x5CE8A984},
-	    {0x740ED7D0},
-	    {0x8155725D},
-	    {0xD23FD663},
+	    {0xA5B873C6}, -- meta_outfit_dead_caucasian_001
+	    {0x96F1D639}, -- meta_outfit_dead_caucasian_002
+	    {0x49713B2D}, -- meta_outfit_dead_caucasian_003
+	    {0xFBE93352}, -- meta_outfit_dead_crawley_warning_001
+	    {0xF22E1FDC}, -- meta_outfit_dead_crawley_warning_002
+	    {0xD705697B}, -- meta_outfit_dead_crawley_warning_003
+	    {0xFD20EAE6}, -- meta_outfit_dead_hanged_fussar2
+	    {0x1B807345}, -- meta_outfit_dead_prisoner_fussar1
+	    {0x393593A7}, -- meta_outfit_dead_wilderness_hanged
+	    {0x691D46A6}, -- meta_outfit_discoverable_barrel_rider_01
+	    {0xA5658CD7}, -- meta_outfit_discoverable_chelonians_01
+	    {0xD72AF061}, -- meta_outfit_discoverable_chelonians_02
+	    {0xC9BF558A}, -- meta_outfit_discoverable_chelonians_03
+	    {0xFB81B90E}, -- meta_outfit_discoverable_chelonians_04
+	    {0xB0100A26}, -- meta_outfit_discoverable_chinese_traveller
+	    {0x970A6FC6}, -- meta_outfit_discoverable_civil_war_soldier
+	    {0x7F086187}, -- meta_outfit_discoverable_cougar_man
+	    {0x4C263082}, -- meta_outfit_discoverable_criminal_01
+	    {0x3B930F5C}, -- meta_outfit_discoverable_criminal_02
+	    {0x1B8BCAF4}, -- meta_outfit_discoverable_dead_bear_victim
+	    {0x6C5AA43C}, -- meta_outfit_discoverable_defaced_grave
+	    {0xA91380CE}, -- meta_outfit_discoverable_dismembered_01
+	    {0xB37E95A4}, -- meta_outfit_discoverable_dismembered_02
+	    {0xE858FF90}, -- meta_outfit_discoverable_dismembered_03
+	    {0xD6505B7F}, -- meta_outfit_discoverable_dismembered_04
+	    {0xC40636EB}, -- meta_outfit_discoverable_dismembered_05
+	    {0xB1909200}, -- meta_outfit_discoverable_dismembered_06
+	    {0x69B652D8}, -- meta_outfit_discoverable_flattened_cabin_01
+	    {0x789ACF72}, -- meta_outfit_discoverable_frozen_neanderthal
+	    {0x389751BB}, -- meta_outfit_discoverable_frozen_settler
+	    {0x6FFC1230}, -- meta_outfit_discoverable_jesuit_missionary
+	    {0x2ACC5E3E}, -- meta_outfit_discoverable_lightning_alley_01
+	    {0xE09949D5}, -- meta_outfit_discoverable_lightning_alley_02
+	    {0x4EAB0D09}, -- meta_outfit_discoverable_meteor_house_01
+	    {0x5CE8A984}, -- meta_outfit_discoverable_meteor_house_02
+	    {0x740ED7D0}, -- meta_outfit_discoverable_meteor_house_03
+	    {0x8155725D}, -- meta_outfit_discoverable_meteor_house_04
+	    {0xD23FD663}, -- meta_outfit_discoverable_miner
 	    {0xBD870D81},
-	    {0xFC970BDE},
-	    {0xE4C20D60},
-	    {0x5C169AB0},
-	    {0x61BAA5F8},
-	    {0x2F6CC15D},
-	    {0x41A765D2},
-	    {0x0F618147},
-	    {0x24B8ABF5},
-	    {0xF281C780},
-	    {0xDD499D10},
-	    {0xE70FB09C},
-	    {0xC9B2F70F},
-	    {0x77941515},
-	    {0xCE48714A},
-	    {0x7D0E0A44},
-	    {0x281D6060},
-	    {0x52138039},
-	    {0x383FD8C6},
-	    {0x8331EEA9},
-	    {0x22E9B2CB},
+	    {0xFC970BDE}, -- meta_outfit_discoverable_overturned_hearse
+	    {0xE4C20D60}, -- meta_outfit_discoverable_pirate_skeleton
+	    {0x5C169AB0}, -- meta_outfit_discoverable_pit_corpse_001
+	    {0x61BAA5F8}, -- meta_outfit_discoverable_pit_corpse_002
+	    {0x2F6CC15D}, -- meta_outfit_discoverable_pit_corpse_003
+	    {0x41A765D2}, -- meta_outfit_discoverable_pit_corpse_004
+	    {0x0F618147}, -- meta_outfit_discoverable_pit_corpse_005
+	    {0x24B8ABF5}, -- meta_outfit_discoverable_pit_corpse_006
+	    {0xF281C780}, -- meta_outfit_discoverable_pit_corpse_007
+	    {0xDD499D10}, -- meta_outfit_discoverable_pit_corpse_008
+	    {0xE70FB09C}, -- meta_outfit_discoverable_pit_corpse_009
+	    {0xC9B2F70F}, -- meta_outfit_discoverable_pit_corpse_010
+	    {0x77941515}, -- meta_outfit_discoverable_sheep_lover
+	    {0xCE48714A}, -- meta_outfit_discoverable_slave
+	    {0x7D0E0A44}, -- meta_outfit_discoverable_waterdiviner_01
+	    {0x281D6060}, -- meta_outfit_discoverable_waterdiviner_02
+	    {0x52138039}, -- meta_outfit_discoverable_waterdiviner_leader
+	    {0x383FD8C6}, -- meta_outfit_drowned_corpse_01
+	    {0x8331EEA9}, -- meta_outfit_drowned_corpse_02
+	    {0x22E9B2CB}, -- meta_outfit_gang1_corpse_01
 	    {0x07CB4E5D},
 	    {0x2A7193A9},
 	    {0xE52E0923},
@@ -2082,74 +2082,74 @@ local metaped_outfits = {
 	    {0xEAB6BC9D},
 	    {0xF697545E},
 	    {0x27B47C15},
-	    {0xF507B6BC},
-	    {0xB0F68362},
-	    {0x9FAFE0D5},
-	    {0xD4824A79},
-	    {0xC64EAE12},
-	    {0x79DE0C64},
-	    {0x2E35FBBB},
-	    {0x3FEF9F2E},
-	    {0x56384BBF},
+	    {0xF507B6BC}, -- meta_outfit_hunttorsogore_01
+	    {0xB0F68362}, -- meta_outfit_marston8_corpse_01
+	    {0x9FAFE0D5}, -- meta_outfit_marston8_corpse_02
+	    {0xD4824A79}, -- meta_outfit_marston8_corpse_03
+	    {0xC64EAE12}, -- meta_outfit_marston8_corpse_04
+	    {0x79DE0C64}, -- meta_outfit_pagan_ritual_01
+	    {0x2E35FBBB}, -- meta_outfit_re_deadbodies_01
+	    {0x3FEF9F2E}, -- meta_outfit_re_deadbodies_02
+	    {0x56384BBF}, -- meta_outfit_re_deadbodies_03
 	    {0x09178F63},
 	    {0x33D9E4E7},
 	    {0xB4F7671C},
 	    {0xA331C391},
 	    {0x36F3A4CC},
-	    {0x44EFE601},
-	    {0xC809EC3B},
-	    {0x83705FD6},
-	    {0x71BEBC73},
-	    {0x0F28F6DD},
-	    {0xFCDA5240},
-	    {0xB8A1CA38},
-	    {0xAAEC2ECD},
-	    {0xAA41BF51},
-	    {0x4265BF36},
-	    {0x30A81BBB},
-	    {0x7AB5F078},
-	    {0x2F5600B7},
-	    {0x4AF44DB3},
-	    {0x42542645},
-	    {0x21F191A7},
-	    {0xD1D01AC2},
-	    {0x20CF50FC},
-	    {0x32F9F551},
+	    {0x44EFE601}, -- meta_outfit_shack_dead_rival_01
+	    {0xC809EC3B}, -- meta_outfit_shack_dead_rival_02
+	    {0x83705FD6}, -- meta_outfit_shack_dead_settler_01
+	    {0x71BEBC73}, -- meta_outfit_shack_dead_settler_02
+	    {0x0F28F6DD}, -- meta_outfit_shack_dead_settler_03
+	    {0xFCDA5240}, -- meta_outfit_shack_dead_settler_04
+	    {0xB8A1CA38}, -- meta_outfit_shack_dead_settler_05
+	    {0xAAEC2ECD}, -- meta_outfit_shack_dead_settler_06
+	    {0xAA41BF51}, -- meta_outfit_shack_frozen_explorer_01
+	    {0x4265BF36}, -- meta_outfit_shack_gunfight_01
+	    {0x30A81BBB}, -- meta_outfit_shack_gunfight_02
+	    {0x7AB5F078}, -- meta_outfit_shack_happy_family_father
+	    {0x2F5600B7}, -- meta_outfit_shack_happy_family_grandfather
+	    {0x4AF44DB3}, -- meta_outfit_shack_hungry_bear_victim
+	    {0x42542645}, -- meta_outfit_shack_love_triangle_01
+	    {0x21F191A7}, -- meta_outfit_shack_missing_husband_01
+	    {0xD1D01AC2}, -- meta_outfit_shack_mountain_man_01
+	    {0x20CF50FC}, -- meta_outfit_shack_ontherun_corpse_01
+	    {0x32F9F551}, -- meta_outfit_shack_ontherun_corpse_02
 	    {0x22FCAF71},
-	    {0x1A034CC3},
-	    {0x0A35AD24},
-	    {0x14EBC290},
-	    {0x5DE6D48D},
-	    {0xF7DB086F},
-	    {0x3D9B93F7},
-	    {0x4F25370A},
-	    {0xA0F0DAA0},
-	    {0xB2B77E2D},
-	    {0x8B39EFD5},
+	    {0x1A034CC3}, -- meta_outfit_skinner_camp_corpse_01
+	    {0x0A35AD24}, -- meta_outfit_skinner_camp_corpse_02
+	    {0x14EBC290}, -- meta_outfit_skinner_camp_corpse_03
+	    {0x5DE6D48D}, -- meta_outfit_skinner_camp_corpse_04
+	    {0xF7DB086F}, -- meta_outfit_skinner_camp_corpse_05
+	    {0x3D9B93F7}, -- meta_outfit_skinner_camp_corpse_06
+	    {0x4F25370A}, -- meta_outfit_skinner_camp_corpse_07
+	    {0xA0F0DAA0}, -- meta_outfit_skinner_camp_corpse_08
+	    {0xB2B77E2D}, -- meta_outfit_skinner_camp_corpse_09
+	    {0x8B39EFD5}, -- meta_outfit_tar_pit_corpse
 	    {0x040A61E6},
 	    {0x2FCFE3B0},
 	    {0x5AC2F269},
 	    {0xEE1C7EB1},
 	    {0x6A3876EF},
-	    {0x68527C84},
+	    {0x68527C84}, -- rcsp_dutch1_corpse_01
 	    {0x98E725CC},
 	    {0x6A9FC93A},
 	    {0x7C566CA7},
 	    {0x4E161027},
-	    {0xBA53E562},
-	    {0xF017D0ED},
-	    {0xE5E4BC87},
-	    {0x1CCFAA5C},
-	    {0x039F77FC},
-	    {0x44F3FAA4},
-	    {0xDAF99D2E},
-	    {0xE9243983},
-	    {0xF68D5455},
-	    {0x04BEF0B8},
-	    {0x20ED28E4},
-	    {0x12B78C79},
-	    {0x6EC5AB7C},
-	    {0x5F830CF7},
+	    {0xBA53E562}, -- rcsp_dutch3_oldcorpse_01
+	    {0xF017D0ED}, -- rcsp_dutch3_oldcorpse_02
+	    {0xE5E4BC87}, -- rcsp_dutch3_oldcorpse_03
+	    {0x1CCFAA5C}, -- rcsp_dutch3_oldcorpse_04
+	    {0x039F77FC}, -- rcsp_dutch3_oldcorpse_05
+	    {0x44F3FAA4}, -- rcsp_dutch3_oldcorpse_06
+	    {0xDAF99D2E}, -- rcsp_dutch3_skeleton_01
+	    {0xE9243983}, -- rcsp_dutch3_skeleton_02
+	    {0xF68D5455}, -- rcsp_dutch3_skeleton_03
+	    {0x04BEF0B8}, -- rcsp_dutch3_skeleton_04
+	    {0x20ED28E4}, -- rcsp_dutch3_skeleton_05
+	    {0x12B78C79}, -- rcsp_dutch3_skeleton_06
+	    {0x6EC5AB7C}, -- rcsp_poisonedwell_miner_01
+	    {0x5F830CF7}, -- rcsp_poisonedwell_miner_02
 	    {0x9DAAF6C4},
 	    {0x77DBAB26},
 	    {0xCA09CF81},
@@ -2166,24 +2166,24 @@ local metaped_outfits = {
 	    {0x7DE93711},
 	    {0x702F1B9D},
 	    {0xA6C908D0},
-	    {0x15EA9F55},
-	    {0xCC218BC0},
-	    {0xFA9468A5},
-	    {0xF8D4E075},
-	    {0x5AFD24C4},
-	    {0x48C2804F},
-	    {0x463D7B49},
-	    {0x33FC56C7},
-	    {0xB1BAD23E},
-	    {0x8E580B79},
-	    {0x7C61E78D},
-	    {0x6AD44472},
-	    {0xBBB1654F},
-	    {0x895E80AA},
-	    {0x28CDBF8A},
-	    {0xF68FDB0F},
-	    {0x0448F681},
-	    {0xD2221234},
+	    {0x15EA9F55}, -- re_creepycorpse_01
+	    {0xCC218BC0}, -- re_creepycorpse_02
+	    {0xFA9468A5}, -- re_creepycorpse_03
+	    {0xF8D4E075}, -- re_outlawlooter_corpse_01
+	    {0x5AFD24C4}, -- re_outlawlooter_corpse_02
+	    {0x48C2804F}, -- re_outlawlooter_corpse_03
+	    {0x463D7B49}, -- re_outlawlooter_corpse_04
+	    {0x33FC56C7}, -- re_outlawlooter_corpse_05
+	    {0xB1BAD23E}, -- re_outlawlooter_corpse_06
+	    {0x8E580B79}, -- re_outlawlooter_corpse_07
+	    {0x7C61E78D}, -- re_outlawlooter_corpse_08
+	    {0x6AD44472}, -- re_outlawlooter_corpse_09
+	    {0xBBB1654F}, -- re_outlawlooter_corpse_10
+	    {0x895E80AA}, -- re_outlawlooter_corpse_11
+	    {0x28CDBF8A}, -- re_outlawlooter_corpse_12
+	    {0xF68FDB0F}, -- re_outlawlooter_corpse_13
+	    {0x0448F681}, -- re_outlawlooter_corpse_14
+	    {0xD2221234}, -- re_outlawlooter_corpse_15
 	    {0x926AA442},
 	    {0xAE3BDBE4},
 	},
@@ -2194,19 +2194,19 @@ local metaped_outfits = {
 	    {0xBB2A5754}, -- META_OUTFIT_VAL_PIANO_PLAYER_04
 	},
 	["a_m_m_valtownfolk_02"] = {
-	    {0xB2B39889},
-	    {0xE4857C2C},
-	    {0xC69D405C},
-	    {0xF8DC24D9},
-	    {0xE6AA8076},
-	    {0x18D164C3},
-	    {0x0DC44EA9},
-	    {0x3CF42D0C},
-	    {0x626477EC},
-	    {0xA4CC5D37},
-	    {0x5D5E4E5C},
-	    {0x8825A3EA},
-	    {0x41E29765},
+	    {0xB2B39889}, -- meta_outfit_mud2_01
+	    {0xE4857C2C}, -- meta_outfit_mud2_02
+	    {0xC69D405C}, -- meta_outfit_mud2_03
+	    {0xF8DC24D9}, -- meta_outfit_mud2_04
+	    {0xE6AA8076}, -- meta_outfit_mud2_05
+	    {0x18D164C3}, -- meta_outfit_mud2_06
+	    {0x0DC44EA9}, -- meta_outfit_mud2_07
+	    {0x3CF42D0C}, -- meta_outfit_mud2_08
+	    {0x626477EC}, -- meta_outfit_mud2_09
+	    {0xA4CC5D37}, -- meta_outfit_mud2_10
+	    {0x5D5E4E5C}, -- meta_outfit_mud2_11
+	    {0x8825A3EA}, -- meta_outfit_mud2_12
+	    {0x41E29765}, -- meta_outfit_mud2_13
 	},
 	["a_m_m_wapwarriors_01"] = {
 	    {0x1D92BA22},
@@ -2263,36 +2263,36 @@ local metaped_outfits = {
 	    {0xD11BF0BA},
 	},
 	["amsp_robsdgunsmith_males_01"] = {
-	    {0x90A9C445},
-	    {0xBF1FA130},
-	    {0xD4F8CCE6},
-	    {0xAB978DBC},
-	    {0xB93A2901},
+	    {0x90A9C445}, -- amsp_robsdgunsmith_gambler_01
+	    {0xBF1FA130}, -- amsp_robsdgunsmith_gambler_02
+	    {0xD4F8CCE6}, -- amsp_robsdgunsmith_gambler_03
+	    {0xAB978DBC}, -- amsp_robsdgunsmith_guard_01
+	    {0xB93A2901}, -- amsp_robsdgunsmith_guard_02
 	},
 	["am_valentinedoctors_females_01"] = {
-	    {0x68A376A7},
+	    {0x68A376A7}, -- re_valentinedoctors_01
 	},
 	["a_m_y_nbxstreetkids_slums_01"] = {
 	    {0x94B2040A},
 	    {0x84B0CDFE},
 	    {0x7EC4FE9B},
-	    {0x23436984},
-	    {0x0FFE42FA},
+	    {0x23436984}, -- re_lostdog_01
+	    {0x0FFE42FA}, -- re_lostdog_02
 	},
 	["a_m_y_unicorpse_01"] = {
-	    {0x3CEB25F7},
+	    {0x3CEB25F7}, -- meta_outfit_shack_happy_family_son
 	},
 
 	["casp_coachrobbery_lenny_males_01"] = {
-	    {0x8ABCFA3C},
-	    {0x5724216A},
+	    {0x8ABCFA3C}, -- casp_coachrobbery_lenny_coach_driver_01
+	    {0x5724216A}, -- casp_coachrobbery_lenny_coach_passenger_01
 	},
 	["casp_coachrobbery_micah_males_01"] = {
-	    {0xA72B8638},
+	    {0xA72B8638}, -- casp_coachrobbery_micah_coachguard_01
 	},
 	["casp_hunting02_males_01"] = {
-	    {0xB3AC8D7D},
-	    {0xC1792916},
+	    {0xB3AC8D7D}, -- casp_hunting02_buffalo_hunter_01
+	    {0xC1792916}, -- casp_hunting02_buffalo_hunter_02
 	},
 	["charro_saddle_01"] = {
 	    {0xB5EF62DA},
@@ -2318,53 +2318,53 @@ local metaped_outfits = {
 	    {0x2C0C60D6},
 	},
 	["cr_strawberry_males_01"] = {
-	    {0xD073F4DF},
-	    {0xA2B9996B},
-	    {0xB4C03D78},
-	    {0xD907E0A3},
-	    {0x4E3C4FC8},
-	    {0xF04E8F30},
-	    {0x1F8FEF18},
-	    {0xFE952BBD},
-	    {0x333B9793},
-	    {0x20F6F306},
-	    {0x56E65EE8},
-	    {0x8A1E373C},
-	    {0x3E468D27},
-	    {0x0858B3AB},
-	    {0x61DB4A48},
-	    {0x88A8A08A},
-	    {0x21C99B79},
-	    {0x3185BAF1},
-	    {0x433F5E64},
+	    {0xD073F4DF}, -- cr_strawberry_driver_a
+	    {0xA2B9996B}, -- cr_strawberry_driver_b
+	    {0xB4C03D78}, -- cr_strawberry_driver_c
+	    {0xD907E0A3}, -- cr_strawberry_escort_a
+	    {0x4E3C4FC8}, -- cr_strawberry_escort_a2
+	    {0xF04E8F30}, -- cr_strawberry_escort_b
+	    {0x1F8FEF18}, -- cr_strawberry_escort_b2
+	    {0xFE952BBD}, -- cr_strawberry_escort_c
+	    {0x333B9793}, -- cr_strawberry_escort_c2
+	    {0x20F6F306}, -- cr_strawberry_escort_c3
+	    {0x56E65EE8}, -- cr_strawberry_escort_c4
+	    {0x8A1E373C}, -- cr_strawberry_guard_a
+	    {0x3E468D27}, -- cr_strawberry_guard_a2
+	    {0x0858B3AB}, -- cr_strawberry_guard_b
+	    {0x61DB4A48}, -- cr_strawberry_guard_b2
+	    {0x88A8A08A}, -- cr_strawberry_passenger_a
+	    {0x21C99B79}, -- cr_strawberry_shotgun_a
+	    {0x3185BAF1}, -- cr_strawberry_shotgun_b
+	    {0x433F5E64}, -- cr_strawberry_shotgun_c
 	},
 	["cs_aberdeenpigfarmer"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_aberdeensister"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xC8E9C7FD},
+	    {0xC8E9C7FD}, -- meta_outfit_sexy
 	},
 	["cs_abe"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x0818503A},
+	    {0x0818503A}, -- meta_outfit_gunbelt
 	},
 	["cs_abigailroberts"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x4E08EC81},
-	    {0x37BBF635},
-	    {0x06CFA8BB},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x79155250},
-	    {0xE2E8D982},
-	    {0x244D9D26},
-	    {0xF4AE62E8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x4E08EC81}, -- meta_outfit_endless_summer_alt
+	    {0x37BBF635}, -- meta_outfit_es_marston5
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x79155250}, -- meta_outfit_wedding
+	    {0xE2E8D982}, -- meta_wearable_marston5_hat
+	    {0x244D9D26}, -- meta_wearable_shawl
+	    {0xF4AE62E8}, -- meta_wearable_wedding_ring
 	},
 	["cs_acrobat"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2375,21 +2375,21 @@ local metaped_outfits = {
 	["cs_agnesdowd"] = {
 	    {0x7551348A},
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x81DE4799},
-	    {0x83AA2543},
+	    {0x81DE4799}, -- meta_outfit_ped_dead
+	    {0x83AA2543}, -- meta_outfit_white
 	},
 	["cs_albertcakeesquire"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_albertmason"] = {
-	    {0x6786327D},
+	    {0x6786327D}, -- meta_outfit_alt_photo
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_andershelgerson"] = {
 	    {0xAB647D68},
-	    {0x767B5886},
+	    {0x767B5886}, -- meta_outfit_dead
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_angel"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2399,28 +2399,28 @@ local metaped_outfits = {
 	},
 	["cs_angusgeddes"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x2514B2B9},
+	    {0x2514B2B9}, -- meta_wearable_hat
 	},
 	["cs_ansel_atherton"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_antonyforemen"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x640528DE},
+	    {0x640528DE}, -- meta_outfit_susan1
 	},
 	["cs_archerfordham"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_archibaldjameson"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_archiedown"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x394287DC},
-	    {0x872BB4C7},
-	    {0x167E534C},
+	    {0x394287DC}, -- meta_outfit_finale3
+	    {0x872BB4C7}, -- meta_outfit_miner
+	    {0x167E534C}, -- meta_outfit_mourning
 	},
 	["cs_artappraiser"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2433,9 +2433,9 @@ local metaped_outfits = {
 	},
 	["cs_balloonoperator"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x06279EA5},
-	    {0x5172ED9A},
-	    {0xBB3C12DF},
+	    {0x06279EA5}, -- meta_outfit_gogglesdown
+	    {0x5172ED9A}, -- meta_outfit_gogglesup
+	    {0xBB3C12DF}, -- meta_outfit_test
 	},
 	["cs_bandbassist"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2453,46 +2453,46 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_bartholomewbraithwaite"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_beatenupcaptain"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_beaugray"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x54ADBE08},
+	    {0x54ADBE08}, -- meta_outfit_riding
 	},
 	["cs_billwilliamson"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x70FCFD99},
-	    {0x84793D7F},
-	    {0x06CFA8BB},
-	    {0x16795EAE},
-	    {0x6427B614},
-	    {0x3AFBC67A},
-	    {0x40CF0214},
-	    {0xEBC710E7},
-	    {0x1590F5A6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0x3F25AE45},
-	    {0xD87A3CDE},
-	    {0x76F93F41},
-	    {0x9F204EAA},
-	    {0x1D4FBB2D},
-	    {0xD4AB5EA7},
-	    {0x516A0100},
-	    {0xC60AE41A},
-	    {0x89EDA740},
-	    {0xBE61FA14},
-	    {0x9D1E8D3B},
-	    {0xEE1C8EF2},
-	    {0x934E1605},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x70FCFD99}, -- meta_outfit_cool_weather_alt_002
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0x16795EAE}, -- meta_outfit_heist_alt_ship_001
+	    {0x6427B614}, -- meta_outfit_island
+	    {0x3AFBC67A}, -- meta_outfit_island_holster
+	    {0x40CF0214}, -- meta_outfit_island_shackled
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0x1590F5A6}, -- meta_outfit_robbery_no_beard
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0x3F25AE45}, -- meta_outfit_warm_weather_alt_003
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
+	    {0x9F204EAA}, -- meta_wearable_component_moneybags
+	    {0x1D4FBB2D}, -- meta_wearable_deputy_badge
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0x516A0100}, -- meta_wearable_mask_personality_up_cold
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0x89EDA740}, -- meta_wearable_mask_robbery_down_cold
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0x9D1E8D3B}, -- meta_wearable_mask_robbery_up_cold
+	    {0xEE1C8EF2}, -- meta_wearable_moneybags
+	    {0x934E1605}, -- meta_wearable_shackles_belt
 	},
 	["cs_bivcoachdriver"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2502,7 +2502,7 @@ local metaped_outfits = {
 	},
 	["cs_blwwitness"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xB4B371FF},
+	    {0xB4B371FF}, -- meta_outfit_default_alt01
 	},
 	["cs_braithwaitebutler"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2515,27 +2515,27 @@ local metaped_outfits = {
 	},
 	["cs_brendacrawley"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_brontesbutler"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_bronte"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
-	    {0x70E39D17},
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0x70E39D17}, -- meta_outfit_shaving
 	},
 	["cs_brotherdorkins"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_brynntildon"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_bubba"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD0497F86},
+	    {0xD0497F86}, -- meta_outfit_default_alt_001
 	},
 	["cs_cabaretmc"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2562,13 +2562,13 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_cassidy"] = {
-	    {0xFA1538C7},
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
 	},
 	["cs_catherinebraithwaite"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x268A54D7},
+	    {0x268A54D7}, -- meta_outfit_nightgown
 	},
 	["cs_cattlerustler"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2577,58 +2577,58 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_chainprisoner_01"] = {
-	    {0x89E04D8B},
-	    {0xBA20CC88},
-	    {0x13EC3BD2},
+	    {0x89E04D8B}, -- meta_outfit_bw_one
+	    {0xBA20CC88}, -- meta_outfit_bw_three
+	    {0x13EC3BD2}, -- meta_outfit_bw_two
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_chainprisoner_02"] = {
-	    {0x89E04D8B},
-	    {0xBA20CC88},
-	    {0x13EC3BD2},
+	    {0x89E04D8B}, -- meta_outfit_bw_one
+	    {0xBA20CC88}, -- meta_outfit_bw_three
+	    {0x13EC3BD2}, -- meta_outfit_bw_two
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_charlessmith"] = {
 	    {0xE952929A},
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x01D2DE01},
-	    {0x64BA68C8},
-	    {0xD24AA3AB},
-	    {0x25F69F73},
-	    {0x6D4F0040},
-	    {0x1E249AA5},
-	    {0x06CFA8BB},
-	    {0x9C557107},
-	    {0xEBC710E7},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0xD44CE2E3},
-	    {0x33D598A1},
-	    {0x76F93F41},
-	    {0x79155250},
-	    {0x9F204EAA},
-	    {0xFB781960},
-	    {0xD4AB5EA7},
-	    {0x516A0100},
-	    {0xC60AE41A},
-	    {0x89EDA740},
-	    {0xBE61FA14},
-	    {0x9D1E8D3B},
-	    {0x9BAC4B44},
-	    {0xF02B2C96},
-	    {0x327A1C4C},
-	    {0x72EE803B},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x01D2DE01}, -- meta_outfit_cool_weather_working
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xD24AA3AB}, -- meta_outfit_endless_summer_alt_001
+	    {0x25F69F73}, -- meta_outfit_endless_summer_labor
+	    {0x6D4F0040}, -- meta_outfit_es_cold_weather
+	    {0x1E249AA5}, -- meta_outfit_es_cold_weather_wounded
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0x9C557107}, -- meta_outfit_pre_fight
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0xD44CE2E3}, -- meta_outfit_warm_weather_holster
+	    {0x33D598A1}, -- meta_outfit_warm_weather_mohawk
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
+	    {0x79155250}, -- meta_outfit_wedding
+	    {0x9F204EAA}, -- meta_wearable_component_moneybags
+	    {0xFB781960}, -- meta_wearable_feather
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0x516A0100}, -- meta_wearable_mask_personality_up_cold
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0x89EDA740}, -- meta_wearable_mask_robbery_down_cold
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0x9D1E8D3B}, -- meta_wearable_mask_robbery_up_cold
+	    {0x9BAC4B44}, -- meta_wearable_mask_robbery_up_warm
+	    {0xF02B2C96}, -- meta_wearable_money_bag
+	    {0x327A1C4C}, -- meta_wearable_quiver
+	    {0x72EE803B}, -- meta_wearable_rope
 	},
 	["cs_chelonianmaster"] = {
-	    {0x191E434D},
+	    {0x191E434D}, -- meta_outfit_corpse
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x3FCAD194},
-	    {0x2353BC3C},
-	    {0x33BE8ADD},
+	    {0x3FCAD194}, -- meta_outfit_no_shell
+	    {0x2353BC3C}, -- meta_outfit_shell
+	    {0x33BE8ADD}, -- meta_outfit_undergarment
 	},
 	["cs_cigcardguy"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2638,8 +2638,8 @@ local metaped_outfits = {
 	},
 	["cs_cleet"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x4E08EC81},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x4E08EC81}, -- meta_outfit_endless_summer_alt
 	},
 	["cs_clive"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2650,10 +2650,10 @@ local metaped_outfits = {
 	["cs_colmodriscoll"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x7713128D},
-	    {0xFA1538C7},
-	    {0x44C27D7A},
-	    {0xD4AB5EA7},
+	    {0x7713128D}, -- meta_outfit_hanged
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x44C27D7A}, -- meta_wearable_mask_personality_down
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
 	},
 	["cs_cooper"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2662,15 +2662,15 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_crackpotinventor"] = {
-	    {0x5FA21BD3},
+	    {0x5FA21BD3}, -- cs_crackpotinventor_lab
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xE2389C6B},
-	    {0x300EDB95},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xE2389C6B}, -- meta_outfit_endless_summer_lab
+	    {0x300EDB95}, -- meta_outfit_lab
 	},
 	["cs_crackpotrobot"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_creepyoldlady"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2686,14 +2686,14 @@ local metaped_outfits = {
 	},
 	["cs_dalemaroney"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_daveycallender"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_davidgeddes"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x55928EAF},
+	    {0x55928EAF}, -- meta_outfit_marston4
 	},
 	["cs_desmond"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2703,7 +2703,7 @@ local metaped_outfits = {
 	},
 	["cs_dinoboneslady"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xB115C320},
+	    {0xB115C320}, -- meta_outfit_default_no_hat
 	},
 	["cs_disguisedduster_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2716,8 +2716,8 @@ local metaped_outfits = {
 	},
 	["cs_doroetheawicklow"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x84793D7F},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_drhiggins"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2734,60 +2734,60 @@ local metaped_outfits = {
 	["cs_dutch"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x70FCFD99},
-	    {0x64BA68C8},
-	    {0x65DFEF04},
-	    {0x84793D7F},
-	    {0x06CFA8BB},
-	    {0xE4C90656},
-	    {0x168669D0},
-	    {0x6427B614},
-	    {0x3AFBC67A},
-	    {0x40CF0214},
-	    {0x75CB8A41},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0xA1299258},
-	    {0x9F204EAA},
-	    {0x1D4FBB2D},
-	    {0x757A2582},
-	    {0x5D81AE06},
-	    {0x44C27D7A},
-	    {0x3C94E0BC},
-	    {0x78DD9E15},
-	    {0x99E8FF33},
-	    {0xD4AB5EA7},
-	    {0x516A0100},
-	    {0xC60AE41A},
-	    {0xBE61FA14},
-	    {0xEE1C8EF2},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x70FCFD99}, -- meta_outfit_cool_weather_alt_002
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x65DFEF04}, -- meta_outfit_fishing
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0xE4C90656}, -- meta_outfit_heist_ship_001
+	    {0x168669D0}, -- meta_outfit_heist_ship_002
+	    {0x6427B614}, -- meta_outfit_island
+	    {0x3AFBC67A}, -- meta_outfit_island_holster
+	    {0x40CF0214}, -- meta_outfit_island_shackled
+	    {0x75CB8A41}, -- meta_outfit_nbx_police
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0xA1299258}, -- meta_wearable_beltchain
+	    {0x9F204EAA}, -- meta_wearable_component_moneybags
+	    {0x1D4FBB2D}, -- meta_wearable_deputy_badge
+	    {0x757A2582}, -- meta_wearable_fishing
+	    {0x5D81AE06}, -- meta_wearable_gala_hat
+	    {0x44C27D7A}, -- meta_wearable_mask_personality_down
+	    {0x3C94E0BC}, -- meta_wearable_mask_personality_down_cold
+	    {0x78DD9E15}, -- meta_wearable_mask_personality_down_heist
+	    {0x99E8FF33}, -- meta_wearable_mask_personality_down_warm
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0x516A0100}, -- meta_wearable_mask_personality_up_cold
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0xEE1C8EF2}, -- meta_wearable_moneybags
 	},
 	["cs_eagleflies"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
-	    {0xA9FAA057},
+	    {0xA9FAA057}, -- meta_outfit_combat
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
-	    {0xBD361F6B},
-	    {0x3EA8F36D},
-	    {0x553A8B77},
-	    {0xC60AE41A},
-	    {0xBE61FA14},
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0xBD361F6B}, -- meta_outfit_shootout
+	    {0x3EA8F36D}, -- meta_outfit_tortured
+	    {0x553A8B77}, -- meta_outfit_western
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
 	},
 	["cs_edgarross"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_edithdown"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xE957E1C5},
-	    {0x167E534C},
-	    {0x4A3676A5},
-	    {0x2E9BF809},
-	    {0xFC728C11},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xE957E1C5}, -- meta_outfit_finale_3
+	    {0x167E534C}, -- meta_outfit_mourning
+	    {0x4A3676A5}, -- meta_outfit_prostitute
+	    {0x2E9BF809}, -- meta_outfit_prostitute_sick
+	    {0xFC728C11}, -- meta_outfit_working
 	},
 	["cs_edith_john"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2800,15 +2800,15 @@ local metaped_outfits = {
 	},
 	["cs_escapeartist"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x5452EEC0},
-	    {0x5673E355},
-	    {0x904AFA28},
-	    {0x73BDB27F},
+	    {0x5452EEC0}, -- meta_outfit_default_holster
+	    {0x5673E355}, -- meta_outfit_straitjacket_open
+	    {0x904AFA28}, -- meta_outfit_straitjacketclosed
+	    {0x73BDB27F}, -- meta_outfit_straitjacketmask
 	},
 	["cs_evelynmiller"] = {
-	    {0x767B5886},
+	    {0x767B5886}, -- meta_outfit_dead
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_exconfedinformant"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2818,11 +2818,11 @@ local metaped_outfits = {
 	},
 	["cs_exoticcollector"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_famousgunslinger_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x6C39752F},
+	    {0x6C39752F}, -- meta_outfit_default_alt
 	},
 	["cs_famousgunslinger_02"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2838,30 +2838,30 @@ local metaped_outfits = {
 	},
 	["cs_famousgunslinger_06"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x6C39752F},
-	    {0x3C5F1576},
+	    {0x6C39752F}, -- meta_outfit_default_alt
+	    {0x3C5F1576}, -- meta_wearable_bound
 	},
 	["cs_featherstonchambers"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_featsofstrength"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xF3A881D0},
+	    {0xF3A881D0}, -- meta_outfit_flex_fight
 	},
 	["cs_fightref"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_fire_breather"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xC93BBD5D},
-	    {0x079323F9},
-	    {0x65275F7C},
+	    {0xC93BBD5D}, -- meta_outfit_fire_breather
+	    {0x079323F9}, -- meta_outfit_fire_dancer_01
+	    {0x65275F7C}, -- meta_outfit_fire_dancer_02
 	},
 	["cs_fishcollector"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x65DFEF04},
+	    {0x65DFEF04}, -- meta_outfit_fishing
 	    {0x0E3AA86D},
-	    {0x6F7A95A5},
+	    {0x6F7A95A5}, -- meta_wearable_hat_fishing
 	},
 	["cs_forgivenhusband_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2877,51 +2877,51 @@ local metaped_outfits = {
 	},
 	["cs_frenchartist"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x0238FCEC},
+	    {0x0238FCEC}, -- meta_outfit_facepaint
 	},
 	["cs_frenchman_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_fussar"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_garethbraithwaite"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_gavin"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_genstoryfemale"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84CFC2CC},
+	    {0x84CFC2CC}, -- meta_outfit_skirt
 	},
 	["cs_genstorymale"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_geraldbraithwaite"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_germandaughter"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_germanfather"] = {
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x96E5B216},
-	    {0xACA5F855},
-	    {0x38C6EE67},
+	    {0x96E5B216}, -- meta_wearable_anklebindings
+	    {0xACA5F855}, -- meta_wearable_mouthgag
+	    {0x38C6EE67}, -- meta_wearable_wristbindings
 	},
 	["cs_germanmother"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD0497F86},
-	    {0xF36AC5C8},
+	    {0xD0497F86}, -- meta_outfit_default_alt_001
+	    {0xF36AC5C8}, -- meta_outfit_default_alt_002
 	},
 	["cs_germanson"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x6C39752F},
+	    {0x6C39752F}, -- meta_outfit_default_alt
 	},
 	["cs_gilbertknightly"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -2931,79 +2931,79 @@ local metaped_outfits = {
 	},
 	["cs_grizzledjon"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_guidomartelli"] = {
-	    {0x6D3B460C},
+	    {0x6D3B460C}, -- endless_summer_outfit
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_hamish"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_hectorfellowes"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
-	    {0xB211EBC2},
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0xB211EBC2}, -- meta_wearable_tie
 	},
 	["cs_henrilemiux"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_herbalist"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_hercule"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD0497F86},
+	    {0xD0497F86}, -- meta_outfit_default_alt_001
 	},
 	["cs_hestonjameson"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_hobartcrawley"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_hoseamatthews"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x65DFEF04},
-	    {0x84793D7F},
-	    {0x06CFA8BB},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2ADA2444},
-	    {0x757A2582},
-	    {0xBE61FA14},
-	    {0x7A32EA29},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x65DFEF04}, -- meta_outfit_fishing
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2ADA2444}, -- meta_wearable_blanket
+	    {0x757A2582}, -- meta_wearable_fishing
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0x7A32EA29}, -- meta_wearable_personality_up
 	},
 	["cs_iangray"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_jackmarston_teen"] = {
-	    {0x17308AE3},
-	    {0x8095FDEE},
+	    {0x17308AE3}, -- meta_outfit_beechers
+	    {0x8095FDEE}, -- meta_outfit_beechers_alt_001
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD0497F86},
-	    {0xF36AC5C8},
-	    {0xD2D8EAA6},
-	    {0x79155250},
-	    {0x2E953FEA},
-	    {0x2514B2B9},
+	    {0xD0497F86}, -- meta_outfit_default_alt_001
+	    {0xF36AC5C8}, -- meta_outfit_default_alt_002
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0x79155250}, -- meta_outfit_wedding
+	    {0x2E953FEA}, -- meta_wearable_flat_cap
+	    {0x2514B2B9}, -- meta_wearable_hat
 	},
 	["cs_jackmarston"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
-	    {0xF3865CE9},
+	    {0xF3865CE9}, -- meta_outfit_cool_upgrade
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x4006BB96},
-	    {0xD2D8EAA6},
-	    {0x672592E8},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
+	    {0x4006BB96}, -- meta_outfit_mob_01
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0x672592E8}, -- meta_outfit_warm_upgrade
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
 	},
 	["cs_jamie"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3014,41 +3014,41 @@ local metaped_outfits = {
 	["cs_javierescuella"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0xE4C6418A},
-	    {0x3124AD7F},
-	    {0x84793D7F},
-	    {0x9636AF67},
-	    {0x06CFA8BB},
-	    {0x265D36AD},
-	    {0x04BFBB3B},
-	    {0x6427B614},
-	    {0x0A6A89BE},
-	    {0x3AFBC67A},
-	    {0x8DC9F24A},
-	    {0x40CF0214},
-	    {0xEBC710E7},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0x47318330},
-	    {0x76F93F41},
-	    {0xA1299258},
-	    {0xB5F15852},
-	    {0xA7404E48},
-	    {0xD4AB5EA7},
-	    {0x516A0100},
-	    {0xC60AE41A},
-	    {0x89EDA740},
-	    {0xBE61FA14},
-	    {0x9D1E8D3B},
-	    {0x934E1605},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0xE4C6418A}, -- meta_outfit_cool_weather_casual
+	    {0x3124AD7F}, -- meta_outfit_cool_weather_nightime
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0x9636AF67}, -- meta_outfit_guard
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0x265D36AD}, -- meta_outfit_heist_alt
+	    {0x04BFBB3B}, -- meta_outfit_heist_alt_ship_002
+	    {0x6427B614}, -- meta_outfit_island
+	    {0x0A6A89BE}, -- meta_outfit_island_bandaged
+	    {0x3AFBC67A}, -- meta_outfit_island_holster
+	    {0x8DC9F24A}, -- meta_outfit_island_injured
+	    {0x40CF0214}, -- meta_outfit_island_shackled
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0x47318330}, -- meta_outfit_warm_weather_with_bandolier
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
+	    {0xA1299258}, -- meta_wearable_beltchain
+	    {0xB5F15852}, -- meta_wearable_fish_bag
+	    {0xA7404E48}, -- meta_wearable_guarma_holster
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0x516A0100}, -- meta_wearable_mask_personality_up_cold
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0x89EDA740}, -- meta_wearable_mask_robbery_down_cold
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0x9D1E8D3B}, -- meta_wearable_mask_robbery_up_cold
+	    {0x934E1605}, -- meta_wearable_shackles_belt
 	},
 	["cs_jeb"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xEC442A50},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xEC442A50}, -- meta_outfit_saloon1
 	},
 	["cs_jimcalloway"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3058,151 +3058,151 @@ local metaped_outfits = {
 	},
 	["cs_joebutler"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_joe"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_johnmarston"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
-	    {0xBF057A3F},
-	    {0xACD425F7},
+	    {0xBF057A3F}, -- meta_outfit_cold_weather_bandaged
+	    {0xACD425F7}, -- meta_outfit_cold_weather_injured
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x70FCFD99},
-	    {0x06CFA8BB},
-	    {0x93A4B224},
-	    {0x84DEA062},
-	    {0x7DDA27CE},
-	    {0x9A672C22},
-	    {0x92C08EA2},
-	    {0xD2D8EAA6},
-	    {0xAEC2833C},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0xD87A3CDE},
-	    {0x76F93F41},
-	    {0x91A4CD0D},
-	    {0x3511B357},
-	    {0x1A6741F9},
-	    {0x52F77D75},
-	    {0xA7174599},
-	    {0x44C27D7A},
-	    {0xD4AB5EA7},
-	    {0xC60AE41A},
-	    {0xBE61FA14},
-	    {0xB73AD1C1},
-	    {0xD2AFF720},
-	    {0xF0D023F6},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x70FCFD99}, -- meta_outfit_cool_weather_alt_002
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0x93A4B224}, -- meta_outfit_nude
+	    {0x84DEA062}, -- meta_outfit_prison
+	    {0x7DDA27CE}, -- meta_outfit_prison_shackled
+	    {0x9A672C22}, -- meta_outfit_union_suit_bandaged
+	    {0x92C08EA2}, -- meta_outfit_union_suit_sutures
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xAEC2833C}, -- meta_outfit_sleeping_healed
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
+	    {0x91A4CD0D}, -- meta_outfit_warm_weather_healed
+	    {0x3511B357}, -- meta_outfit_warm_weather_healed_alt_001
+	    {0x1A6741F9}, -- meta_outfit_warm_weather_alt_002_healed
+	    {0x52F77D75}, -- meta_outfit_warm_weather_casual_healed
+	    {0xA7174599}, -- meta_outfit_warm_weather_working_healed
+	    {0x44C27D7A}, -- meta_wearable_mask_personality_down
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0xB73AD1C1}, -- meta_wearable_shackle_chain_feet
+	    {0xD2AFF720}, -- meta_wearable_shackle_chain_hand
+	    {0xF0D023F6}, -- meta_wearable_shackles
 	},
 	["cs_johnthebaptisingmadman"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_johnweathers"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_josiahtrelawny"] = {
-	    {0x860E5E4B},
+	    {0x860E5E4B}, -- meta_outfit_beatup
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0xE4C6418A},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0xE4C6418A}, -- meta_outfit_cool_weather_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x9AB8844E},
-	    {0x06CFA8BB},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0xD87A3CDE},
+	    {0x9AB8844E}, -- meta_outfit_healing
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
 	},
 	["cs_jules"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xFF5FD589},
+	    {0xFF5FD589}, -- meta_outfit_mangled_leg
 	},
 	["cs_karensjohn_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x90400EF9},
+	    {0x90400EF9}, -- meta_outfit_unionsuit
 	},
 	["cs_karen"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
-	    {0xC5C8B792},
+	    {0xC5C8B792}, -- meta_outfit_cold_weather_alt_001
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0xEBC710E7},
-	    {0x176E15F2},
-	    {0x4614D898},
-	    {0x74214D52},
-	    {0x5BD3E3E4},
-	    {0x14443E7E},
-	    {0x564DCAE9},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0xA6070639},
-	    {0xC0671D3C},
-	    {0xD2D8EAA6},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0x176E15F2}, -- meta_outfit_robbery_alt
+	    {0x4614D898}, -- meta_outfit_robbery_gun_holster
+	    {0x74214D52}, -- meta_outfit_robbery_gun_holster_harlot
+	    {0x5BD3E3E4}, -- meta_outfit_robbery_harlot
+	    {0x14443E7E}, -- meta_outfit_robbery_harlot_skirt_up
+	    {0x564DCAE9}, -- meta_outfit_robbery_skirt_up
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0xA6070639}, -- meta_outfit_warm_weather_drunk
+	    {0xC0671D3C}, -- meta_outfit_warm_weather_drunker
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
 	},
 	["cs_kieran"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x8BC6FFCD},
-	    {0xCBB11A3F},
-	    {0xE3191212},
-	    {0x9E536031},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0xD87A3CDE},
-	    {0x757A2582},
-	    {0xD4AB5EA7},
+	    {0x8BC6FFCD}, -- meta_outfit_cool_weather_no_pants
+	    {0xCBB11A3F}, -- meta_outfit_cool_weather_pants
+	    {0xE3191212}, -- meta_outfit_cool_weather_pants_holster
+	    {0x9E536031}, -- meta_outfit_decapitated
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x757A2582}, -- meta_wearable_fishing
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
 	},
 	["cs_laramie"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xEE67E896},
+	    {0xEE67E896}, -- meta_outfit_default_wip
 	},
 	["cs_leighgray"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_lemiuxassistant"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x84793D7F},
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_lenny"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
-	    {0xDBE301F7},
+	    {0xDBE301F7}, -- meta_outfit_cold_weather_no_gloves
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x06CFA8BB},
-	    {0x6B6938F8},
-	    {0xEBC710E7},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0xD87A3CDE},
-	    {0x76F93F41},
-	    {0x44C27D7A},
-	    {0xD4AB5EA7},
-	    {0xC60AE41A},
-	    {0xBE61FA14},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0x6B6938F8}, -- meta_outfit_heist_injured
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
+	    {0x44C27D7A}, -- meta_wearable_mask_personality_down
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
 	},
 	["cs_leon"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x3981D848},
-	    {0xF0D023F6},
+	    {0x3981D848}, -- meta_outfit_shackled
+	    {0xF0D023F6}, -- meta_wearable_shackles
 	},
 	["cs_leostrauss"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
-	    {0x20C4EA3C},
+	    {0x20C4EA3C}, -- meta_outfit_cold_weather_no_glasses
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
 	    {0x741A13DD},
-	    {0x6912AE64},
-	    {0xA4F722F2},
-	    {0xB249C141},
-	    {0x06CFA8BB},
-	    {0xFA1538C7},
-	    {0xD87A3CDE},
-	    {0x76F93F41},
+	    {0x6912AE64}, -- meta_outfit_cool_weather_bandaged
+	    {0xA4F722F2}, -- meta_outfit_cool_weather_new_glasses
+	    {0xB249C141}, -- meta_outfit_cool_weather_no_glasses
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
 	},
 	["cs_levisimon"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3212,8 +3212,8 @@ local metaped_outfits = {
 	},
 	["cs_lillianpowell"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x84793D7F},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x84793D7F}, -- meta_outfit_gala
 	},
 	["cs_lillymillet"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3226,7 +3226,7 @@ local metaped_outfits = {
 	},
 	["cs_magnifico"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD2A25CFF},
+	    {0xD2A25CFF}, -- meta_outfit_performance
 	},
 	["cs_mamawatson"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3237,19 +3237,19 @@ local metaped_outfits = {
 	["cs_marybeth"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x60D68A32},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x60D68A32}, -- meta_outfit_endlesssummer
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
 	},
 	["cs_marylinton"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x91987348},
-	    {0x3D1EE89F},
-	    {0xE2F9B483},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x91987348}, -- meta_outfit_endless_summer_no_brooch
+	    {0x3D1EE89F}, -- meta_outfit_mary3
+	    {0xE2F9B483}, -- meta_outfit_mary3_nohat
 	},
 	["cs_meditatingmonk"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3263,51 +3263,51 @@ local metaped_outfits = {
 	["cs_micahbell"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x70FCFD99},
-	    {0xE4C6418A},
-	    {0x01D2DE01},
-	    {0x64BA68C8},
-	    {0x74CEDD33},
-	    {0xDEC58C39},
-	    {0xFD164BD0},
-	    {0x06CFA8BB},
-	    {0x3F5B37F0},
-	    {0xE4C90656},
-	    {0x6427B614},
-	    {0x3AFBC67A},
-	    {0x40CF0214},
-	    {0xED929CA1},
-	    {0xF105C4E1},
-	    {0xEBC710E7},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0x76F93F41},
-	    {0xD1564BB6},
-	    {0xD4AB5EA7},
-	    {0x516A0100},
-	    {0xC60AE41A},
-	    {0x89EDA740},
-	    {0xBE61FA14},
-	    {0x9D1E8D3B},
-	    {0x934E1605},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x70FCFD99}, -- meta_outfit_cool_weather_alt_002
+	    {0xE4C6418A}, -- meta_outfit_cool_weather_casual
+	    {0x01D2DE01}, -- meta_outfit_cool_weather_working
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x74CEDD33}, -- meta_outfit_endless_summer_no_scar_alt_001
+	    {0xDEC58C39}, -- meta_outfit_frozen_corpse
+	    {0xFD164BD0}, -- meta_outfit_frozen_corpse_scar
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0x3F5B37F0}, -- meta_outfit_heist_alt_001
+	    {0xE4C90656}, -- meta_outfit_heist_ship_001
+	    {0x6427B614}, -- meta_outfit_island
+	    {0x3AFBC67A}, -- meta_outfit_island_holster
+	    {0x40CF0214}, -- meta_outfit_island_shackled
+	    {0xED929CA1}, -- meta_outfit_jail
+	    {0xF105C4E1}, -- meta_outfit_jail_armed
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
+	    {0xD1564BB6}, -- meta_wearable_eye_patch
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0x516A0100}, -- meta_wearable_mask_personality_up_cold
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0x89EDA740}, -- meta_wearable_mask_robbery_down_cold
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0x9D1E8D3B}, -- meta_wearable_mask_robbery_up_cold
+	    {0x934E1605}, -- meta_wearable_shackles_belt
 	},
 	["cs_micahsnemesis"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_mickey"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_miltonandrews"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xB115C320},
+	    {0xB115C320}, -- meta_outfit_default_no_hat
 	},
 	["cs_missmarjorie"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD2A25CFF},
+	    {0xD2A25CFF}, -- meta_outfit_performance
 	    {0xF4C7A0AD},
 	},
 	["cs_mixedracekid"] = {
@@ -3319,16 +3319,16 @@ local metaped_outfits = {
 	["cs_mollyoshea"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x84793D7F},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2ADA2444},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2ADA2444}, -- meta_wearable_blanket
 	},
 	["cs_mradler"] = {
-	    {0x9BEF93D6},
-	    {0x767B5886},
+	    {0x9BEF93D6}, -- meta_outfit_alive
+	    {0x767B5886}, -- meta_outfit_dead
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_mrdevon"] = {
@@ -3340,36 +3340,36 @@ local metaped_outfits = {
 	["cs_mrpearson"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x70FCFD99},
-	    {0x64BA68C8},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x70FCFD99}, -- meta_outfit_cool_weather_alt_002
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	    {0x1994D01E},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0xB5F15852},
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0xB5F15852}, -- meta_wearable_fish_bag
 	},
 	["cs_mrsadler"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0xA801B9F7},
-	    {0x64BA68C8},
-	    {0x1F5F9CC7},
-	    {0x3356045C},
-	    {0xFEC502BB},
-	    {0xAA4A7076},
-	    {0x9ACF6EC3},
-	    {0x6D4F0040},
-	    {0x06CFA8BB},
-	    {0xEC6E0204},
-	    {0x1EAB88F8},
-	    {0x268A54D7},
-	    {0x7B607286},
-	    {0xEDB7FA06},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x5F43C3FC},
-	    {0x2ADA2444},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0xA801B9F7}, -- meta_outfit_endless_finale3
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x1F5F9CC7}, -- meta_outfit_endless_summer_barefoot
+	    {0x3356045C}, -- meta_outfit_endless_summer_fancy
+	    {0xFEC502BB}, -- meta_outfit_endless_summer_fancy_wounded
+	    {0xAA4A7076}, -- meta_outfit_endless_summer_sadie_5
+	    {0x9ACF6EC3}, -- meta_outfit_endless_summer_wedding
+	    {0x6D4F0040}, -- meta_outfit_es_cold_weather
+	    {0x06CFA8BB}, -- meta_outfit_heist
+	    {0xEC6E0204}, -- meta_outfit_kidnapped
+	    {0x1EAB88F8}, -- meta_outfit_mp_gun4hire
+	    {0x268A54D7}, -- meta_outfit_nightgown
+	    {0x7B607286}, -- meta_outfit_nightgown_cold
+	    {0xEDB7FA06}, -- meta_outfit_outlaw
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x5F43C3FC}, -- meta_outfit_warm_weather_pants
+	    {0x2ADA2444}, -- meta_wearable_blanket
 	},
 	["cs_mrs_calhoun"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3393,12 +3393,12 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_mud2bigguy"] = {
-	    {0x860E5E4B},
+	    {0x860E5E4B}, -- meta_outfit_beatup
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xA5A0900C},
-	    {0x193C7765},
-	    {0x37995350},
-	    {0xA93DA111},
+	    {0xA5A0900C}, -- meta_outfit_deformed
+	    {0x193C7765}, -- meta_outfit_lenny
+	    {0x37995350}, -- meta_wearable_beatup
+	    {0xA93DA111}, -- meta_wearable_semi_beatup
 	},
 	["cs_mysteriousstranger"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3407,8 +3407,8 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_nbxexecuted"] = {
-	    {0x6C39752F},
-	    {0xEDB7FA06},
+	    {0x6C39752F}, -- meta_outfit_default_alt
+	    {0xEDB7FA06}, -- meta_outfit_outlaw
 	},
 	["cs_nbxpolicechiefformal"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3421,21 +3421,21 @@ local metaped_outfits = {
 	},
 	["cs_nicholastimmins"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_nils"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_norrisforsythe"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_obediahhinton"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_oddfellowspinhead"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD2A25CFF},
+	    {0xD2A25CFF}, -- meta_outfit_performance
 	},
 	["cs_odprostitute"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3445,20 +3445,20 @@ local metaped_outfits = {
 	},
 	["cs_paytah"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xC60AE41A},
-	    {0xBE61FA14},
-	    {0xA9FAA057},
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0xA9FAA057}, -- meta_outfit_combat
 	},
 	["cs_penelopebraithwaite"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x54ADBE08},
+	    {0x54ADBE08}, -- meta_outfit_riding
 	},
 	["cs_pinkertongoon"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_poisonwellshaman"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x70E87F95},
+	    {0x70E87F95}, -- meta_outfit_default_hood_up
 	},
 	["cs_poorjoe"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3474,26 +3474,26 @@ local metaped_outfits = {
 	},
 	["cs_rainsfall"] = {
 	    {0xA5D2D980},
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x757A2582},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x757A2582}, -- meta_wearable_fishing
 	},
 	["cs_ramon_cortez"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_reverendfortheringham"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_revswanson"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0xD87A3CDE},
-	    {0x1BF54402},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x1BF54402}, -- meta_wearable_wethair_01
 	},
 	["cs_rhodeputy_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3515,10 +3515,10 @@ local metaped_outfits = {
 	},
 	["cs_rockyseven_widow"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xDE434185},
-	    {0x22FB7D6A},
-	    {0x27296232},
-	    {0xC0CC48D6},
+	    {0xDE434185}, -- meta_outfit_healthy
+	    {0x22FB7D6A}, -- meta_outfit_healthy_001
+	    {0x27296232}, -- meta_outfit_less_rough
+	    {0xC0CC48D6}, -- meta_outfit_older_healthy
 	},
 	["cs_samaritan"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3552,30 +3552,30 @@ local metaped_outfits = {
 	},
 	["cs_sean"] = {
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0xEC6E0204},
-	    {0x8DCEBD02},
-	    {0xEBC710E7},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0xD87A3CDE},
-	    {0x5CFD97FD},
-	    {0xFEBFCCDC},
-	    {0x76F93F41},
-	    {0x7C0BE51C},
-	    {0x2514B2B9},
-	    {0xD4AB5EA7},
-	    {0xC60AE41A},
-	    {0xBE61FA14},
-	    {0xFE3D32A2},
+	    {0xEC6E0204}, -- meta_outfit_kidnapped
+	    {0x8DCEBD02}, -- meta_outfit_kidnapped_alt
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x5CFD97FD}, -- meta_outfit_warm_weather_injured
+	    {0xFEBFCCDC}, -- meta_outfit_warm_weather_no_hat
+	    {0x76F93F41}, -- meta_outfit_warm_weather_working
+	    {0x7C0BE51C}, -- meta_wearable_bindings
+	    {0x2514B2B9}, -- meta_wearable_hat
+	    {0xD4AB5EA7}, -- meta_wearable_mask_personality_up
+	    {0xC60AE41A}, -- meta_wearable_mask_robbery_down
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0xFE3D32A2}, -- meta_wearable_sackhood
 	},
 	["cs_sherifffreeman"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x80950E06},
+	    {0x80950E06}, -- meta_outfit_mp_gunslinger_4
 	},
 	["cs_sheriffowens"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_sistercalderon"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3585,7 +3585,7 @@ local metaped_outfits = {
 	},
 	["cs_soothsayer"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_strawberryoutlaw_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3608,23 +3608,23 @@ local metaped_outfits = {
 	["cs_susangrimshaw"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x40B55D84},
-	    {0x70FCFD99},
-	    {0x01D2DE01},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0xE7D13839},
-	    {0x82B40872},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x40B55D84}, -- meta_outfit_cool_weather_alt_001_skirt_up
+	    {0x70FCFD99}, -- meta_outfit_cool_weather_alt_002
+	    {0x01D2DE01}, -- meta_outfit_cool_weather_working
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0xE7D13839}, -- meta_outfit_warm_weather_alt_002_skirt_up
+	    {0x82B40872}, -- meta_wearable_knife_holster
 	},
 	["cs_swampfreak"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_swampweirdosonny"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	    {0xA7A684C7},
 	},
 	["cs_sworddancer"] = {
@@ -3638,56 +3638,56 @@ local metaped_outfits = {
 	},
 	["cs_theodorelevin"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xB2E7F01B},
+	    {0xB2E7F01B}, -- meta_outfit_default_nobag
 	},
 	["cs_thomasdown"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xF29C72FC},
+	    {0xF29C72FC}, -- meta_outfit_default_no_suspenders
 	},
 	["cs_tigerhandler"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_tilly"] = {
-	    {0xF9B4DF25},
+	    {0xF9B4DF25}, -- meta_outfit_bound
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x3EB5190A},
-	    {0x70FCFD99},
-	    {0x64BA68C8},
-	    {0xD2D8EAA6},
-	    {0xFA1538C7},
-	    {0x1BB5E76A},
-	    {0x2C5A08AE},
-	    {0x7C0BE51C},
-	    {0x8C06CA55},
+	    {0x3EB5190A}, -- meta_outfit_cool_weather_alt_001
+	    {0x70FCFD99}, -- meta_outfit_cool_weather_alt_002
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0x1BB5E76A}, -- meta_outfit_warm_weather_alt_001
+	    {0x2C5A08AE}, -- meta_outfit_warm_weather_alt_002
+	    {0x7C0BE51C}, -- meta_wearable_bindings
+	    {0x8C06CA55}, -- meta_wearable_gag
 	},
 	["cs_timothydonahue"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_tinyhermit"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_tomdickens"] = {
-	    {0x860E5E4B},
-	    {0x901E9069},
+	    {0x860E5E4B}, -- meta_outfit_beatup
+	    {0x901E9069}, -- meta_outfit_beatup_guns
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_towncrier"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xC8934307},
+	    {0xC8934307}, -- meta_outfit_mask
 	},
 	["cs_treasurehunter"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_twinbrother_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xF1408182},
+	    {0xF1408182}, -- meta_outfit_stage3
 	},
 	["cs_twinbrother_02"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xE4616743},
+	    {0xE4616743}, -- meta_outfit_stage_3
 	},
 	["cs_twingroupie_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3698,23 +3698,23 @@ local metaped_outfits = {
 	["cs_uncle"] = {
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x64BA68C8},
-	    {0xB93CB089},
-	    {0x70463889},
-	    {0x0E6B482E},
-	    {0xFA1538C7},
-	    {0xD87A3CDE},
-	    {0x79155250},
-	    {0x5C158935},
-	    {0xBE61FA14},
-	    {0xEFD287E7},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xB93CB089}, -- meta_outfit_endless_summer_cooked_alt
+	    {0x70463889}, -- meta_outfit_endless_summer_cooked_alt_bandaged
+	    {0x0E6B482E}, -- meta_outfit_endless_summer_no_hat
+	    {0xFA1538C7}, -- meta_outfit_warm_weather
+	    {0xD87A3CDE}, -- meta_outfit_warm_weather_casual
+	    {0x79155250}, -- meta_outfit_wedding
+	    {0x5C158935}, -- meta_wearable_bandage
+	    {0xBE61FA14}, -- meta_wearable_mask_robbery_up
+	    {0xEFD287E7}, -- meta_wearable_neckerchief
 	},
 	["cs_unidusterjail_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_valauctionboss_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x29D036B7},
+	    {0x29D036B7}, -- meta_outfit_default_no_gloves
 	},
 	["cs_valdeputy_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3730,7 +3730,7 @@ local metaped_outfits = {
 	},
 	["cs_valsheriff"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["cs_vampire"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -3743,7 +3743,7 @@ local metaped_outfits = {
 	},
 	["cs_warvet"] = {
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0x82E9DDC8},
+	    {0x82E9DDC8}, -- meta_outfit_cool_weather_noleg
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["cs_watson_01"] = {
@@ -3760,7 +3760,7 @@ local metaped_outfits = {
 	},
 	["cs_wintonholmes"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xEC50131A},
+	    {0xEC50131A}, -- meta_outfit_mauled
 	    {0x89672FF3},
 	},
 	["cs_wrobel"] = {
@@ -3771,7 +3771,7 @@ local metaped_outfits = {
 	    {0x666109E9},
 	    {0x2608106C}, -- META_OUTFIT_DRESS_FLATS
 	    {0x51AECB7C}, -- META_OUTFIT_DRESS_HEELS
-	    {0x6B5F0631},
+	    {0x6B5F0631}, -- meta_outfit_obese
 	    {0x13A2B6BB}, -- META_OUTFIT_PANTS_FLATS
 	    {0xB802D1AA}, -- META_OUTFIT_PANTS_HEELS
 	},
@@ -3783,47 +3783,47 @@ local metaped_outfits = {
 	    {0xF3EB3E05},
 	},
 	["ge_delloboparty_females_01"] = {
-	    {0x306C58E7},
+	    {0x306C58E7}, -- ge_delloboparty_lady_01
 	},
 	["g_m_m_bountyhunters_01"] = {
-	    {0x3435DEE2},
-	    {0x3E72F35C},
+	    {0x3435DEE2}, -- mes_sadie4_bountyhunter_01
+	    {0x3E72F35C}, -- mes_sadie4_bountyhunter_02
 	    {0x954959B5},
 	    {0xA2837429},
-	    {0x55777134},
-	    {0x4BBA5DBA},
-	    {0x1FE10608},
-	    {0xC708548C},
-	    {0xB546B109},
-	    {0xABAD9DD7},
-	    {0x1BE3FE42},
-	    {0x00466652},
-	    {0xCE6F82A5},
-	    {0x39A95917},
-	    {0x480475CD},
+	    {0x55777134}, -- re_bountytransport_01
+	    {0x4BBA5DBA}, -- re_bountytransport_02
+	    {0x1FE10608}, -- re_bountytransport_03
+	    {0xC708548C}, -- re_bountytransport_04
+	    {0xB546B109}, -- re_bountytransport_05
+	    {0xABAD9DD7}, -- re_bountytransport_06
+	    {0x1BE3FE42}, -- re_bountytransport_07
+	    {0x00466652}, -- re_possebreakout_01
+	    {0xCE6F82A5}, -- re_possebreakout_02
+	    {0x39A95917}, -- re_possebreakout_03
+	    {0x480475CD}, -- re_possebreakout_04
 	},
 	["g_m_m_unibanditos_01"] = {
-	    {0x81F92325},
-	    {0xBB3C15AA},
-	    {0xAD92FA58},
-	    {0xE500E933},
-	    {0xD7454DBC},
-	    {0x9E1874BB},
-	    {0x8F34D6F4},
-	    {0x7CEB3261},
+	    {0x81F92325}, -- bh_banditomine_01
+	    {0xBB3C15AA}, -- bh_banditomine_02
+	    {0xAD92FA58}, -- bh_banditomine_03
+	    {0xE500E933}, -- bh_banditomine_04
+	    {0xD7454DBC}, -- bh_banditomine_05
+	    {0x9E1874BB}, -- bh_banditomine_ambusher_01
+	    {0x8F34D6F4}, -- bh_banditomine_ambusher_02
+	    {0x7CEB3261}, -- bh_banditomine_ambusher_03
 	    {0x2A51DE84},
 	    {0x5F72C8C9},
-	    {0xF9C69DD4},
-	    {0x4B0E7E93},
+	    {0xF9C69DD4}, -- bh_banditomine_dynamite_01
+	    {0x4B0E7E93}, -- bh_banditomine_lieutenant
 	    {0xB54E6192},
 	    {0xB3AC5E4E},
-	    {0xAAEF0710},
+	    {0xAAEF0710}, -- bh_banditomine_shooter_01
 	    {0x7A7192AD},
 	    {0xB0B0FF2B},
-	    {0x0C4195E6},
-	    {0xCAED48B1},
-	    {0xFBF52AB4},
-	    {0x9353A6C0},
+	    {0x0C4195E6}, -- bh_banditoshack_kid
+	    {0xCAED48B1}, -- bh_banditoshack_masked_01
+	    {0xFBF52AB4}, -- bh_banditoshack_masked_02
+	    {0x9353A6C0}, -- bh_banditoshack_surrender_01
 	    {0x1192548B},
 	    {0x22E6F734},
 	    {0x35831C80},
@@ -3855,11 +3855,11 @@ local metaped_outfits = {
 	    {0xE7B2C0BE},
 	    {0xE4AEBAB6},
 	    {0xD6711E3B},
-	    {0x4FC12DB6},
-	    {0x5D77C923},
-	    {0x697CE12D},
-	    {0x970E3C4F},
-	    {0xB526C571},
+	    {0x4FC12DB6}, -- re_banditobreakout_01
+	    {0x5D77C923}, -- re_banditobreakout_02
+	    {0x697CE12D}, -- re_banditobreakout_03
+	    {0x970E3C4F}, -- re_banditobreakout_04
+	    {0xB526C571}, -- re_banditoexecution_01
 	    {0x737CFD50},
 	    {0x04369EC5},
 	    {0x0DAD298B},
@@ -3875,31 +3875,31 @@ local metaped_outfits = {
 	    {0x2A3DEA94},
 	    {0x4C02AE25},
 	    {0x5A394A92},
-	    {0x130B2B81},
-	    {0x7554F013},
+	    {0x130B2B81}, -- re_rowdydrunks_drunk_i
+	    {0x7554F013}, -- re_rowdydrunks_drunk_j
 	    {0x26B3E73A},
 	    {0xB46D82AF},
 	    {0xDD44D4B9},
-	    {0xBC099205},
-	    {0x2EDEF7AE},
-	    {0x2098DB22},
+	    {0xBC099205}, -- re_trainholdup_outlaw_01
+	    {0x2EDEF7AE}, -- re_trainholdup_outlaw_02
+	    {0x2098DB22}, -- re_trainholdup_outlaw_03
 	},
 	["g_m_m_unibraithwaites_01"] = {
-	    {0xD839E9B6},
-	    {0xA58F8462},
-	    {0xB3D520ED},
-	    {0x9D4573CE},
-	    {0x922A3D92},
-	    {0x946B4214},
-	    {0xED8E7459},
-	    {0x7FC798CD},
+	    {0xD839E9B6}, -- msp_braithwaites1_guard_01
+	    {0xA58F8462}, -- msp_braithwaites1_guard_02
+	    {0xB3D520ED}, -- msp_braithwaites1_guard_03
+	    {0x9D4573CE}, -- msp_braithwaites1_guard_04
+	    {0x922A3D92}, -- msp_grays1_moonshiner_01
+	    {0x946B4214}, -- msp_grays1_moonshiner_02
+	    {0xED8E7459}, -- msp_grays1_moonshiner_03
+	    {0x7FC798CD}, -- msp_grays1_moonshiner_04
 	    {0x63E86BDB},
 	    {0xC139E3E3},
 	},
 	["g_m_m_unibrontegoons_01"] = {
-	    {0xC532BD44},
-	    {0x870840F0},
-	    {0xEB510980},
+	    {0xC532BD44}, -- goon1
+	    {0x870840F0}, -- goon2
+	    {0xEB510980}, -- goon3
 	    {0x41D3018F},
 	    {0x4B209426},
 	    {0x596B30BB},
@@ -3925,14 +3925,14 @@ local metaped_outfits = {
 	    {0x99C8578B},
 	    {0xC79A332E},
 	    {0xB4320C5E},
-	    {0x0E5A66C5},
+	    {0x0E5A66C5}, -- re_slumambush_sd_bronte_01
 	    {0xDB3F8090},
 	    {0x4AD65FC0},
 	},
 	["g_m_m_unicornwallgoons_01"] = {
-	    {0xAB2419BF},
-	    {0xBCC4BD00},
-	    {0x7F174176},
+	    {0xAB2419BF}, -- cs_winter4_01
+	    {0xBCC4BD00}, -- cs_winter4_02
+	    {0x7F174176}, -- cs_winter4_03
 	    {0xDC35B011},
 	    {0x2C8CEA2B},
 	    {0x406F8285},
@@ -3953,9 +3953,9 @@ local metaped_outfits = {
 	    {0xE6B867CD},
 	    {0x23617411},
 	    {0xD66AA410},
-	    {0xC0A118A5},
-	    {0xD252BC08},
-	    {0xE3D05F03},
+	    {0xC0A118A5}, -- re_centralunion_01
+	    {0xD252BC08}, -- re_centralunion_02
+	    {0xE3D05F03}, -- re_centralunion_03
 	},
 	["g_m_m_unicriminals_01"] = {
 	    {0x08C2A06E},
@@ -3998,10 +3998,10 @@ local metaped_outfits = {
 	    {0xDECF7393},
 	    {0xCD1CD02E},
 	    {0x7F51B499},
-	    {0x44C188A6},
-	    {0x545BA7DA},
-	    {0xBAC0F4AB},
-	    {0xAE06DB37},
+	    {0x44C188A6}, -- re_bountytransport_criminal_01
+	    {0x545BA7DA}, -- re_bountytransport_criminal_02
+	    {0xBAC0F4AB}, -- re_bountytransport_criminal_03
+	    {0xAE06DB37}, -- re_bountytransport_criminal_04
 	    {0x0894DA51},
 	    {0x1AE37EEE},
 	    {0xCE0583D4},
@@ -4009,23 +4009,23 @@ local metaped_outfits = {
 	    {0x3F8C8AA3},
 	    {0x624A83D3},
 	    {0x2C96AE8B},
-	    {0x5A9D763E},
-	    {0x491FD343},
-	    {0xA73907F8},
-	    {0xD0F25B6A},
-	    {0xED1E910B},
-	    {0x5DE7F29C},
-	    {0x13D15E70},
-	    {0x0232BB33},
-	    {0xA70904DD},
-	    {0x14AE602A},
-	    {0xC70E44E7},
-	    {0xB4E8A09C},
-	    {0xB25FF44A},
-	    {0xC0859099},
-	    {0xD6BBBD05},
-	    {0x7212B01D},
-	    {0x61CD8F93},
+	    {0x5A9D763E}, -- re_guilty_male_01
+	    {0x491FD343}, -- re_guilty_male_02
+	    {0xA73907F8}, -- re_innocent_male_01
+	    {0xD0F25B6A}, -- re_innocent_male_02
+	    {0xED1E910B}, -- re_lockedsafe_01
+	    {0x5DE7F29C}, -- re_lockedsafe_02
+	    {0x13D15E70}, -- re_lockedsafe_03
+	    {0x0232BB33}, -- re_lockedsafe_04
+	    {0xA70904DD}, -- re_lockedsafe_05
+	    {0x14AE602A}, -- re_lockedsafe_06
+	    {0xC70E44E7}, -- re_lockedsafe_07
+	    {0xB4E8A09C}, -- re_lockedsafe_08
+	    {0xB25FF44A}, -- re_prisonwagon_01
+	    {0xC0859099}, -- re_prisonwagon_02
+	    {0xD6BBBD05}, -- re_prisonwagon_03
+	    {0x7212B01D}, -- re_trappedwoman_thug_01
+	    {0x61CD8F93}, -- re_trappedwoman_thug_02
 	    {0xDF3D67F0},
 	    {0x4870BA6D},
 	},
@@ -4081,12 +4081,12 @@ local metaped_outfits = {
 	    {0x3602E47C},
 	    {0x6DB35478},
 	    {0x5BEDB0ED},
-	    {0x44A572DC},
-	    {0x3A6F5E70},
-	    {0x2738B803},
-	    {0x7E1065B1},
-	    {0x4BF34845},
-	    {0x63B677CB},
+	    {0x44A572DC}, -- msp_odriscolls3_01
+	    {0x3A6F5E70}, -- msp_odriscolls3_02
+	    {0x2738B803}, -- msp_odriscolls3_03
+	    {0x7E1065B1}, -- msp_odriscolls3_04
+	    {0x4BF34845}, -- re_footrobbery_03
+	    {0x63B677CB}, -- re_footrobbery_04
 	    {0x5224A747},
 	    {0x6AF9D8F1},
 	    {0x7D727DE2},
@@ -4096,32 +4096,32 @@ local metaped_outfits = {
 	    {0xC76FCAF5},
 	    {0xBC1DB451},
 	    {0xABDB13CC},
-	    {0x613DFBCB},
-	    {0xE72F079F},
-	    {0xF460A202},
+	    {0x613DFBCB}, -- re_outlawtransport_01
+	    {0xE72F079F}, -- re_outlawtransport_02
+	    {0xF460A202}, -- re_outlawtransport_03
 	    {0x99D95EBE},
-	    {0x85180F9D},
-	    {0xE789D47F},
-	    {0xF550700C},
-	    {0xCB9E1CA8},
+	    {0x85180F9D}, -- re_rowdydrunks_drunk_a
+	    {0xE789D47F}, -- re_rowdydrunks_drunk_b
+	    {0xF550700C}, -- re_rowdydrunks_drunk_c
+	    {0xCB9E1CA8}, -- re_rowdydrunks_drunk_d
 	    {0x57FAAC9C},
 	    {0xC12CFEFF},
-	    {0xBC099205},
-	    {0x2EDEF7AE},
-	    {0x2098DB22},
-	    {0x7212B01D},
-	    {0x61CD8F93},
-	    {0x68A376A7},
-	    {0x0339ABD5},
-	    {0x4D47BFF0},
+	    {0xBC099205}, -- re_trainholdup_outlaw_01
+	    {0x2EDEF7AE}, -- re_trainholdup_outlaw_02
+	    {0x2098DB22}, -- re_trainholdup_outlaw_03
+	    {0x7212B01D}, -- re_trappedwoman_thug_01
+	    {0x61CD8F93}, -- re_trappedwoman_thug_02
+	    {0x68A376A7}, -- re_valentinedoctors_01
+	    {0x0339ABD5}, -- re_valentinedoctors_02
+	    {0x4D47BFF0}, -- re_valentinedoctors_03
 	},
 	["g_m_m_uniduster_02"] = {
-	    {0x2EDE323B},
-	    {0x20C49608},
-	    {0x93897B8C},
-	    {0x8544DF03},
-	    {0x93B07BDE},
-	    {0x820BD895},
+	    {0x2EDE323B}, -- meta_outfit_winter1_01
+	    {0x20C49608}, -- meta_outfit_winter1_02
+	    {0x93897B8C}, -- meta_outfit_winter1_03
+	    {0x8544DF03}, -- meta_outfit_winter1_04
+	    {0x93B07BDE}, -- meta_outfit_winter1_05
+	    {0x820BD895}, -- meta_outfit_winter1_06
 	},
 	["g_m_m_uniduster_03"] = {
 	    {0xAF1E8A84},
@@ -4133,14 +4133,14 @@ local metaped_outfits = {
 	    {0x78FE3328},
 	},
 	["g_m_m_uniduster_04"] = {
-	    {0x628C7816},
+	    {0x628C7816}, -- meta_outfit_sniper
 	},
 	["g_m_m_uniduster_05"] = {
-	    {0x9C3E902A},
-	    {0xB163BA74},
-	    {0xC0B25911},
-	    {0x4A48EC40},
-	    {0xD88A88C5},
+	    {0x9C3E902A}, -- odriscolls2_01
+	    {0xB163BA74}, -- odriscolls2_02
+	    {0xC0B25911}, -- odriscolls2_03
+	    {0x4A48EC40}, -- odriscolls2_04
+	    {0xD88A88C5}, -- odriscolls2_05
 	    {0x129A2B8C},
 	},
 	["g_m_m_unigrays_01"] = {
@@ -4217,7 +4217,7 @@ local metaped_outfits = {
 	    {0x5EC5BC1C},
 	},
 	["g_m_m_unimicahgoons_01"] = {
-	    {0xFA8599A8},
+	    {0xFA8599A8}, -- mes_finale2_sniper
 	},
 	["g_m_m_unimountainmen_01"] = {
 	    {0x0FEE9DC6},
@@ -4250,8 +4250,8 @@ local metaped_outfits = {
 	    {0xE5BA8A96},
 	    {0xD788EE33},
 	    {0xC6CF4CC0},
-	    {0xE8E996EB},
-	    {0x172B736E},
+	    {0xE8E996EB}, -- rces_callaway_savage_01
+	    {0x172B736E}, -- rces_callaway_savage_02
 	    {0xC05E1138},
 	    {0x3CF70A64},
 	    {0x2EDB6E31},
@@ -4272,12 +4272,12 @@ local metaped_outfits = {
 	    {0x8AF927B0},
 	    {0x27143F79},
 	    {0x354CDBEA},
-	    {0x703F987E},
-	    {0x82893D11},
-	    {0x955262A3},
-	    {0x17A1E734},
-	    {0xA9570AA0},
-	    {0xBC8530FC},
+	    {0x703F987E}, -- re_savagefight_skinner_01
+	    {0x82893D11}, -- re_savagefight_skinner_02
+	    {0x955262A3}, -- re_savagefight_skinner_03
+	    {0x17A1E734}, -- re_savagefight_skinner_04
+	    {0xA9570AA0}, -- re_savagefight_skinner_05
+	    {0xBC8530FC}, -- re_savagefight_skinner_06
 	    {0xC76FE02C},
 	    {0xBA1D4587},
 	},
@@ -4295,19 +4295,19 @@ local metaped_outfits = {
 	    {0xE0C11D30},
 	    {0x4ECC4BEA},
 	    {0x3D16A87F},
-	    {0x27CFFF4C},
-	    {0x35F49B99},
-	    {0x86F7DD8F},
-	    {0xBFA4CEE4},
-	    {0xCD566A47},
+	    {0x27CFFF4C}, -- invisible_carriable_01
+	    {0x35F49B99}, -- invisible_carriable_02
+	    {0x86F7DD8F}, -- mes_marston4_guard_01
+	    {0xBFA4CEE4}, -- mes_marston4_guard_02
+	    {0xCD566A47}, -- mes_marston4_guard_03
 	    {0x7C83D897},
 	    {0xD6F19EC2},
 	    {0xE4B03A3F},
 	    {0xE9AE12C0},
 	    {0xDFC2FEEA},
 	    {0x6A7B4ABB},
-	    {0x2B1FDECD},
-	    {0x7E468519},
+	    {0x2B1FDECD}, -- re_hostagerescue_lm_thug_01
+	    {0x7E468519}, -- re_hostagerescue_lm_thug_02
 	    {0xBDAD2571},
 	    {0xCAE83FDB},
 	    {0x16DB764C},
@@ -4325,9 +4325,9 @@ local metaped_outfits = {
 	    {0x772D7922},
 	    {0xB32E7F21},
 	    {0x3FEF18A4},
-	    {0x3513B014},
-	    {0x6027863B},
-	    {0x91B8E95D},
+	    {0x3513B014}, -- re_voice_ambusher_01
+	    {0x6027863B}, -- re_voice_ambusher_02
+	    {0x91B8E95D}, -- re_voice_ambusher_03
 	    {0x2B0B54A8},
 	    {0x490790A0},
 	    {0x5EC5BC1C},
@@ -4375,7 +4375,7 @@ local metaped_outfits = {
 	    {0x0081B802},
 	    {0x15A4328B},
 	    {0xCC862050},
-	    {0xBC099205},
+	    {0xBC099205}, -- re_trainholdup_outlaw_01
 	},
 	["g_m_y_uniexconfeds_01"] = {
 	    {0xD9D75AAF},
@@ -4414,15 +4414,15 @@ local metaped_outfits = {
 	    {0x68CB88D1},
 	    {0x7691A45D},
 	    {0x9437DFA9},
-	    {0x944A1327},
-	    {0x23573417},
-	    {0xEDB38BCF},
-	    {0x01ECB441},
+	    {0x944A1327}, -- re_executions_executioner_01
+	    {0x23573417}, -- re_executions_guard_01
+	    {0xEDB38BCF}, -- re_footrobbery_01
+	    {0x01ECB441}, -- re_footrobbery_02
 	    {0x7D727DE2},
 	    {0x74C1EC69},
-	    {0x5CA4A5D9},
-	    {0x2D07C69C},
-	    {0x48A7FDDC},
+	    {0x5CA4A5D9}, -- re_intimidationtactics_01
+	    {0x2D07C69C}, -- re_intimidationtactics_02
+	    {0x48A7FDDC}, -- re_intimidationtactics_03
 	    {0x3D5569E0},
 	    {0x495F81F4},
 	    {0x2BD30E98},
@@ -4430,9 +4430,9 @@ local metaped_outfits = {
 	    {0x5D7BF1E9},
 	    {0x12BB5C75},
 	    {0x0081B802},
-	    {0x613DFBCB},
-	    {0xE72F079F},
-	    {0xF460A202},
+	    {0x613DFBCB}, -- re_outlawtransport_01
+	    {0xE72F079F}, -- re_outlawtransport_02
+	    {0xF460A202}, -- re_outlawtransport_03
 	    {0x99D95EBE},
 	    {0x0EE10048},
 	    {0x42B2E7EB},
@@ -4441,43 +4441,43 @@ local metaped_outfits = {
 	    {0xC2663BF2},
 	    {0xCF975654},
 	    {0x14BB609B},
-	    {0x2EDEF7AE},
-	    {0x2098DB22},
-	    {0xF38080F2},
-	    {0x6507E407},
+	    {0x2EDEF7AE}, -- re_trainholdup_outlaw_02
+	    {0x2098DB22}, -- re_trainholdup_outlaw_03
+	    {0xF38080F2}, -- re_trainholdup_outlaw_04
+	    {0x6507E407}, -- re_trainholdup_outlaw_05
 	},
 	["loansharking_asbminer_males_01"] = {
-	    {0x4B189ADF},
+	    {0x4B189ADF}, -- loansharking_asbminer_foreman_01
 	},
 	["loansharking_horsechase1_males_01"] = {
-	    {0x0283B83C},
-	    {0x39394E04},
+	    {0x0283B83C}, -- loansharking_horsechase1_chick_matthews
+	    {0x39394E04}, -- loansharking_horsechase1_ranchhand_01
 	},
 	["loansharking_undertaker_females_01"] = {
-	    {0x9BA7E42B},
-	    {0x05AB316C},
-	    {0xF86696E3},
-	    {0x852B432A},
+	    {0x9BA7E42B}, -- loansharking_undertaker_corpse_01
+	    {0x05AB316C}, -- loansharking_undertaker_old_woman_01
+	    {0xF86696E3}, -- loansharking_undertaker_old_woman_02
+	    {0x852B432A}, -- loansharking_undertaker_young_woman_01
 	},
 	["loansharking_undertaker_males_01"] = {
-	    {0x58A2DAEE},
-	    {0x695E7C65},
-	    {0xA25C67A3},
+	    {0x58A2DAEE}, -- loansharking_undertaker_brother_01
+	    {0x695E7C65}, -- loansharking_undertaker_brother_02
+	    {0xA25C67A3}, -- loansharking_undertaker_young_man_01
 	},
 	["male_skeleton"] = {
-	    {0xBEB817D3},
-	    {0x6B5F0631},
-	    {0xB731984E},
+	    {0xBEB817D3}, -- meta_outfit_dress
+	    {0x6B5F0631}, -- meta_outfit_obese
+	    {0xB731984E}, -- meta_wearable_cock
 	},
 	["mbh_rhodesrancher_females_01"] = {
-	    {0xE566C647},
+	    {0xE566C647}, -- mbh_rhodesrancher_targets_wife
 	},
 	["mbh_rhodesrancher_teens_01"] = {
-	    {0xB4B08EC8},
+	    {0xB4B08EC8}, -- mbh_rhodesrancher_targets_son
 	},
 	["mbh_skinnersearch_males_01"] = {
-	    {0x8CC5644D},
-	    {0x6DE9B2E8},
+	    {0x8CC5644D}, -- mbh_skinnersearch_normal_01
+	    {0x6DE9B2E8}, -- mbh_skinnersearch_scalped_01
 	},
 	["mcclellan_saddle_01"] = {
 	    {0x53CBE4B7},
@@ -4503,10 +4503,10 @@ local metaped_outfits = {
 	    {0x4B285164},
 	},
 	["mes_abigail2_males_01"] = {
-	    {0x1832A67C},
-	    {0xC9A5F03C},
-	    {0x559F5080},
-	    {0xED6DA3C1},
+	    {0x1832A67C}, -- mes_abigail2_barn_guy_01
+	    {0xC9A5F03C}, -- mes_abigail2_cartdriver
+	    {0x559F5080}, -- mes_abigail2_handshake_01
+	    {0xED6DA3C1}, -- meta_outfit_hide_upgrade
 	},
 	["mes_finale2_females_01"] = {
 	    {0x47DE2A0D},
@@ -4518,69 +4518,69 @@ local metaped_outfits = {
 	    {0xA06F7D28},
 	},
 	["mes_finale3_males_01"] = {
-	    {0x8F8BC4A2},
-	    {0x3DDCA145},
+	    {0x8F8BC4A2}, -- mes_finale3_horserider_01
+	    {0x3DDCA145}, -- mes_finale3_horserider_02
 	},
 	["mes_marston1_males_01"] = {
-	    {0x7DB9B080},
-	    {0xCF89D423},
+	    {0x7DB9B080}, -- mes_marston1_helper_01
+	    {0xCF89D423}, -- mes_marston1_helper_02
 	},
 	["mes_marston2_males_01"] = {
-	    {0x6908D43A},
-	    {0x3EBE63AB},
-	    {0xD4B05A02},
-	    {0x9DC76C3D},
+	    {0x6908D43A}, -- mes_marston2_freightassistant_01
+	    {0x3EBE63AB}, -- mes_marston2_posseleader_01
+	    {0xD4B05A02}, -- mes_marston2_posserider_01
+	    {0x9DC76C3D}, -- mes_marston2_posserider_02
 	},
 	["mes_marston5_2_males_01"] = {
-	    {0xD2A92AFD},
+	    {0xD2A92AFD}, -- mes_marston5_2_ranchhand_01
 	},
 	["mes_marston6_females_01"] = {
-	    {0xB15E534A},
+	    {0xB15E534A}, -- marston6_mother_01
 	},
 	["mes_marston6_males_01"] = {
-	    {0x60C76840},
-	    {0xD28C876A},
-	    {0xDF87BCBD},
-	    {0x5E523A54},
-	    {0x73E86580},
-	    {0x62CEC34D},
-	    {0x987E2EAB},
-	    {0x3B4E7449},
-	    {0x29DED16A},
-	    {0x5B21B3EF},
-	    {0x4D2A9801},
-	    {0x2759466B},
-	    {0x11981AE9},
-	    {0x8D2E1213},
-	    {0xFCD67166},
-	    {0xEEF1D59D},
-	    {0xD830A81B},
-	    {0x5494A0E1},
-	    {0x465A046C},
-	    {0xB1C4DB40},
-	    {0xA3FF3FB5},
-	    {0xAD3B5129},
-	    {0x9F83B5BA},
-	    {0x1F713593},
-	    {0x7BAFEE13},
-	    {0x65F5C29F},
-	    {0x56B4A41D},
-	    {0xDBB9AE25},
-	    {0x45B9B6C5},
+	    {0x60C76840}, -- marston6_father_01
+	    {0xD28C876A}, -- mes_marston6_bookie_01
+	    {0xDF87BCBD}, -- mes_marston6_fight_spectator_01
+	    {0x5E523A54}, -- mes_marston6_fight_spectator_02
+	    {0x73E86580}, -- mes_marston6_fight_spectator_03
+	    {0x62CEC34D}, -- mes_marston6_fight_spectator_04
+	    {0x987E2EAB}, -- mes_marston6_fight_spectator_05
+	    {0x3B4E7449}, -- mes_marston6_fight_spectator_06
+	    {0x29DED16A}, -- mes_marston6_fight_spectator_07
+	    {0x5B21B3EF}, -- mes_marston6_fight_spectator_08
+	    {0x4D2A9801}, -- mes_marston6_fight_spectator_09
+	    {0x2759466B}, -- mes_marston6_fight_spectator_10
+	    {0x11981AE9}, -- mes_marston6_fight_spectator_11
+	    {0x8D2E1213}, -- mes_marston6_fight_spectator_12
+	    {0xFCD67166}, -- mes_marston6_fight_spectator_13
+	    {0xEEF1D59D}, -- mes_marston6_fight_spectator_14
+	    {0xD830A81B}, -- mes_marston6_fight_spectator_15
+	    {0x5494A0E1}, -- mes_marston6_fight_spectator_16
+	    {0x465A046C}, -- mes_marston6_fight_spectator_17
+	    {0xB1C4DB40}, -- mes_marston6_fight_spectator_18
+	    {0xA3FF3FB5}, -- mes_marston6_fight_spectator_19
+	    {0xAD3B5129}, -- mes_marston6_fight_spectator_20
+	    {0x9F83B5BA}, -- mes_marston6_fight_spectator_21
+	    {0x1F713593}, -- mes_marston6_fight_spectator_22
+	    {0x7BAFEE13}, -- mes_marston6_fight_spectator_23
+	    {0x65F5C29F}, -- mes_marston6_fight_spectator_24
+	    {0x56B4A41D}, -- mes_marston6_fight_spectator_25
+	    {0xDBB9AE25}, -- mes_marston6_fight_spectator_26
+	    {0x45B9B6C5}, -- mes_marston6_ticket_seller_01
 	},
 	["mes_marston6_teens_01"] = {
-	    {0xB481B528},
+	    {0xB481B528}, -- marston6_son_01
 	},
 	["mes_sadie4_males_01"] = {
-	    {0xB716CD95},
+	    {0xB716CD95}, -- mes_sadie4_bearvictim_01
 	},
 	["mes_sadie5_males_01"] = {
-	    {0x7FDEDDC2},
-	    {0x6884A07E},
-	    {0x7AAB44CB},
-	    {0x4CCDE911},
-	    {0x5F0F8D94},
-	    {0x87FDCCEB},
+	    {0x7FDEDDC2}, -- mes_sadie5_james_langston
+	    {0x6884A07E}, -- mes_sadie5_langstonboy_01
+	    {0x7AAB44CB}, -- mes_sadie5_langstonboy_02
+	    {0x4CCDE911}, -- mes_sadie5_langstonboy_03
+	    {0x5F0F8D94}, -- mes_sadie5_langstonboy_04
+	    {0x87FDCCEB}, -- mes_sadie5_shane_finley
 	},
 	["motherhubbard_saddle_01"] = {
 	    {0x16CC78B4},
@@ -4606,261 +4606,261 @@ local metaped_outfits = {
 	    {0x3686F936},
 	},
 	["msp_bountyhunter1_females_01"] = {
-	    {0x48853E0F},
+	    {0x48853E0F}, -- msp_bountyhunter1_woman
 	},
 	["msp_braithwaites1_males_01"] = {
-	    {0xAF0CB378},
+	    {0xAF0CB378}, -- msp_braithwaites1_doctor_01
 	},
 	["msp_feud1_males_01"] = {
-	    {0xBBA03D2F},
-	    {0x7AC64740},
-	    {0xA37798A2},
-	    {0xB54D3C4D},
+	    {0xBBA03D2F}, -- msp_feud1_andersanderson
+	    {0x7AC64740}, -- msp_feud1_andersonboy_01
+	    {0xA37798A2}, -- msp_feud1_andersonboy_02
+	    {0xB54D3C4D}, -- msp_feud1_andersonboy_03
 	},
 	["msp_fussar2_males_01"] = {
-	    {0x32DD8CD3},
-	    {0x6D6601EB},
-	    {0x8AAA3C73},
+	    {0x32DD8CD3}, -- msp_fussar2_hanged_01
+	    {0x6D6601EB}, -- msp_fussar2_hanged_02
+	    {0x8AAA3C73}, -- msp_fussar2_hanged_03
 	},
 	["msp_gang2_males_01"] = {
 	    {0xCDA6B5AD},
 	},
 	["msp_gang3_males_01"] = {
-	    {0x9532D97F},
+	    {0x9532D97F}, -- msp_gang3_hostage_01
 	},
 	["msp_grays1_males_01"] = {
-	    {0x2227AC6D},
+	    {0x2227AC6D}, -- msp_grays1_moonshinecustomer_01
 	},
 	["msp_grays2_males_01"] = {
-	    {0xFB41DFED},
+	    {0xFB41DFED}, -- msp_grays2_liveryworker_01
 	},
 	["msp_guarma2_males_01"] = {
-	    {0x57A954B6},
-	    {0xB45B9684},
-	    {0x66E3F32B},
+	    {0x57A954B6}, -- msp_guarma2_chaincaptive_01
+	    {0xB45B9684}, -- msp_guarma2_chaincaptive_01_alt
+	    {0x66E3F32B}, -- msp_guarma2_chaincaptive_02
 	},
 	["msp_industry1_females_01"] = {
-	    {0x324DED77},
-	    {0x219C4C18},
-	    {0x3142EB65},
+	    {0x324DED77}, -- msp_industry1_champagne_lady_01
+	    {0x219C4C18}, -- msp_industry1_champagne_lady_02
+	    {0x3142EB65}, -- msp_industry1_champagne_lady_03
 	    {0xCFF342AE},
-	    {0xF9736052},
-	    {0x192B9FC2},
-	    {0x26FA3B5F},
+	    {0xF9736052}, -- msp_industry1_maid_01
+	    {0x192B9FC2}, -- msp_industry1_maid_02
+	    {0x26FA3B5F}, -- msp_industry1_maid_03
 	},
 	["msp_industry1_males_01"] = {
-	    {0xDF1E3806},
+	    {0xDF1E3806}, -- msp_industry1_arguing_man_01
 	    {0xE9B4E113},
 	    {0x6A1661D8},
 	    {0xED7D8462},
-	    {0x180D8B67},
-	    {0x65A24F95},
-	    {0xC34A8AE4},
+	    {0x180D8B67}, -- msp_industry1_pierre
+	    {0x65A24F95}, -- msp_industry1_theatre_man_01
+	    {0xC34A8AE4}, -- msp_industry1_theatre_man_02
 	    {0x1406043A},
 	},
 	["msp_industry3_females_01"] = {
-	    {0x023F6145},
+	    {0x023F6145}, -- msp_industry3_bar_woman_01
 	},
 	["msp_industry3_males_01"] = {
-	    {0xFF9610AE},
-	    {0x7E2D6266},
-	    {0x2D0CA9FE},
-	    {0xB1DB9CEF},
-	    {0x54941AE5},
-	    {0x20E37EDC},
-	    {0x0E1ED953},
-	    {0xF567A7E5},
+	    {0xFF9610AE}, -- msp_industry3_bar_man_01
+	    {0x7E2D6266}, -- msp_industry3_bartender_01
+	    {0x2D0CA9FE}, -- msp_industry3_dealer_01
+	    {0xB1DB9CEF}, -- msp_industry3_driver_george
+	    {0x54941AE5}, -- msp_industry3_drunk_guy_01
+	    {0x20E37EDC}, -- msp_industry3_gambler_01
+	    {0x0E1ED953}, -- msp_industry3_gambler_02
+	    {0xF567A7E5}, -- msp_industry3_gambler_03
 	},
 	["msp_mary1_females_01"] = {
-	    {0x14CF91DE},
+	    {0x14CF91DE}, -- msp_mary1_opens_door
 	},
 	["msp_mary1_males_01"] = {
-	    {0xCCE8142A},
+	    {0xCCE8142A}, -- msp_mary1_henchman_01
 	},
 	["msp_mary3_males_01"] = {
-	    {0xC2AACC4A},
-	    {0x651A112A},
-	    {0x2995CCF3},
-	    {0x375A687C},
-	    {0x7C35A354},
+	    {0xC2AACC4A}, -- msp_mary3_driver_01
+	    {0x651A112A}, -- msp_mary3_driver_02
+	    {0x2995CCF3}, -- msp_mary3_passerby_01
+	    {0x375A687C}, -- msp_mary3_passerby_02
+	    {0x7C35A354}, -- msp_mary3_pedestrian_01
 	    {0x3398AF36},
 	},
 	["msp_mob0_males_01"] = {
-	    {0xA671EDDB},
+	    {0xA671EDDB}, -- msp_mob0_question_man_01
 	},
 	["msp_mob1_females_01"] = {
-	    {0x80F9386E},
+	    {0x80F9386E}, -- msp_mob1_alley_woman_01
 	    {0xF2297496},
 	    {0x485D66BB},
 	    {0x12445613},
 	    {0x1D476B22},
 	    {0x9F4A7757},
-	    {0x36FEC1A1},
+	    {0x36FEC1A1}, -- msp_mob1_goes_upstairs
 	    {0x76802FC6},
 	},
 	["msp_mob1_males_01"] = {
-	    {0x5DC67EBB},
-	    {0xEC9A8363},
-	    {0xC4A8F85E},
-	    {0x251E47B9},
-	    {0x46B5FF52},
-	    {0x177DA0E2},
+	    {0x5DC67EBB}, -- msp_mob1_alley_man_01
+	    {0xEC9A8363}, -- msp_mob1_coach_driver_01
+	    {0xC4A8F85E}, -- msp_mob1_coach_guy_01
+	    {0x251E47B9}, -- msp_mob1_helper_01
+	    {0x46B5FF52}, -- msp_mob1_orders_drink_01
+	    {0x177DA0E2}, -- msp_mob1_orders_drink_02
 	    {0x9B581AE9},
 	},
 	["msp_mob1_teens_01"] = {
-	    {0xA4F766CB},
-	    {0x5E4BD975},
-	    {0x907ABDD2},
-	    {0x39C8106E},
-	    {0x6C0FF4FD},
-	    {0x3175C4BF},
-	    {0xCEA600FD},
+	    {0xA4F766CB}, -- msp_mob1_ambusher_01
+	    {0x5E4BD975}, -- msp_mob1_ambusher_02
+	    {0x907ABDD2}, -- msp_mob1_ambusher_03
+	    {0x39C8106E}, -- msp_mob1_ambusher_04
+	    {0x6C0FF4FD}, -- msp_mob1_ambusher_05
+	    {0x3175C4BF}, -- msp_mob1_driver
+	    {0xCEA600FD}, -- msp_mob1_thief
 	},
 	["msp_mob3_females_01"] = {
-	    {0xAFC60DDC},
+	    {0xAFC60DDC}, -- msp_mob3_robbery_victim_01
 	},
 	["msp_mob3_males_01"] = {
-	    {0xAFC60DDC},
-	    {0x9D99697F},
+	    {0xAFC60DDC}, -- msp_mob3_robbery_victim_01
+	    {0x9D99697F}, -- msp_mob3_robbery_victim_02
 	    {0x1BF82F97},
 	},
 	["msp_mudtown3b_females_01"] = {
-	    {0x66A8C4F9},
-	    {0x185D285F},
-	    {0x0AC68D32},
-	    {0x3D6EF282},
-	    {0x2F65566F},
-	    {0xE221BBE9},
-	    {0xD3CF1F44},
-	    {0x482E8841},
-	    {0x5A7C2CDC},
-	    {0x04350EC3},
-	    {0xA1EE1952},
-	    {0x7592C090},
-	    {0x275FA42B},
-	    {0x5A2609B7},
-	    {0x8BCAED00},
-	    {0x4259DA1F},
-	    {0xF529BFBC},
-	    {0x16CB0302},
-	    {0x4784E475},
-	    {0x031B5A93},
+	    {0x66A8C4F9}, -- msp_mudtown3b_passenger_01
+	    {0x185D285F}, -- msp_mudtown3b_passenger_02
+	    {0x0AC68D32}, -- msp_mudtown3b_passenger_03
+	    {0x3D6EF282}, -- msp_mudtown3b_passenger_04
+	    {0x2F65566F}, -- msp_mudtown3b_passenger_05
+	    {0xE221BBE9}, -- msp_mudtown3b_passenger_06
+	    {0xD3CF1F44}, -- msp_mudtown3b_passenger_07
+	    {0x482E8841}, -- msp_mudtown3b_passenger_08
+	    {0x5A7C2CDC}, -- msp_mudtown3b_passenger_09
+	    {0x04350EC3}, -- msp_mudtown3b_passenger_10
+	    {0xA1EE1952}, -- msp_mudtown3b_wealthypassenger_01
+	    {0x7592C090}, -- msp_mudtown3b_wealthypassenger_02
+	    {0x275FA42B}, -- msp_mudtown3b_wealthypassenger_03
+	    {0x5A2609B7}, -- msp_mudtown3b_wealthypassenger_04
+	    {0x8BCAED00}, -- msp_mudtown3b_wealthypassenger_05
+	    {0x4259DA1F}, -- msp_mudtown3b_wealthypassenger_06
+	    {0xF529BFBC}, -- msp_mudtown3b_wealthypassenger_07
+	    {0x16CB0302}, -- msp_mudtown3b_wealthypassenger_08
+	    {0x4784E475}, -- msp_mudtown3b_wealthypassenger_09
+	    {0x031B5A93}, -- msp_mudtown3b_wealthypassenger_10
 	},
 	["msp_mudtown3b_males_01"] = {
-	    {0x66A8C4F9},
-	    {0x93E6AD06},
-	    {0x185D285F},
-	    {0x0AC68D32},
-	    {0x3D6EF282},
-	    {0x2F65566F},
-	    {0xE221BBE9},
-	    {0xD3CF1F44},
-	    {0x482E8841},
-	    {0x5A7C2CDC},
-	    {0xA1EE1952},
-	    {0x7592C090},
-	    {0x275FA42B},
-	    {0x5A2609B7},
-	    {0x8BCAED00},
-	    {0x4259DA1F},
-	    {0xF529BFBC},
-	    {0x16CB0302},
-	    {0x4784E475},
-	    {0x031B5A93},
+	    {0x66A8C4F9}, -- msp_mudtown3b_passenger_01
+	    {0x93E6AD06}, -- msp_mudtown3b_passenger_010
+	    {0x185D285F}, -- msp_mudtown3b_passenger_02
+	    {0x0AC68D32}, -- msp_mudtown3b_passenger_03
+	    {0x3D6EF282}, -- msp_mudtown3b_passenger_04
+	    {0x2F65566F}, -- msp_mudtown3b_passenger_05
+	    {0xE221BBE9}, -- msp_mudtown3b_passenger_06
+	    {0xD3CF1F44}, -- msp_mudtown3b_passenger_07
+	    {0x482E8841}, -- msp_mudtown3b_passenger_08
+	    {0x5A7C2CDC}, -- msp_mudtown3b_passenger_09
+	    {0xA1EE1952}, -- msp_mudtown3b_wealthypassenger_01
+	    {0x7592C090}, -- msp_mudtown3b_wealthypassenger_02
+	    {0x275FA42B}, -- msp_mudtown3b_wealthypassenger_03
+	    {0x5A2609B7}, -- msp_mudtown3b_wealthypassenger_04
+	    {0x8BCAED00}, -- msp_mudtown3b_wealthypassenger_05
+	    {0x4259DA1F}, -- msp_mudtown3b_wealthypassenger_06
+	    {0xF529BFBC}, -- msp_mudtown3b_wealthypassenger_07
+	    {0x16CB0302}, -- msp_mudtown3b_wealthypassenger_08
+	    {0x4784E475}, -- msp_mudtown3b_wealthypassenger_09
+	    {0x031B5A93}, -- msp_mudtown3b_wealthypassenger_10
 	},
 	["msp_mudtown3_males_01"] = {
-	    {0x889AF480},
+	    {0x889AF480}, -- msp_mudtown3_coach_driver_01
 	    {0x2694D0AF},
 	},
 	["msp_mudtown5_males_01"] = {
-	    {0xF4A49898},
-	    {0xC500C0EA},
-	    {0x7B322D4E},
-	    {0x7BD65731},
-	    {0x8A1AF3BA},
+	    {0xF4A49898}, -- msp_mud5_bankclerk_01
+	    {0xC500C0EA}, -- msp_mudtown5_guard_01
+	    {0x7B322D4E}, -- msp_mudtown5_guard_02
+	    {0x7BD65731}, -- msp_mudtown5_victim_01
+	    {0x8A1AF3BA}, -- msp_mudtown5_victim_02
 	},
 	["msp_native1_males_01"] = {
-	    {0xFCA21355},
-	    {0x2E8EF72E},
-	    {0xF49DE52E},
+	    {0xFCA21355}, -- msp_native1_ailing_native_01
+	    {0x2E8EF72E}, -- msp_native1_ailing_native_02
+	    {0xF49DE52E}, -- msp_native1_assistant_01
 	},
 	["msp_reverend1_males_01"] = {
-	    {0xFAED8EF2},
-	    {0x1C95D242},
-	    {0x86611F88},
-	    {0x257FB3A4},
+	    {0xFAED8EF2}, -- msp_reverend1_chatter_01
+	    {0x1C95D242}, -- msp_reverend1_chatter_02
+	    {0x86611F88}, -- msp_reverend1_farmer_01
+	    {0x257FB3A4}, -- msp_reverend1_fighter_01
 	},
 	["msp_saintdenis1_females_01"] = {
-	    {0x7FE82301},
-	    {0x95AA4E85},
-	    {0x74ED1344},
-	    {0xE65C7621},
-	    {0xC66A2C16},
-	    {0xD13741B0},
+	    {0x7FE82301}, -- msp_saintdenis1_customer_01
+	    {0x95AA4E85}, -- msp_saintdenis1_customer_02
+	    {0x74ED1344}, -- msp_saintdenis1_onthestreet_01
+	    {0xE65C7621}, -- msp_saintdenis1_onthestreet_02
+	    {0xC66A2C16}, -- msp_saintdenis1_runaway_01
+	    {0xD13741B0}, -- msp_saintdenis1_runaway_02
 	},
 	["msp_saintdenis1_males_01"] = {
-	    {0x526BC426},
-	    {0xB751FCE4},
-	    {0xA52D589B},
+	    {0x526BC426}, -- msp_saintdenis1_bank_manager
+	    {0xB751FCE4}, -- msp_saintdenis1_bankclerk_01
+	    {0xA52D589B}, -- msp_saintdenis1_bankclerk_02
 	    {0xC9E790DD},
-	    {0xAE2F2850},
-	    {0x7FE82301},
-	    {0x95AA4E85},
-	    {0xA396EA5E},
-	    {0x5CE5DD01},
-	    {0x6AA4787E},
-	    {0x725987E8},
-	    {0x74ED1344},
-	    {0xE65C7621},
-	    {0x989ADA9F},
-	    {0x87D0390A},
-	    {0xC66A2C16},
-	    {0xD13741B0},
+	    {0xAE2F2850}, -- msp_saintdenis1_crewman_01
+	    {0x7FE82301}, -- msp_saintdenis1_customer_01
+	    {0x95AA4E85}, -- msp_saintdenis1_customer_02
+	    {0xA396EA5E}, -- msp_saintdenis1_customer_03
+	    {0x5CE5DD01}, -- msp_saintdenis1_customer_04
+	    {0x6AA4787E}, -- msp_saintdenis1_customer_05
+	    {0x725987E8}, -- msp_saintdenis1_customer_06
+	    {0x74ED1344}, -- msp_saintdenis1_onthestreet_01
+	    {0xE65C7621}, -- msp_saintdenis1_onthestreet_02
+	    {0x989ADA9F}, -- msp_saintdenis1_onthestreet_03
+	    {0x87D0390A}, -- msp_saintdenis1_onthestreet_04
+	    {0xC66A2C16}, -- msp_saintdenis1_runaway_01
+	    {0xD13741B0}, -- msp_saintdenis1_runaway_02
 	},
 	["msp_saloon1_females_01"] = {
 	    {0xF2999000},
 	    {0x57750239},
-	    {0x5037D6FA},
-	    {0x95A59ACE},
-	    {0x5DBE7207},
-	    {0x8021089F},
-	    {0x9B86ED9B},
-	    {0x9794098D},
-	    {0x2979897E},
-	    {0xA2CC8FA2},
-	    {0x74C92020},
-	    {0x7811CFD0},
-	    {0x8B834D94},
-	    {0x44F91210},
-	    {0xE44C7F25},
-	    {0x8B76A519},
-	    {0x67028493},
-	    {0x2E26EFB5},
-	    {0xBDE8B25E},
-	    {0x1154D730},
-	    {0xE331FE38},
-	    {0x4D38434A},
+	    {0x5037D6FA}, -- msp_saloon1_whore_01
+	    {0x95A59ACE}, -- msp_saloon1_whore_01_orig
+	    {0x5DBE7207}, -- msp_saloon1_whore_02
+	    {0x8021089F}, -- msp_saloon1_whore_02_orig
+	    {0x9B86ED9B}, -- msp_saloon1_whore_03
+	    {0x9794098D}, -- msp_saloon1_whore_03_orig
+	    {0x2979897E}, -- msp_saloon1_whore_04
+	    {0xA2CC8FA2}, -- msp_saloon1_whore_04_orig
+	    {0x74C92020}, -- msp_saloon1_whore_05
+	    {0x7811CFD0}, -- msp_saloon1_whore_05_orig
+	    {0x8B834D94}, -- msp_saloon1_whore_06
+	    {0x44F91210}, -- msp_saloon1_whore_06_orig
+	    {0xE44C7F25}, -- msp_saloon1_whore_07
+	    {0x8B76A519}, -- msp_saloon1_whore_07_orig
+	    {0x67028493}, -- msp_saloon1_whore_08
+	    {0x2E26EFB5}, -- msp_saloon1_whore_08_orig
+	    {0xBDE8B25E}, -- msp_saloon1_whore_09
+	    {0x1154D730}, -- msp_saloon1_whore_09_orig
+	    {0xE331FE38}, -- msp_saloon1_whore_10
+	    {0x4D38434A}, -- msp_saloon1_whore_10_orig
 	},
 	["msp_saloon1_males_01"] = {
-	    {0xEAAFCB7E},
-	    {0xDC30EB31},
-	    {0xD3BD1781},
-	    {0xAC358357},
-	    {0x6C49A4BD},
-	    {0x415E3BF0},
-	    {0x4176F96B},
-	    {0x4F77D823},
-	    {0xEDB703AE},
-	    {0x537CE02D},
-	    {0xCC4263FB},
-	    {0xE5FA852A},
-	    {0xAF16225F},
-	    {0xF838A9A6},
-	    {0xC72D76C4},
-	    {0x09F44D1D},
-	    {0xE3FCA5EC},
-	    {0xCE1C0152},
-	    {0x7A6663FE},
+	    {0xEAAFCB7E}, -- msp_saloon1_barguy_01
+	    {0xDC30EB31}, -- msp_saloon1_barguy_01_orig
+	    {0xD3BD1781}, -- msp_saloon1_bartender
+	    {0xAC358357}, -- msp_saloon1_bartender_orig
+	    {0x6C49A4BD}, -- msp_saloon1_drunk_01
+	    {0x415E3BF0}, -- msp_saloon1_labor_01
+	    {0x4176F96B}, -- msp_saloon1_labor_01_orig
+	    {0x4F77D823}, -- msp_saloon1_labor_02
+	    {0xEDB703AE}, -- msp_saloon1_labor_02_orig
+	    {0x537CE02D}, -- msp_saloon1_labor_03
+	    {0xCC4263FB}, -- msp_saloon1_labor_03_orig
+	    {0xE5FA852A}, -- msp_saloon1_labor_04
+	    {0xAF16225F}, -- msp_saloon1_labor_04_orig
+	    {0xF838A9A6}, -- msp_saloon1_labor_05
+	    {0xC72D76C4}, -- msp_saloon1_labor_05_orig
+	    {0x09F44D1D}, -- msp_saloon1_labor_06
+	    {0xE3FCA5EC}, -- msp_saloon1_labor_06_orig
+	    {0xCE1C0152}, -- msp_saloon1_pianist
+	    {0x7A6663FE}, -- msp_saloon1_pianist_orig
 	    {0xF2999000},
 	    {0x57750239},
 	    {0x199CA1D6},
@@ -4889,151 +4889,151 @@ local metaped_outfits = {
 	    {0x4C745182},
 	},
 	["msp_smuggler2_males_01"] = {
-	    {0x23FC094E},
-	    {0x4AD356FC},
+	    {0x23FC094E}, -- msp_smuggler2_smuggler_01
+	    {0x4AD356FC}, -- msp_smuggler2_smuggler_02
 	},
 	["msp_trainrobbery2_males_01"] = {
-	    {0x257658CA},
-	    {0x57F23DC1},
-	    {0x6BFB65D3},
-	    {0x5E704ABD},
+	    {0x257658CA}, -- trainrobbery2_guard_01
+	    {0x57F23DC1}, -- trainrobbery2_guard_02
+	    {0x6BFB65D3}, -- trainrobbery2_guard_03
+	    {0x5E704ABD}, -- trainrobbery2_guard_04
 	},
 	["msp_trelawny1_males_01"] = {
-	    {0x281A24E9},
-	    {0x18F886A6},
-	    {0x46BF6233},
-	    {0xA774A39C},
-	    {0x9D3E8F30},
+	    {0x281A24E9}, -- msp_trelawny1_bountyhunter_01
+	    {0x18F886A6}, -- msp_trelawny1_bountyhunter_02
+	    {0x46BF6233}, -- msp_trelawny1_bountyhunter_03
+	    {0xA774A39C}, -- msp_trelawny1_bountyhunter_04
+	    {0x9D3E8F30}, -- msp_trelawny1_bountyhunter_05
 	},
 	["msp_utopia1_males_01"] = {
-	    {0xACFF04FA},
-	    {0xC0352B66},
-	    {0xDA11DF1F},
-	    {0xDABAE071},
-	    {0x085B3BB1},
-	    {0x59FF5EE4},
-	    {0x23F9F2EE},
-	    {0xF5A8164B},
-	    {0x3B402166},
-	    {0xC38132DE},
+	    {0xACFF04FA}, -- msp_utopia1_local_01
+	    {0xC0352B66}, -- msp_utopia1_local_02
+	    {0xDA11DF1F}, -- msp_utopia1_local_03
+	    {0xDABAE071}, -- msp_utopia1_local_04
+	    {0x085B3BB1}, -- msp_utopia1_local_05
+	    {0x59FF5EE4}, -- msp_utopia1_local_06
+	    {0x23F9F2EE}, -- msp_utopia1_local_07
+	    {0xF5A8164B}, -- msp_utopia1_local_08
+	    {0x3B402166}, -- msp_utopia1_local_09
+	    {0xC38132DE}, -- msp_utopia1_local_10
 	},
 	["msp_winter4_males_01"] = {
-	    {0xB8AE3BFD},
+	    {0xB8AE3BFD}, -- msp_winter4_engineer_01
 	},
 	["player_three"] = {
-	    {0xEBC1E19B},
-	    {0xF5237D38},
-	    {0xE360D9B3},
-	    {0xFEC39078},
-	    {0x64BA68C8},
-	    {0x3509A546},
-	    {0x25F69F73},
-	    {0x0A2EA4A7},
-	    {0xF5110337},
-	    {0x91BD76E9},
-	    {0x824A186F},
-	    {0x19634310},
-	    {0x4A170889},
-	    {0xBE7CEFA8},
-	    {0x9CD74A53},
-	    {0x00B691B3},
-	    {0x2E092E90},
-	    {0xBC53C2F6},
-	    {0xE14F9D0A},
-	    {0x1691BD69},
-	    {0xEB2D7404},
-	    {0x69D8A6F0},
-	    {0x4914B685},
-	    {0x283B4897},
-	    {0x3E44B3F9},
-	    {0x6D4F0040},
-	    {0x074EABA5},
-	    {0x7C967F6E},
-	    {0x93A4B224},
-	    {0xA580CC18},
-	    {0x9BE7CC59},
-	    {0x3552809B},
-	    {0x79155250},
+	    {0xEBC1E19B}, -- meta_outfit_beechers_working
+	    {0xF5237D38}, -- meta_outfit_dressing_v01
+	    {0xE360D9B3}, -- meta_outfit_dressing_v02
+	    {0xFEC39078}, -- meta_outfit_dressing_v04
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x3509A546}, -- meta_outfit_endless_summer_gunbelt
+	    {0x25F69F73}, -- meta_outfit_endless_summer_labor
+	    {0x0A2EA4A7}, -- meta_outfit_endless_summer_labor_alt_001
+	    {0xF5110337}, -- meta_outfit_endless_summer_labor_alt_001_no_apron
+	    {0x91BD76E9}, -- meta_outfit_endless_summer_labor_alt_001_no_equip
+	    {0x824A186F}, -- meta_outfit_endless_summer_labor_alt_001_no_equip_jacket
+	    {0x19634310}, -- meta_outfit_endless_summer_labor_alt_002
+	    {0x4A170889}, -- meta_outfit_endless_summer_labor_alt_002_no_apron
+	    {0xBE7CEFA8}, -- meta_outfit_endless_summer_labor_alt_002_no_equip
+	    {0x9CD74A53}, -- meta_outfit_endless_summer_labor_alt_002_no_equip_jacket
+	    {0x00B691B3}, -- meta_outfit_endless_summer_labor_alt_003
+	    {0x2E092E90}, -- meta_outfit_endless_summer_labor_alt_003_no_apron
+	    {0xBC53C2F6}, -- meta_outfit_endless_summer_labor_alt_003_no_equip
+	    {0xE14F9D0A}, -- meta_outfit_endless_summer_labor_alt_003_no_equip_jacket
+	    {0x1691BD69}, -- meta_outfit_endless_summer_labor_alt_004
+	    {0xEB2D7404}, -- meta_outfit_endless_summer_labor_alt_004_no_apron
+	    {0x69D8A6F0}, -- meta_outfit_endless_summer_labor_alt_004_no_equip
+	    {0x4914B685}, -- meta_outfit_endless_summer_labor_no_apron
+	    {0x283B4897}, -- meta_outfit_endless_summer_labor_no_equip
+	    {0x3E44B3F9}, -- meta_outfit_endless_summer_labor_no_equip_jacket
+	    {0x6D4F0040}, -- meta_outfit_es_cold_weather
+	    {0x074EABA5}, -- meta_outfit_gunslinger
+	    {0x7C967F6E}, -- meta_outfit_gunslinger_no_vest
+	    {0x93A4B224}, -- meta_outfit_nude
+	    {0xA580CC18}, -- meta_outfit_rancher
+	    {0x9BE7CC59}, -- meta_outfit_rancher_alt
+	    {0x3552809B}, -- meta_outfit_rancher_alt_001
+	    {0x79155250}, -- meta_outfit_wedding
 	},
 	["player_zero"] = {
-	    {0xDA5BCCE3},
+	    {0xDA5BCCE3}, -- meta_dalt_001_outfit
 	    {0x13C4805A}, -- META_OUTFIT_COLD_WEATHER
-	    {0xD07C121B},
+	    {0xD07C121B}, -- meta_outfit_cold_weather_opencoat
 	    {0xA6CB81F9}, -- META_OUTFIT_COOL_WEATHER
-	    {0xF71469BB},
-	    {0x452C7652},
-	    {0xDB2CEFC1},
-	    {0xB5247D2D},
-	    {0xA2C8D876},
-	    {0x6DB65C82},
-	    {0x63DC8E8E},
-	    {0x3AFBC67A},
-	    {0x2AF0D6B0},
-	    {0xA9C74868},
-	    {0x93A4B224},
-	    {0xBBA1C53D},
-	    {0xF1344FDA},
-	    {0xEBC710E7},
-	    {0xFD336722},
-	    {0x23E4F2B6},
-	    {0xE912786E},
-	    {0xDACBDBE1},
-	    {0xAD848153},
-	    {0x1209CA5C},
-	    {0x07C7B5D8},
-	    {0x9F204EAA},
-	    {0xD2ABF50A},
-	    {0x049D58F0},
-	    {0xABD02743},
-	    {0xBA21C3E6},
-	    {0x16527C4A},
-	    {0xAFE1B09A},
-	    {0xC417D90E},
-	    {0x98BC0257},
-	    {0x31833067},
-	    {0x8B176392},
-	    {0x7D05C76F},
-	    {0x6EA2AAA9},
-	    {0xD1F4F14C},
-	    {0xC43F55E1},
-	    {0xB58A3877},
-	    {0x7B4D451E},
-	    {0x8998E1B5},
-	    {0x65EF9A63},
-	    {0x6C05A68F},
-	    {0xA11E10C7},
-	    {0x60488F1D},
-	    {0xCBD3E632},
-	    {0xE6309FBF},
-	    {0x3F835263},
-	    {0x2AEEA93A},
-	    {0xFD20CD9F},
-	    {0xA99DA7B6},
-	    {0x54757D4F},
-	    {0x5762032C},
-	    {0x89A8E7B9},
-	    {0x4ECCE5D6},
-	    {0xA9C99BCE},
-	    {0x4135BC61},
-	    {0xE4502E16},
-	    {0x6C5758F2},
-	    {0xA740427A},
-	    {0x4E4FD715},
-	    {0x216F4AEB},
-	    {0x7803D75B},
-	    {0xDCE87481},
-	    {0x6FBC015D},
-	    {0x48B4DB25},
-	    {0x1E4D8657},
-	    {0x8C12E1E0},
-	    {0x81E0CD7C},
-	    {0xE1AE8D1A},
-	    {0x21444C76},
-	    {0xCBA0A12C},
+	    {0xF71469BB}, -- meta_outfit_fancy_suit
+	    {0x452C7652}, -- meta_outfit_heist_high_honor
+	    {0xDB2CEFC1}, -- meta_outfit_heist_low_honor
+	    {0xB5247D2D}, -- meta_outfit_heist_low_honor_ship_001
+	    {0xA2C8D876}, -- meta_outfit_heist_low_honor_ship_002
+	    {0x6DB65C82}, -- meta_outfit_hot_weather
+	    {0x63DC8E8E}, -- meta_outfit_island_clothes
+	    {0x3AFBC67A}, -- meta_outfit_island_holster
+	    {0x2AF0D6B0}, -- meta_outfit_island_shackles
+	    {0xA9C74868}, -- meta_outfit_legendseast
+	    {0x93A4B224}, -- meta_outfit_nude
+	    {0xBBA1C53D}, -- meta_outfit_odriscolls_3
+	    {0xF1344FDA}, -- meta_outfit_police
+	    {0xEBC710E7}, -- meta_outfit_robbery
+	    {0xFD336722}, -- meta_outfit_sonyexclusive
+	    {0x23E4F2B6}, -- meta_outfit_special_edition
+	    {0xE912786E}, -- meta_outfit_wardrobe_items_001
+	    {0xDACBDBE1}, -- meta_outfit_wardrobe_items_002
+	    {0xAD848153}, -- meta_outfit_wardrobe_items_003
+	    {0x1209CA5C}, -- meta_outfit_wardrobe_items_005
+	    {0x07C7B5D8}, -- meta_outfit_wardrobe_items_006
+	    {0x9F204EAA}, -- meta_wearable_component_moneybags
+	    {0xD2ABF50A}, -- shop_outfit_002
+	    {0x049D58F0}, -- shop_outfit_003
+	    {0xABD02743}, -- shop_outfit_007
+	    {0xBA21C3E6}, -- shop_outfit_008
+	    {0x16527C4A}, -- shop_outfit_009
+	    {0xAFE1B09A}, -- shop_outfit_014
+	    {0xC417D90E}, -- shop_outfit_015
+	    {0x98BC0257}, -- shop_outfit_017
+	    {0x31833067}, -- shop_outfit_020
+	    {0x8B176392}, -- shop_outfit_021
+	    {0x7D05C76F}, -- shop_outfit_022
+	    {0x6EA2AAA9}, -- shop_outfit_023
+	    {0xD1F4F14C}, -- shop_outfit_025
+	    {0xC43F55E1}, -- shop_outfit_026
+	    {0xB58A3877}, -- shop_outfit_027
+	    {0x7B4D451E}, -- shop_outfit_031
+	    {0x8998E1B5}, -- shop_outfit_032
+	    {0x65EF9A63}, -- shop_outfit_033
+	    {0x6C05A68F}, -- shop_outfit_034
+	    {0xA11E10C7}, -- shop_outfit_036
+	    {0x60488F1D}, -- shop_outfit_037
+	    {0xCBD3E632}, -- shop_outfit_039
+	    {0xE6309FBF}, -- shop_outfit_042
+	    {0x3F835263}, -- shop_outfit_045
+	    {0x2AEEA93A}, -- shop_outfit_047
+	    {0xFD20CD9F}, -- shop_outfit_048
+	    {0xA99DA7B6}, -- shop_outfit_050
+	    {0x54757D4F}, -- shop_outfit_052
+	    {0x5762032C}, -- shop_outfit_056
+	    {0x89A8E7B9}, -- shop_outfit_057
+	    {0x4ECCE5D6}, -- shop_outfit_060
+	    {0xA9C99BCE}, -- shop_outfit_061
+	    {0x4135BC61}, -- trapper_outfit_desert_a
+	    {0xE4502E16}, -- trapper_outfit_lgd_bear
+	    {0x6C5758F2}, -- trapper_outfit_lgd_buck
+	    {0xA740427A}, -- trapper_outfit_lgd_buffalo_beaver_boar
+	    {0x4E4FD715}, -- trapper_outfit_lgd_cougar_wolf
+	    {0x216F4AEB}, -- trapper_outfit_lgd_coyote_pronghorn
+	    {0x7803D75B}, -- trapper_outfit_lgd_gator_panther
+	    {0xDCE87481}, -- trapper_outfit_lgd_moose_ram
+	    {0x6FBC015D}, -- trapper_outfit_lgd_whtbufalo_elk
+	    {0x48B4DB25}, -- trapper_outfit_outlaw_a
+	    {0x1E4D8657}, -- trapper_outfit_outlaw_b
+	    {0x8C12E1E0}, -- trapper_outfit_outlaw_c
+	    {0x81E0CD7C}, -- trapper_outfit_outlaw_d
+	    {0xE1AE8D1A}, -- trapper_outfit_outlaw_e
+	    {0x21444C76}, -- trapper_outfit_rnch_sheep_a
+	    {0xCBA0A12C}, -- trapper_outfit_rnch_sheep_b
 
 	},
 	["rces_abigail3_females_01"] = {
-	    {0x87B07209},
+	    {0x87B07209}, -- rces_abigail3_attractive_woman
 	    {0x9139BF32},
 	},
 	["rces_abigail3_males_01"] = {
@@ -5041,197 +5041,197 @@ local metaped_outfits = {
 	},
 	["rces_beechers1_males_01"] = {
 	    {0x2278725E},
-	    {0x49FB0D41},
-	    {0xB464E213},
-	    {0xBECB76C8},
+	    {0x49FB0D41}, -- rces_beechers1_squater_01
+	    {0xB464E213}, -- rces_beechers1_squater_02
+	    {0xBECB76C8}, -- rces_beechers1_squater_03
 	},
 	["rces_evelynmiller_males_01"] = {
-	    {0xCC05FA0B},
-	    {0xBB5358A6},
-	    {0xADBABD75},
+	    {0xCC05FA0B}, -- rces_evelynmiller_hunter_01
+	    {0xBB5358A6}, -- rces_evelynmiller_hunter_02
+	    {0xADBABD75}, -- rces_evelynmiller_hunter_03
 	},
 	["rcsp_beauandpenelope1_females_01"] = {
-	    {0x7097A28C},
-	    {0x627D0657},
-	    {0xE1F1853E},
-	    {0xDB7F785A},
-	    {0xCD3DDBD7},
-	    {0xB8DC3314},
-	    {0x38E9B32D},
-	    {0x2B2417A2},
-	    {0x0582CC60},
-	    {0xDA6304E1},
-	    {0xA7869F29},
-	    {0xB9C7C3AB},
-	    {0x12F3F602},
-	    {0x26881D76},
-	    {0xEE602CDB},
-	    {0x00A1515D},
+	    {0x7097A28C}, -- rcsp_beauandpenelope1_protester_01
+	    {0x627D0657}, -- rcsp_beauandpenelope1_protester_02
+	    {0xE1F1853E}, -- rcsp_beauandpenelope1_protester_03
+	    {0xDB7F785A}, -- rcsp_beauandpenelope1_protester_04
+	    {0xCD3DDBD7}, -- rcsp_beauandpenelope1_protester_05
+	    {0xB8DC3314}, -- rcsp_beauandpenelope1_protester_06
+	    {0x38E9B32D}, -- rcsp_beauandpenelope1_protester_07
+	    {0x2B2417A2}, -- rcsp_beauandpenelope1_protester_08
+	    {0x0582CC60}, -- rcsp_beauandpenelope1_protester_09
+	    {0xDA6304E1}, -- rcsp_beauandpenelope1_protester_10
+	    {0xA7869F29}, -- rcsp_beauandpenelope1_protester_11
+	    {0xB9C7C3AB}, -- rcsp_beauandpenelope1_protester_12
+	    {0x12F3F602}, -- rcsp_beauandpenelope1_protester_13
+	    {0x26881D76}, -- rcsp_beauandpenelope1_protester_14
+	    {0xEE602CDB}, -- rcsp_beauandpenelope1_protester_15
+	    {0x00A1515D}, -- rcsp_beauandpenelope1_protester_16
 	},
 	["rcsp_beauandpenelope_males_01"] = {
-	    {0x3EE620FE},
-	    {0x53744A1A},
-	    {0x6359E9E5},
-	    {0xF9C016B3},
-	    {0xDFDD285B},
+	    {0x3EE620FE}, -- rcsp_beauandpenelope_heckler_01
+	    {0x53744A1A}, -- rcsp_beauandpenelope_heckler_02
+	    {0x6359E9E5}, -- rcsp_beauandpenelope_heckler_03
+	    {0xF9C016B3}, -- rcsp_beauandpenelope_heckler_04
+	    {0xDFDD285B}, -- rcsp_beauandpenelope_sweeper
 	},
 	["rcsp_calderon_males_01"] = {
-	    {0x6DCB3A60},
-	    {0x49BB56FA},
-	    {0x5769F257},
+	    {0x6DCB3A60}, -- rcsp_calderon_pawnbroker_01
+	    {0x49BB56FA}, -- rcsp_calderon_slave_01
+	    {0x5769F257}, -- rcsp_calderon_slave_02
 	},
 	["rcsp_calderonstage2_males_01"] = {
-	    {0xADA3BABD},
-	    {0x1920D4AE},
+	    {0xADA3BABD}, -- rcsp_calderonstage2_injuredman_01
+	    {0x1920D4AE}, -- rcsp_calderonstage2_victim_01
 	},
 	["rcsp_calderonstage2_teens_01"] = {
-	    {0x43159263},
-	    {0x54943560},
-	    {0x25FFD834},
+	    {0x43159263}, -- rcsp_calderonstage2_kid_01
+	    {0x54943560}, -- rcsp_calderonstage2_kid_02
+	    {0x25FFD834}, -- rcsp_calderonstage2_kid_03
 	},
 	["rcsp_calloway_males_01"] = {
 	    {0x1258F037},
-	    {0x1B093667},
-	    {0x076B8F2C},
-	    {0x39B2F3BA},
-	    {0x29F05435},
+	    {0x1B093667}, -- rcsp_calloway_outlaw_01
+	    {0x076B8F2C}, -- rcsp_calloway_outlaw_02
+	    {0x39B2F3BA}, -- rcsp_calloway_outlaw_03
+	    {0x29F05435}, -- rcsp_calloway_outlaw_04
 	},
 	["rcsp_coachrobbery_males_01"] = {
-	    {0xC3AB74F0},
-	    {0x56F9884B},
-	    {0x85971512},
-	    {0x23BD6B0A},
+	    {0xC3AB74F0}, -- rcsp_coachrobbery_alden
+	    {0x56F9884B}, -- rcsp_coachrobbery_driver_01
+	    {0x85971512}, -- rcsp_coachrobbery_passenger_01
+	    {0x23BD6B0A}, -- rcsp_coachrobbery_shotgun_01
 	},
 	["rcsp_crackpot_females_01"] = {
-	    {0xB5B012F4},
-	    {0x26FF7591},
+	    {0xB5B012F4}, -- rcsp_crackpot_investor_01
+	    {0x26FF7591}, -- rcsp_crackpot_investor_02
 	},
 	["rcsp_crackpot_males_01"] = {
-	    {0xE875573D},
-	    {0xF701F456},
-	    {0xCA88AA24},
-	    {0xB5B012F4},
+	    {0xE875573D}, -- rcsp_crackpot_assistant_01
+	    {0xF701F456}, -- rcsp_crackpot_assistant_02
+	    {0xCA88AA24}, -- rcsp_crackpot_heckler_01
+	    {0xB5B012F4}, -- rcsp_crackpot_investor_01
 	},
 	["rcsp_creole_males_01"] = {
 	    {0xBB273C9C},
 	},
 	["rcsp_dutch1_males_01"] = {
 	    {0x076F549D},
-	    {0x2C6DF258},
-	    {0xC32F1FDC},
-	    {0xD0DCBB37},
-	    {0xC2341DCA},
-	    {0xCFA1B8A5},
-	    {0xD6E8C733},
-	    {0xE4D76310},
+	    {0x2C6DF258}, -- rcsp_dutch1_outlaw_01
+	    {0xC32F1FDC}, -- rcsp_dutch1_outlaw_02
+	    {0xD0DCBB37}, -- rcsp_dutch1_outlaw_03
+	    {0xC2341DCA}, -- rcsp_dutch1_outlaw_04
+	    {0xCFA1B8A5}, -- rcsp_dutch1_outlaw_05
+	    {0xD6E8C733}, -- rcsp_dutch1_outlaw_06
+	    {0xE4D76310}, -- rcsp_dutch1_outlaw_07
 	},
 	["rcsp_dutch3_males_01"] = {
-	    {0x151956B3},
+	    {0x151956B3}, -- rcsp_dutch3_ediths_john
 	},
 	["rcsp_edithdownes2_males_01"] = {
-	    {0x7F286F4F},
-	    {0x9211E92A},
+	    {0x7F286F4F}, -- rcsp_edithdownes2_bodyguard_01
+	    {0x9211E92A}, -- rcsp_edithdownes2_restraining_miner_01
 	},
 	["rcsp_formyart_females_01"] = {
-	    {0x44B75C7E},
-	    {0x6743A196},
-	    {0x585E03CB},
-	    {0x8ACF68AD},
-	    {0x0DB3EE74},
-	    {0x306833E0},
+	    {0x44B75C7E}, -- rcsp_formyart_guest_01
+	    {0x6743A196}, -- rcsp_formyart_guest_02
+	    {0x585E03CB}, -- rcsp_formyart_guest_03
+	    {0x8ACF68AD}, -- rcsp_formyart_guest_04
+	    {0x0DB3EE74}, -- rcsp_formyart_guest_05
+	    {0x306833E0}, -- rcsp_formyart_guest_06
 	},
 	["rcsp_formyart_males_01"] = {
-	    {0x44B75C7E},
-	    {0x6743A196},
-	    {0x585E03CB},
-	    {0x8ACF68AD},
-	    {0x0DB3EE74},
-	    {0x306833E0},
-	    {0x2116953D},
-	    {0x53C5FA9B},
-	    {0xE76821D9},
-	    {0xF3D9CB74},
+	    {0x44B75C7E}, -- rcsp_formyart_guest_01
+	    {0x6743A196}, -- rcsp_formyart_guest_02
+	    {0x585E03CB}, -- rcsp_formyart_guest_03
+	    {0x8ACF68AD}, -- rcsp_formyart_guest_04
+	    {0x0DB3EE74}, -- rcsp_formyart_guest_05
+	    {0x306833E0}, -- rcsp_formyart_guest_06
+	    {0x2116953D}, -- rcsp_formyart_guest_07
+	    {0x53C5FA9B}, -- rcsp_formyart_guest_08
+	    {0xE76821D9}, -- rcsp_formyart_guest_09
+	    {0xF3D9CB74}, -- rcsp_formyart_guest_10
 	},
 	["rcsp_gunslingerduel4_males_01"] = {
-	    {0xE4300C8E},
-	    {0xC5E24F87},
-	    {0xD73B7239},
-	    {0xC094C4F0},
+	    {0xE4300C8E}, -- rcsp_gunslingerduel4_doorman_01
+	    {0xC5E24F87}, -- rcsp_gunslingerduel4_gambler_01
+	    {0xD73B7239}, -- rcsp_gunslingerduel4_gambler_02
+	    {0xC094C4F0}, -- rcsp_gunslingerduel4_gambler_03
 	},
 	["rcsp_herekittykitty_males_01"] = {
-	    {0x3CE8BFBB},
-	    {0xF293AB12},
+	    {0x3CE8BFBB}, -- rcsp_herekittykitty_farmhand_01
+	    {0xF293AB12}, -- rcsp_herekittykitty_farmhand_02
 	},
 	["rcsp_hunting1_males_01"] = {
-	    {0x9E34A60F},
+	    {0x9E34A60F}, -- rcsp_hunting1_stableboy_01
 	    {0x6F08E078},
 	},
 	["rcsp_mrmayor_males_01"] = {
 	    {0x3C775446},
 	},
 	["rcsp_native1s2_males_01"] = {
-	    {0x52199C27},
-	    {0xE9E115AC},
-	    {0xD804F230},
-	    {0xA6C78FB6},
-	    {0xFD2D7451},
+	    {0x52199C27}, -- rcsp_native1s2_ckt_foreman_01
+	    {0xE9E115AC}, -- rcsp_native1s2_stealthworker_01
+	    {0xD804F230}, -- rcsp_native1s2_stealthworker_02
+	    {0xA6C78FB6}, -- rcsp_native1s2_stealthworker_03
+	    {0xFD2D7451}, -- rcsp_native1s2_wagon_driver_01
 	},
 	["rcsp_native_americanfathers_males_01"] = {
-	    {0xC937AB49},
+	    {0xC937AB49}, -- rcsp_native_americanfathers_affairsofficer_01
 	},
 	["rcsp_oddfellows_males_01"] = {
-	    {0x64820B3B},
+	    {0x64820B3B}, -- rcsp_oddfellows_bartender_01
 	},
 	["rcsp_odriscolls2_females_01"] = {
-	    {0x94A080AE},
-	    {0xA6732453},
-	    {0xF938C9E1},
+	    {0x94A080AE}, -- rcsp_odriscolls2_prostitute_01
+	    {0xA6732453}, -- rcsp_odriscolls2_prostitute_02
+	    {0xF938C9E1}, -- rcsp_odriscolls2_prostitute_03
 	},
 	["rcsp_poisonedwell_females_01"] = {
-	    {0xC791CD26},
-	    {0x4334C46E},
-	    {0x356ECE76},
-	    {0x7C56DC4D},
+	    {0xC791CD26}, -- rcsp_poisonedwell_s2_woman_01
+	    {0x4334C46E}, -- rcsp_poisonedwell_s2_woman_02
+	    {0x356ECE76}, -- rcsp_poisonedwell_s5_woman_01
+	    {0x7C56DC4D}, -- rcsp_poisonedwell_s5_woman_02
 	},
 	["rcsp_poisonedwell_males_01"] = {
-	    {0x86343138},
-	    {0xD75A5383},
-	    {0xB4B10E31},
-	    {0xC8FD1ECF},
-	    {0xD81FBD14},
-	    {0x5592B7FC},
+	    {0x86343138}, -- rcsp_poisonedwell_s5_man_01
+	    {0xD75A5383}, -- rcsp_poisonedwell_s5_man_02
+	    {0xB4B10E31}, -- rcsp_poisonedwell_s5_man_03
+	    {0xC8FD1ECF}, -- rcsp_poisonedwell_villager_01
+	    {0xD81FBD14}, -- rcsp_poisonedwell_villager_02
+	    {0x5592B7FC}, -- rcsp_poisonedwell_villager_03
 	},
 	["rcsp_poisonedwell_teens_01"] = {
-	    {0x0A9B2D7F},
-	    {0x18A8C99A},
+	    {0x0A9B2D7F}, -- rcsp_poisonedwell_kid_01
+	    {0x18A8C99A}, -- rcsp_poisonedwell_kid_02
 	},
 	["rcsp_ridethelightning_females_01"] = {
-	    {0x88C5B855},
-	    {0x6EA5C2AE},
+	    {0x88C5B855}, -- rcsp_ridethelightning_commenter_01
+	    {0x6EA5C2AE}, -- rcsp_ridethelightning_hostage_01
 	},
 	["rcsp_ridethelightning_males_01"] = {
-	    {0x88C5B855},
+	    {0x88C5B855}, -- rcsp_ridethelightning_commenter_01
 	},
 	["rcsp_sadie1_males_01"] = {
 	    {0xB452EEA1},
 	    {0x9D6B1716},
 	    {0x3AD8FF21},
-	    {0x66BB3822},
+	    {0x66BB3822}, -- rcsp_sadie1_shop_helper
 	},
 	["rcsp_slavecatcher_males_01"] = {
-	    {0x145E4848},
-	    {0x6C667857},
+	    {0x145E4848}, -- rcsp_slavecatcher_hobo_01
+	    {0x6C667857}, -- rcsp_slavecatcher_hobo_02
 	},
 	["re_animalattack_females_01"] = {
-	    {0x033D9C56},
+	    {0x033D9C56}, -- re_animalattack_mountains_01
 	},
 	["re_animalattack_males_01"] = {
-	    {0x9C18D843},
-	    {0x033D9C56},
+	    {0x9C18D843}, -- re_animalattack_foothills_01
+	    {0x033D9C56}, -- re_animalattack_mountains_01
 	},
 	["re_animalmauling_males_01"] = {
-	    {0xFF58B3F5},
-	    {0xF1021748},
+	    {0xFF58B3F5}, -- re_animalmauling_01
+	    {0xF1021748}, -- re_animalmauling_02
 	},
 	["re_approach_males_01"] = {
 	    {0xF85EACC9},
@@ -5248,8 +5248,8 @@ local metaped_outfits = {
 	    {0xE2C32A88},
 	},
 	["re_burningbodies_males_01"] = {
-	    {0xCA21E098},
-	    {0xF73D7113},
+	    {0xCA21E098}, -- re_burningbodies_undertaker_01
+	    {0xF73D7113}, -- re_burningbodies_undertaker_01_alt
 	},
 	["re_checkpoint_males_01"] = {
 	    {0xBD9258D3},
@@ -5268,21 +5268,21 @@ local metaped_outfits = {
 	    {0x7506A31B},
 	},
 	["re_consequence_males_01"] = {
-	    {0x69AD4738},
-	    {0x9049146B},
-	    {0x7D999A6C},
-	    {0x8C43B7C0},
-	    {0xFCB8BA03},
-	    {0xC630CCF4},
-	    {0x2D143DC8},
-	    {0x16321004},
+	    {0x69AD4738}, -- re_consequence_beartrap_friend_01
+	    {0x9049146B}, -- re_consequence_beartrap_friend_02
+	    {0x7D999A6C}, -- re_consequence_beartrap_victim_01
+	    {0x8C43B7C0}, -- re_consequence_beartrap_victim_02
+	    {0xFCB8BA03}, -- re_consequence_snakebite_friend_01
+	    {0xC630CCF4}, -- re_consequence_snakebite_friend_02
+	    {0x2D143DC8}, -- re_consequence_snakebite_victim_01
+	    {0x16321004}, -- re_consequence_snakebite_victim_02
 	},
 	["re_corpsecart_females_01"] = {
-	    {0xC78B4CE6},
+	    {0xC78B4CE6}, -- re_corpsecart_asb_corpse_01
 	},
 	["re_corpsecart_males_01"] = {
-	    {0xC78B4CE6},
-	    {0xD5C5E95B},
+	    {0xC78B4CE6}, -- re_corpsecart_asb_corpse_01
+	    {0xD5C5E95B}, -- re_corpsecart_asb_corpse_02
 	},
 	["re_crashedwagon_males_01"] = {
 	    {0x086DEC71},
@@ -5308,26 +5308,26 @@ local metaped_outfits = {
 	    {0x097FF9C8},
 	},
 	["re_deadbodies_males_01"] = {
-	    {0xC9149F50},
-	    {0xA1B6229A},
+	    {0xC9149F50}, -- re_deadbodies_armdriver_01
+	    {0xA1B6229A}, -- re_deadbodies_armdriver_sick_01
 	},
 	["re_deadjohn_females_01"] = {
-	    {0xE700CC19},
+	    {0xE700CC19}, -- re_deadjohn_val_female_01
 	},
 	["re_deadjohn_males_01"] = {
-	    {0x254ABF92},
-	    {0x4E9E123C},
+	    {0x254ABF92}, -- re_deadjohn_val_male_01
+	    {0x4E9E123C}, -- re_deadjohn_val_male_02
 	},
 	["re_disabledbeggar_males_01"] = {
-	    {0xE4CD8C29},
-	    {0x0F5EE14B},
-	    {0x416F30AA},
-	    {0x12B45331},
-	    {0x20E36F8F},
+	    {0xE4CD8C29}, -- re_disabledbeggar_nbx_male_01
+	    {0x0F5EE14B}, -- re_disabledbeggar_nbx_male_02
+	    {0x416F30AA}, -- re_disabledbeggar_nbx_male_02b
+	    {0x12B45331}, -- re_disabledbeggar_nbx_male_02c
+	    {0x20E36F8F}, -- re_disabledbeggar_nbx_male_02d
 	},
 	["re_domesticdispute_females_01"] = {
-	    {0xAE37E2BF},
-	    {0x2FB9EE35},
+	    {0xAE37E2BF}, -- re_domesticdispute_asbwoman_01
+	    {0x2FB9EE35}, -- re_domesticdispute_rhdwoman_01
 	},
 	["re_domesticdispute_males_01"] = {
 	    {0x0C371F6F},
@@ -5340,23 +5340,23 @@ local metaped_outfits = {
 	    {0xDEE0D3C1},
 	},
 	["re_drownmurder_males_01"] = {
-	    {0x9DE8C9B4},
-	    {0xCFECADBF},
-	    {0xF590F907},
+	    {0x9DE8C9B4}, -- re_drownmurder_01
+	    {0xCFECADBF}, -- re_drownmurder_02
+	    {0xF590F907}, -- re_drownmurder_04
 	},
 	["re_drunkcamp_males_01"] = {
-	    {0x91F8FBD7},
-	    {0x44C2617F},
-	    {0x33713EDD},
-	    {0xE85A28B0},
+	    {0x91F8FBD7}, -- re_drunkcamp_01
+	    {0x44C2617F}, -- re_drunkcamp_02
+	    {0x33713EDD}, -- re_drunkcamp_03
+	    {0xE85A28B0}, -- re_drunkcamp_04
 	},
 	["re_drunkdueler_males_01"] = {
-	    {0xBC55866A},
-	    {0xEA416241},
+	    {0xBC55866A}, -- re_drunkdueler_01
+	    {0xEA416241}, -- re_drunkdueler_02
 	},
 	["re_duelboaster_males_01"] = {
-	    {0x21CB162B},
-	    {0x58FF8497},
+	    {0x21CB162B}, -- re_duelboaster_01
+	    {0x58FF8497}, -- re_duelboaster_02
 	},
 	["re_duelwinner_females_01"] = {
 	    {0x6E9D4A3B},
@@ -5391,8 +5391,8 @@ local metaped_outfits = {
 	    {0x34C54C9A},
 	},
 	["re_escort_females_01"] = {
-	    {0x941A7410},
-	    {0x220E8FF6},
+	    {0x941A7410}, -- re_escort_01
+	    {0x220E8FF6}, -- re_escort_02
 	},
 	["re_executions_males_01"] = {
 	    {0x7B31F0D3},
@@ -5402,53 +5402,53 @@ local metaped_outfits = {
 	    {0x9D452168},
 	},
 	["re_fleeingfamily_females_01"] = {
-	    {0x21EE2C18},
+	    {0x21EE2C18}, -- re_fleeingfamily_wife_01
 	},
 	["re_fleeingfamily_males_01"] = {
-	    {0xF02777E2},
+	    {0xF02777E2}, -- re_fleeingfamily_husband_01
 	},
 	["re_footrobbery_males_01"] = {
-	    {0x7C33A574},
-	    {0x6A5F01CB},
+	    {0x7C33A574}, -- re_footrobbery_victim_01
+	    {0x6A5F01CB}, -- re_footrobbery_victim_02
 	},
 	["re_friendlyoutdoorsman_males_01"] = {
-	    {0xAA554B63},
+	    {0xAA554B63}, -- re_friendlyoutdoorsman_01
 	},
 	["re_frozentodeath_females_01"] = {
-	    {0x95171240},
+	    {0x95171240}, -- re_frozentodeath_woman_01
 	},
 	["re_frozentodeath_males_01"] = {
-	    {0xA7E31973},
+	    {0xA7E31973}, -- re_frozentodeath_man_01
 	},
 	["re_fundraiser_females_01"] = {
-	    {0xB9D4D4E5},
+	    {0xB9D4D4E5}, -- re_fundraiser_01
 	},
 	["re_fussarchase_males_01"] = {
-	    {0xD7435F71},
-	    {0xE580FBEC},
+	    {0xD7435F71}, -- re_fussarchase_victim_01
+	    {0xE580FBEC}, -- re_fussarchase_victim_02
 	},
 	["re_goldpanner_males_01"] = {
-	    {0x4CFEF3FE},
-	    {0x1ABC8F7A},
-	    {0x277328E7},
-	    {0x75E6C5D5},
+	    {0x4CFEF3FE}, -- re_goldpanner_01
+	    {0x1ABC8F7A}, -- re_goldpanner_02
+	    {0x277328E7}, -- re_goldpanner_03
+	    {0x75E6C5D5}, -- re_goldpanner_04
 	},
 	["re_horserace_females_01"] = {
-	    {0x8D9F6672},
+	    {0x8D9F6672}, -- re_horserace_rider_01
 	},
 	["re_horserace_males_01"] = {
-	    {0x80164B60},
-	    {0x7751B9D7},
+	    {0x80164B60}, -- re_horserace_rider_02
+	    {0x7751B9D7}, -- re_horserace_rider_03
 	},
 	["re_hostagerescue_females_01"] = {
 	    {0xA34545AF},
-	    {0x0EAC1344},
+	    {0x0EAC1344}, -- re_hostagerescue_lm_stranger
 	},
 	["re_hostagerescue_males_01"] = {
 	    {0x0BA253C9},
 	    {0xAC6222DD},
 	    {0x652F147C},
-	    {0x67F0057F},
+	    {0x67F0057F}, -- re_hostagerescue_lm_hostage
 	},
 	["re_inbredkidnap_females_01"] = {
 	    {0x2CA1E9CA},
@@ -5470,50 +5470,50 @@ local metaped_outfits = {
 	    {0x91D6D2A9},
 	},
 	["re_kidnappedvictim_females_01"] = {
-	    {0xC52A4B84},
-	    {0xB2F02710},
-	    {0x81B96D91},
-	    {0x02A8EF6A},
+	    {0xC52A4B84}, -- re_guilty_female_01
+	    {0xB2F02710}, -- re_guilty_female_02
+	    {0x81B96D91}, -- re_innocent_female_01
+	    {0x02A8EF6A}, -- re_innocent_female_02
 	},
 	["re_laramiegangrustling_males_01"] = {
 	    {0x6A327203},
 	    {0x3C7B9696},
 	},
 	["re_loneprisoner_males_01"] = {
-	    {0x25854344},
-	    {0x37E0E7FB},
+	    {0x25854344}, -- re_loneprisoner_01
+	    {0x37E0E7FB}, -- re_loneprisoner_02
 	},
 	["re_lostdog_dogs_01"] = {
 	    {0xC211D18F},
 	    {0x6026B909},
 	},
 	["re_lostdog_teens_01"] = {
-	    {0x23436984},
-	    {0x0FFE42FA},
+	    {0x23436984}, -- re_lostdog_01
+	    {0x0FFE42FA}, -- re_lostdog_02
 	},
 	["re_lostdrunk_females_01"] = {
-	    {0xBF1D68F2},
-	    {0x03B2127A},
+	    {0xBF1D68F2}, -- re_lostdrunk_wife_01
+	    {0x03B2127A}, -- re_lostdrunk_wife_01_alt
 	},
 	["re_lostdrunk_males_01"] = {
-	    {0x7F2B5E34},
-	    {0x9EA312FE},
-	    {0x49DCF398},
+	    {0x7F2B5E34}, -- re_lostdrunk_01
+	    {0x9EA312FE}, -- re_lostdrunk_01_alt
+	    {0x49DCF398}, -- re_lostdrunk_02
 	},
 	["re_lostfriend_males_01"] = {
-	    {0xCDF55D62},
-	    {0xDC43F9FF},
+	    {0xCDF55D62}, -- re_lostfriend_lostman_01
+	    {0xDC43F9FF}, -- re_lostfriend_lostman_02
 	    {0x7CD1F88C},
 	    {0x6E0C5B01},
 	},
 	["re_lostman_males_01"] = {
-	    {0x016E2D9C},
+	    {0x016E2D9C}, -- re_lostman_caucasian_01
 	},
 	["re_moonshinecamp_males_01"] = {
-	    {0x0F91E633},
-	    {0x9C898014},
-	    {0xBB4CBD9A},
-	    {0xCC105F21},
+	    {0x0F91E633}, -- re_moonshinecamp_01
+	    {0x9C898014}, -- re_moonshinecamp_02
+	    {0xBB4CBD9A}, -- re_moonshinecamp_03
+	    {0xCC105F21}, -- re_moonshinecamp_04
 	},
 	["re_murdercamp_males_01"] = {
 	    {0x566795EE},
@@ -5521,67 +5521,67 @@ local metaped_outfits = {
 	    {0x3011C943},
 	},
 	["re_murdersuicide_females_01"] = {
-	    {0xFDEF147A},
-	    {0x50B4BA04},
+	    {0xFDEF147A}, -- re_murdersuicide_wife_01
+	    {0x50B4BA04}, -- re_murdersuicide_wife_02
 	},
 	["re_murdersuicide_males_01"] = {
-	    {0x2FD1CCA8},
-	    {0x1303930C},
+	    {0x2FD1CCA8}, -- re_murdersuicide_husband_01
+	    {0x1303930C}, -- re_murdersuicide_husband_02
 	},
 	["re_nakedswimmer_males_01"] = {
 	    {0x5083F3CA},
 	},
 	["re_ontherun_males_01"] = {
-	    {0x5DFFB62E},
+	    {0x5DFFB62E}, -- re_ontherun_01
 	    {0xD8CFFC9F},
 	},
 	["re_outlawlooter_males_01"] = {
-	    {0xDCDC0C50},
-	    {0xEB53A93F},
-	    {0x4E79EF9E},
-	    {0x1B3D0925},
-	    {0x0275D797},
-	    {0x109E73E8},
-	    {0x93457920},
-	    {0x590D04B0},
-	    {0x69E3A65D},
-	    {0x0D65F2E3},
-	    {0x9C839118},
-	    {0xAED235B5},
-	    {0x77014630},
-	    {0x8AD76DDC},
-	    {0x1B780F1F},
-	    {0x2D6132F1},
-	    {0xB1AF3B8B},
-	    {0xC380DF2E},
-	    {0x544200B2},
-	    {0xED08AEA1},
-	    {0x36CB4225},
-	    {0x48B065EF},
-	    {0xD01BF4C4},
-	    {0xAA53A934},
+	    {0xDCDC0C50}, -- re_outlawlooter_looter_01
+	    {0xEB53A93F}, -- re_outlawlooter_looter_02
+	    {0x4E79EF9E}, -- re_outlawlooter_looter_03
+	    {0x1B3D0925}, -- re_outlawlooter_looter_04
+	    {0x0275D797}, -- re_outlawlooter_looter_05
+	    {0x109E73E8}, -- re_outlawlooter_looter_06
+	    {0x93457920}, -- re_outlawlooter_looter_07
+	    {0x590D04B0}, -- re_outlawlooter_looter_08
+	    {0x69E3A65D}, -- re_outlawlooter_looter_09
+	    {0x0D65F2E3}, -- re_outlawlooter_looter_10
+	    {0x9C839118}, -- re_outlawlooter_looter_11
+	    {0xAED235B5}, -- re_outlawlooter_looter_12
+	    {0x77014630}, -- re_outlawlooter_looter_13
+	    {0x8AD76DDC}, -- re_outlawlooter_looter_14
+	    {0x1B780F1F}, -- re_outlawlooter_looter_15
+	    {0x2D6132F1}, -- re_outlawlooter_looter_16
+	    {0xB1AF3B8B}, -- re_outlawlooter_looter_17
+	    {0xC380DF2E}, -- re_outlawlooter_looter_18
+	    {0x544200B2}, -- re_outlawlooter_looter_19
+	    {0xED08AEA1}, -- re_outlawlooter_looter_20
+	    {0x36CB4225}, -- re_outlawlooter_looter_21
+	    {0x48B065EF}, -- re_outlawlooter_looter_22
+	    {0xD01BF4C4}, -- re_outlawlooter_looter_23
+	    {0xAA53A934}, -- re_outlawlooter_looter_24
 	},
 	["re_parlorambush_males_01"] = {
 	    {0x77F8F389},
 	},
 	["re_peepingtom_females_01"] = {
-	    {0x44826B1C},
-	    {0xEC344071},
-	    {0x70464897},
+	    {0x44826B1C}, -- re_peepingtom_str_woman_01
+	    {0xEC344071}, -- re_peepingtom_val_woman_01
+	    {0x70464897}, -- re_peepingtom_val_woman_02
 	},
 	["re_peepingtom_males_01"] = {
-	    {0x82C3DD56},
-	    {0x71AA3B23},
-	    {0x7F4A6828},
-	    {0x2EF261B3},
-	    {0xC5389363},
-	    {0x3661F5B4},
-	    {0x289BDA28},
-	    {0xAAFADF04},
+	    {0x82C3DD56}, -- re_peepingtom_str_peeper_01
+	    {0x71AA3B23}, -- re_peepingtom_str_peeper_02
+	    {0x7F4A6828}, -- re_peepingtom_val_cowboy_01
+	    {0x2EF261B3}, -- re_peepingtom_val_man_01
+	    {0xC5389363}, -- re_peepingtom_val_peeper_01
+	    {0x3661F5B4}, -- re_peepingtom_val_peeper_02
+	    {0x289BDA28}, -- re_peepingtom_val_peeper_03
+	    {0xAAFADF04}, -- re_peepingtom_val_peeper_04
 	},
 	["re_pickpocket_males_01"] = {
-	    {0x1DE39E4C},
-	    {0x2C0E3AA1},
+	    {0x1DE39E4C}, -- re_pickpocket_sd_thief_01
+	    {0x2C0E3AA1}, -- re_pickpocket_sd_thief_02
 	    {0x761652C8},
 	},
 	["re_pisspot_females_01"] = {
@@ -5589,8 +5589,8 @@ local metaped_outfits = {
 	    {0xCA6553D0},
 	    {0x802372F9},
 	    {0x025AE04A},
-	    {0x0F8CF8FB},
-	    {0x6CF97F6D},
+	    {0x0F8CF8FB}, -- re_pisspot_sd_woman_01
+	    {0x6CF97F6D}, -- re_pisspot_sdslums_woman_01
 	},
 	["re_pisspot_males_01"] = {
 	    {0x8D738D7B},
@@ -5601,210 +5601,210 @@ local metaped_outfits = {
 	    {0x51A63F60},
 	    {0x72066FFE},
 	    {0x5E48C883},
-	    {0x57068043},
-	    {0xDC54C390},
+	    {0x57068043}, -- re_pisspot_sd_man_01
+	    {0xDC54C390}, -- re_pisspot_sdslums_man_01
 	},
 	["re_playercampstrangers_females_01"] = {
-	    {0x04564D8D},
+	    {0x04564D8D}, -- re_playercampstrangers_woman_01
 	},
 	["re_poisoned_males_01"] = {
-	    {0x5E6CCEBC},
-	    {0x6CCA6B77},
+	    {0x5E6CCEBC}, -- re_poisoned_man_01
+	    {0x6CCA6B77}, -- re_poisoned_man_02
 	},
 	["re_policechase_males_01"] = {
-	    {0xF37834B5},
-	    {0x05C35947},
-	    {0x69B07D0E},
-	    {0x106F4A81},
+	    {0xF37834B5}, -- re_policechase_sd_police_01
+	    {0x05C35947}, -- re_policechase_sd_police_02
+	    {0x69B07D0E}, -- re_policechase_sd_thief_01
+	    {0x106F4A81}, -- re_policechase_sd_thief_02
 	},
 	["re_prisonwagon_females_01"] = {
-	    {0xB25FF44A},
-	    {0xC0859099},
-	    {0xD6BBBD05},
-	    {0xE52A59E2},
+	    {0xB25FF44A}, -- re_prisonwagon_01
+	    {0xC0859099}, -- re_prisonwagon_02
+	    {0xD6BBBD05}, -- re_prisonwagon_03
+	    {0xE52A59E2}, -- re_prisonwagon_04
 	},
 	["re_prisonwagon_males_01"] = {
-	    {0xB25FF44A},
-	    {0xC0859099},
-	    {0xD6BBBD05},
+	    {0xB25FF44A}, -- re_prisonwagon_01
+	    {0xC0859099}, -- re_prisonwagon_02
+	    {0xD6BBBD05}, -- re_prisonwagon_03
 	},
 	["re_publichanging_females_01"] = {
-	    {0xF4798000},
-	    {0xE909B075},
-	    {0xFB20F640},
-	    {0x99AAB351},
-	    {0x563C28A4},
-	    {0xF092DD53},
-	    {0x3AC46760},
-	    {0x2475BAC7},
-	    {0x0EE682FB},
-	    {0x0BA5A059},
-	    {0x1DDF44CC},
-	    {0x641AF266},
-	    {0x56CD57CB},
-	    {0x75F6B641},
-	    {0xBF724937},
-	    {0x8A7A250B},
-	    {0x78BF8196},
+	    {0xF4798000}, -- re_publichanging_criminal_wife_01
+	    {0xE909B075}, -- re_publichanging_crowd_a_01
+	    {0xFB20F640}, -- re_publichanging_crowd_c_01
+	    {0x99AAB351}, -- re_publichanging_crowd_c_02
+	    {0x563C28A4}, -- re_publichanging_crowd_d_01
+	    {0xF092DD53}, -- re_publichanging_crowd_d_02
+	    {0x3AC46760}, -- re_publichanging_crowd_e_01
+	    {0x2475BAC7}, -- re_publichanging_crowd_e_05
+	    {0x0EE682FB}, -- re_publichanging_crowd_f_01
+	    {0x0BA5A059}, -- re_publichanging_crowd_g_01
+	    {0x1DDF44CC}, -- re_publichanging_crowd_g_02
+	    {0x641AF266}, -- re_publichanging_crowd_h_01
+	    {0x56CD57CB}, -- re_publichanging_crowd_h_02
+	    {0x75F6B641}, -- re_publichanging_crowd_i_01
+	    {0xBF724937}, -- re_publichanging_crowd_i_02
+	    {0x8A7A250B}, -- re_publichanging_crowd_j_01
+	    {0x78BF8196}, -- re_publichanging_crowd_j_02
 	},
 	["re_publichanging_males_01"] = {
-	    {0x75E36A90},
-	    {0xE909B075},
-	    {0x14B687DA},
-	    {0x3EE6DC3A},
-	    {0xF841CEF1},
-	    {0x0276E35B},
-	    {0x6613AA8B},
-	    {0x77E44E2C},
-	    {0x490AF082},
-	    {0x5B929589},
-	    {0xFB20F640},
-	    {0x99AAB351},
-	    {0xAB155626},
-	    {0xBC37786A},
-	    {0xCFB31F61},
-	    {0x507120DF},
-	    {0x623DC478},
-	    {0x74E3E9C4},
-	    {0x86ED8DD7},
-	    {0x2A0A6C4A},
-	    {0x563C28A4},
-	    {0xF092DD53},
-	    {0xC2D281D3},
-	    {0x0D4596B8},
-	    {0x1F82BB32},
-	    {0xDD6836FA},
-	    {0xAF90DB4C},
-	    {0xF9CCEFC3},
-	    {0xC8270C78},
-	    {0x148BAAE8},
-	    {0x063A0E45},
-	    {0x3AC46760},
-	    {0x107F92D7},
-	    {0x1E51AE7B},
-	    {0x140419E4},
-	    {0x2475BAC7},
-	    {0xD762209D},
-	    {0x060A7DED},
-	    {0x0EE682FB},
-	    {0x4538EF9F},
-	    {0x334B4BC4},
-	    {0xE090A650},
-	    {0xCE00012F},
-	    {0x0C2D7D89},
-	    {0x0BA5A059},
-	    {0x1DDF44CC},
-	    {0x85D094AD},
-	    {0x9962BBD1},
-	    {0xE40BD122},
-	    {0xF4D272AF},
-	    {0x641AF266},
-	    {0x56CD57CB},
-	    {0x40972B5F},
-	    {0x31008C32},
-	    {0x9B1E6070},
-	    {0x8D74C51D},
-	    {0x75F6B641},
-	    {0xBF724937},
-	    {0xE4209297},
-	    {0xF5F2363A},
-	    {0x08B95BC8},
-	    {0x1A87FF65},
-	    {0xE3EA9233},
-	    {0x8A7A250B},
-	    {0x78BF8196},
-	    {0x79170259},
-	    {0x64E7D9FB},
-	    {0x9D7BCB22},
-	    {0x8B45A6B6},
-	    {0x2FB7EF98},
-	    {0x523A3C1F},
-	    {0x6077D89A},
-	    {0xAF1975D8},
-	    {0x3CF9119D},
+	    {0x75E36A90}, -- re_publichanging_criminal_01
+	    {0xE909B075}, -- re_publichanging_crowd_a_01
+	    {0x14B687DA}, -- re_publichanging_crowd_a_02
+	    {0x3EE6DC3A}, -- re_publichanging_crowd_a_03
+	    {0xF841CEF1}, -- re_publichanging_crowd_a_04
+	    {0x0276E35B}, -- re_publichanging_crowd_a_05
+	    {0x6613AA8B}, -- re_publichanging_crowd_a_06
+	    {0x77E44E2C}, -- re_publichanging_crowd_a_07
+	    {0x490AF082}, -- re_publichanging_crowd_a_08
+	    {0x5B929589}, -- re_publichanging_crowd_a_09
+	    {0xFB20F640}, -- re_publichanging_crowd_c_01
+	    {0x99AAB351}, -- re_publichanging_crowd_c_02
+	    {0xAB155626}, -- re_publichanging_crowd_c_03
+	    {0xBC37786A}, -- re_publichanging_crowd_c_04
+	    {0xCFB31F61}, -- re_publichanging_crowd_c_05
+	    {0x507120DF}, -- re_publichanging_crowd_c_06
+	    {0x623DC478}, -- re_publichanging_crowd_c_07
+	    {0x74E3E9C4}, -- re_publichanging_crowd_c_08
+	    {0x86ED8DD7}, -- re_publichanging_crowd_c_09
+	    {0x2A0A6C4A}, -- re_publichanging_crowd_c_10
+	    {0x563C28A4}, -- re_publichanging_crowd_d_01
+	    {0xF092DD53}, -- re_publichanging_crowd_d_02
+	    {0xC2D281D3}, -- re_publichanging_crowd_d_03
+	    {0x0D4596B8}, -- re_publichanging_crowd_d_04
+	    {0x1F82BB32}, -- re_publichanging_crowd_d_05
+	    {0xDD6836FA}, -- re_publichanging_crowd_d_06
+	    {0xAF90DB4C}, -- re_publichanging_crowd_d_07
+	    {0xF9CCEFC3}, -- re_publichanging_crowd_d_08
+	    {0xC8270C78}, -- re_publichanging_crowd_d_09
+	    {0x148BAAE8}, -- re_publichanging_crowd_d_10
+	    {0x063A0E45}, -- re_publichanging_crowd_d_11
+	    {0x3AC46760}, -- re_publichanging_crowd_e_01
+	    {0x107F92D7}, -- re_publichanging_crowd_e_02
+	    {0x1E51AE7B}, -- re_publichanging_crowd_e_03
+	    {0x140419E4}, -- re_publichanging_crowd_e_04
+	    {0x2475BAC7}, -- re_publichanging_crowd_e_05
+	    {0xD762209D}, -- re_publichanging_crowd_e_06
+	    {0x060A7DED}, -- re_publichanging_crowd_e_07
+	    {0x0EE682FB}, -- re_publichanging_crowd_f_01
+	    {0x4538EF9F}, -- re_publichanging_crowd_f_02
+	    {0x334B4BC4}, -- re_publichanging_crowd_f_03
+	    {0xE090A650}, -- re_publichanging_crowd_f_04
+	    {0xCE00012F}, -- re_publichanging_crowd_f_05
+	    {0x0C2D7D89}, -- re_publichanging_crowd_f_06
+	    {0x0BA5A059}, -- re_publichanging_crowd_g_01
+	    {0x1DDF44CC}, -- re_publichanging_crowd_g_02
+	    {0x85D094AD}, -- re_publichanging_crowd_g_03
+	    {0x9962BBD1}, -- re_publichanging_crowd_g_04
+	    {0xE40BD122}, -- re_publichanging_crowd_g_05
+	    {0xF4D272AF}, -- re_publichanging_crowd_g_06
+	    {0x641AF266}, -- re_publichanging_crowd_h_01
+	    {0x56CD57CB}, -- re_publichanging_crowd_h_02
+	    {0x40972B5F}, -- re_publichanging_crowd_h_03
+	    {0x31008C32}, -- re_publichanging_crowd_h_04
+	    {0x9B1E6070}, -- re_publichanging_crowd_h_05
+	    {0x8D74C51D}, -- re_publichanging_crowd_h_06
+	    {0x75F6B641}, -- re_publichanging_crowd_i_01
+	    {0xBF724937}, -- re_publichanging_crowd_i_02
+	    {0xE4209297}, -- re_publichanging_crowd_i_03
+	    {0xF5F2363A}, -- re_publichanging_crowd_i_04
+	    {0x08B95BC8}, -- re_publichanging_crowd_i_05
+	    {0x1A87FF65}, -- re_publichanging_crowd_i_06
+	    {0xE3EA9233}, -- re_publichanging_crowd_i_07
+	    {0x8A7A250B}, -- re_publichanging_crowd_j_01
+	    {0x78BF8196}, -- re_publichanging_crowd_j_02
+	    {0x79170259}, -- re_publichanging_crowd_j_03
+	    {0x64E7D9FB}, -- re_publichanging_crowd_j_04
+	    {0x9D7BCB22}, -- re_publichanging_crowd_j_05
+	    {0x8B45A6B6}, -- re_publichanging_crowd_j_06
+	    {0x2FB7EF98}, -- re_publichanging_crowd_j_07
+	    {0x523A3C1F}, -- re_publichanging_heckler_01
+	    {0x6077D89A}, -- re_publichanging_heckler_02
+	    {0xAF1975D8}, -- re_publichanging_heckler_03
+	    {0x3CF9119D}, -- re_publichanging_heckler_04
 	},
 	["re_publichanging_teens_01"] = {
-	    {0xE072712A},
-	    {0x744EFE7D},
+	    {0xE072712A}, -- re_criminal_son_01
+	    {0x744EFE7D}, -- re_publichanging_criminal_son_01
 	},
 	["re_rallydispute_males_01"] = {
-	    {0x47B17D25},
-	    {0x16C11B45},
-	    {0x257AB8B8},
-	    {0xA3FAB5D2},
+	    {0x47B17D25}, -- re_rallydispute_01
+	    {0x16C11B45}, -- re_rallydispute_02
+	    {0x257AB8B8}, -- re_rallydispute_03
+	    {0xA3FAB5D2}, -- re_rallydispute_04
 	},
 	["re_rally_males_01"] = {
-	    {0x4142B13F},
+	    {0x4142B13F}, -- re_rally_leader_01
 	    {0x55FC3747},
-	    {0x6411D277},
-	    {0x1BC5C1DC},
-	    {0x2D87655F},
-	    {0x518DAD6F},
-	    {0x9B1B4089},
-	    {0x74E17416},
-	    {0x40990B86},
-	    {0xE4C753E4},
-	    {0xF682F75B},
-	    {0x39937C5F},
-	    {0xF7AFC1CD},
+	    {0x6411D277}, -- re_rally_member_01
+	    {0x1BC5C1DC}, -- re_rally_member_02
+	    {0x2D87655F}, -- re_rally_member_03
+	    {0x518DAD6F}, -- re_rally_member_04
+	    {0x9B1B4089}, -- re_rally_member_05
+	    {0x74E17416}, -- re_rally_member_06
+	    {0x40990B86}, -- re_rally_member_07
+	    {0xE4C753E4}, -- re_rally_member_08
+	    {0xF682F75B}, -- re_rally_member_09
+	    {0x39937C5F}, -- re_rally_member_10
+	    {0xF7AFC1CD}, -- re_rally_recruit_01
 	},
 	["re_rallysetup_males_01"] = {
-	    {0xDF0D447D},
-	    {0x894498ED},
-	    {0x56BD93B3},
+	    {0xDF0D447D}, -- re_rallysetup_01
+	    {0x894498ED}, -- re_rallysetup_02
+	    {0x56BD93B3}, -- re_rallysetup_leader_01
 	},
 	["re_ratinfestation_males_01"] = {
 	    {0xD308BD15},
 	},
 	["re_rowdydrunks_males_01"] = {
-	    {0x6A898798},
-	    {0xA3F4FA6E},
-	    {0x4D2CCCDF},
-	    {0x789323AB},
-	    {0x3EEE3062},
-	    {0x85180F9D},
-	    {0xE789D47F},
-	    {0xD9E5B937},
-	    {0x206B4641},
-	    {0x2EC7E2FA},
-	    {0x04D98F1E},
-	    {0x130B2B81},
-	    {0x7554F013},
+	    {0x6A898798}, -- re_rowdydrunks_bystander_a
+	    {0xA3F4FA6E}, -- re_rowdydrunks_bystander_b
+	    {0x4D2CCCDF}, -- re_rowdydrunks_bystander_c
+	    {0x789323AB}, -- re_rowdydrunks_bystander_d
+	    {0x3EEE3062}, -- re_rowdydrunks_bystander_e
+	    {0x85180F9D}, -- re_rowdydrunks_drunk_a
+	    {0xE789D47F}, -- re_rowdydrunks_drunk_b
+	    {0xD9E5B937}, -- re_rowdydrunks_drunk_e
+	    {0x206B4641}, -- re_rowdydrunks_drunk_f
+	    {0x2EC7E2FA}, -- re_rowdydrunks_drunk_g
+	    {0x04D98F1E}, -- re_rowdydrunks_drunk_h
+	    {0x130B2B81}, -- re_rowdydrunks_drunk_i
+	    {0x7554F013}, -- re_rowdydrunks_drunk_j
 	},
 	["re_savageaftermath_females_01"] = {
-	    {0xEDDE7725},
-	    {0xC6972897},
+	    {0xEDDE7725}, -- re_savageaftermath_camper_01
+	    {0xC6972897}, -- re_savageaftermath_camper_02
 	},
 	["re_savageaftermath_males_01"] = {
-	    {0xEDDE7725},
-	    {0xC6972897},
-	    {0x8B72B24F},
-	    {0x7A2A8D79},
-	    {0xE87DEA1E},
+	    {0xEDDE7725}, -- re_savageaftermath_camper_01
+	    {0xC6972897}, -- re_savageaftermath_camper_02
+	    {0x8B72B24F}, -- re_savageaftermath_camper_03
+	    {0x7A2A8D79}, -- re_savageaftermath_victim_01
+	    {0xE87DEA1E}, -- re_savageaftermath_victim_02
 	},
 	["re_savagefight_females_01"] = {
-	    {0x46CBB255},
-	    {0x1E8B26B8},
-	    {0x98FAD6B2},
+	    {0x46CBB255}, -- re_savagefight_wife_01
+	    {0x1E8B26B8}, -- re_savagefight_wife_01_scalped
+	    {0x98FAD6B2}, -- re_savagefight_wife_02
 	},
 	["re_savagefight_males_01"] = {
-	    {0x8CF46781},
-	    {0x0EFFDED9},
-	    {0x7AC8C32A},
+	    {0x8CF46781}, -- re_savagefight_husband_01
+	    {0x0EFFDED9}, -- re_savagefight_husband_01_scalped
+	    {0x7AC8C32A}, -- re_savagefight_husband_02
 	},
 	["re_savagewagon_females_01"] = {
-	    {0x90B90DE6},
-	    {0x23B19193},
-	    {0x9E6AA949},
-	    {0x4BD679D7},
+	    {0x90B90DE6}, -- re_savagewagon_corpse_01
+	    {0x23B19193}, -- re_savagewagon_corpse_01_alt
+	    {0x9E6AA949}, -- re_savagewagon_corpse_02
+	    {0x4BD679D7}, -- re_savagewagon_corpse_02_alt
 	},
 	["re_savagewagon_males_01"] = {
-	    {0x90B90DE6},
-	    {0x23B19193},
-	    {0x9E6AA949},
-	    {0x4BD679D7},
-	    {0xC7F17C5A},
-	    {0xF9025E81},
+	    {0x90B90DE6}, -- re_savagewagon_corpse_01
+	    {0x23B19193}, -- re_savagewagon_corpse_01_alt
+	    {0x9E6AA949}, -- re_savagewagon_corpse_02
+	    {0x4BD679D7}, -- re_savagewagon_corpse_02_alt
+	    {0xC7F17C5A}, -- re_savagewagon_corpse_03
+	    {0xF9025E81}, -- re_savagewagon_corpse_03_alt
 	},
 	["re_savagewarning_males_01"] = {
 	    {0x3ED3022A},
@@ -5820,32 +5820,32 @@ local metaped_outfits = {
 	    {0x28C26FF9},
 	},
 	["re_showoff_males_01"] = {
-	    {0x781E5260},
-	    {0x85756D0E},
-	    {0x8B48BB33},
-	    {0xDCFADE96},
-	    {0x174AF004},
-	    {0xD9E28594},
-	    {0x2B1B3862},
-	    {0xC846A360},
+	    {0x781E5260}, -- re_showoff_asb_friend_01
+	    {0x85756D0E}, -- re_showoff_asb_friend_02
+	    {0x8B48BB33}, -- re_showoff_asb_showoff_01
+	    {0xDCFADE96}, -- re_showoff_asb_showoff_02
+	    {0x174AF004}, -- re_showoff_rhd_friend_01
+	    {0xD9E28594}, -- re_showoff_rhd_showoff_01
+	    {0x2B1B3862}, -- re_showoff_str_friend_01
+	    {0xC846A360}, -- re_showoff_str_showoff_01
 	},
 	["re_skippingstones_males_01"] = {
-	    {0x7679970E},
+	    {0x7679970E}, -- re_skippingstones_old_01
 	},
 	["re_skippingstones_teens_01"] = {
-	    {0x2A67C8CC},
+	    {0x2A67C8CC}, -- re_skippingstones_young_01
 	},
 	["re_slumambush_females_01"] = {
-	    {0x74241EF3},
+	    {0x74241EF3}, -- re_slumambush_sd_whore_01
 	},
 	["re_snakebite_males_01"] = {
-	    {0xAF59286F},
-	    {0x2DB92525},
+	    {0xAF59286F}, -- re_snakebite_victim_01
+	    {0x2DB92525}, -- re_snakebite_victim_02
 	},
 	["re_stalkinghunter_males_01"] = {
-	    {0x431C88F0},
-	    {0x28545360},
-	    {0x3E927FDC},
+	    {0x431C88F0}, -- re_stalkinghunter_01
+	    {0x28545360}, -- re_stalkinghunter_02
+	    {0x3E927FDC}, -- re_stalkinghunter_03
 	},
 	["re_strandedrider_males_01"] = {
 	    {0xCC6765C4},
@@ -5855,28 +5855,28 @@ local metaped_outfits = {
 	},
 	["re_street_fight_males_01"] = {
 	    {0x35DEC54D},
-	    {0x737E2FA5},
-	    {0x7CCC4241},
-	    {0x70D52A57},
-	    {0x8322CEF2},
-	    {0x8D61E370},
-	    {0x281418D6},
-	    {0x37C5B839},
-	    {0x4A7F5DAC},
-	    {0x548C71C6},
-	    {0x14857CA9},
-	    {0x8F2271E1},
-	    {0x80E2D562},
-	    {0xABA22AE4},
-	    {0x9D658E6B},
-	    {0x17FA8393},
-	    {0x49B96710},
-	    {0x38E7C56D},
-	    {0x62B018FD},
-	    {0x6DC6BEC5},
-	    {0x395355D7},
-	    {0x4A3CF7AA},
-	    {0x17CE12CD},
+	    {0x737E2FA5}, -- re_thug_01
+	    {0x7CCC4241}, -- re_thug_02
+	    {0x70D52A57}, -- re_thug_03
+	    {0x8322CEF2}, -- re_thug_04
+	    {0x8D61E370}, -- re_thug_05
+	    {0x281418D6}, -- re_thug_06
+	    {0x37C5B839}, -- re_thug_07
+	    {0x4A7F5DAC}, -- re_thug_08
+	    {0x548C71C6}, -- re_thug_09
+	    {0x14857CA9}, -- re_victim_01
+	    {0x8F2271E1}, -- re_victim_02
+	    {0x80E2D562}, -- re_victim_03
+	    {0xABA22AE4}, -- re_victim_04
+	    {0x9D658E6B}, -- re_victim_05
+	    {0x17FA8393}, -- re_victim_06
+	    {0x49B96710}, -- re_victim_07
+	    {0x38E7C56D}, -- re_victim_08
+	    {0x62B018FD}, -- re_victim_09
+	    {0x6DC6BEC5}, -- re_watcher_01
+	    {0x395355D7}, -- re_watcher_02
+	    {0x4A3CF7AA}, -- re_watcher_03
+	    {0x17CE12CD}, -- re_watcher_04
 	},
 	["re_taunting_01"] = {
 	    {0x1441F520},
@@ -5891,42 +5891,42 @@ local metaped_outfits = {
 	    {0x37CA6D89},
 	},
 	["re_townburial_males_01"] = {
-	    {0x0DCE57EF},
-	    {0x4F6FC389},
-	    {0xFB34FC0B},
-	    {0x219FC067},
-	    {0x3C470099},
-	    {0x515D2AC5},
-	    {0x632DCE66},
-	    {0x828E8D27},
-	    {0x9560B2CB},
-	    {0xA60A541E},
-	    {0xB831786C},
-	    {0x381CF845},
-	    {0x4D160C5D},
-	    {0xA3FE3A30},
-	    {0x7299D764},
-	    {0xE3F45A06},
-	    {0x16A33F63},
-	    {0x276360E3},
+	    {0x0DCE57EF}, -- re_townburial_corpse_campreturn
+	    {0x4F6FC389}, -- re_townburial_corpse_skinnerbro
+	    {0xFB34FC0B}, -- re_townburial_corpse_skinnersearch
+	    {0x219FC067}, -- re_townburial_gravedigger_01
+	    {0x3C470099}, -- re_townburial_mourner_01
+	    {0x515D2AC5}, -- re_townburial_mourner_02
+	    {0x632DCE66}, -- re_townburial_mourner_03
+	    {0x828E8D27}, -- re_townburial_mourner_04
+	    {0x9560B2CB}, -- re_townburial_mourner_05
+	    {0xA60A541E}, -- re_townburial_mourner_06
+	    {0xB831786C}, -- re_townburial_mourner_07
+	    {0x381CF845}, -- re_townburial_mourner_08
+	    {0x4D160C5D}, -- re_townburial_preacher_01
+	    {0xA3FE3A30}, -- re_townburial_preacher_02
+	    {0x7299D764}, -- re_townburial_preacher_03
+	    {0xE3F45A06}, -- re_townburial_talker_01
+	    {0x16A33F63}, -- re_townburial_talker_02
+	    {0x276360E3}, -- re_townburial_talker_03
 	},
 	["re_townconfrontation_females_01"] = {
-	    {0x2C27F994},
+	    {0x2C27F994}, -- re_townconfrontation_vht_woman_01
 	},
 	["re_townconfrontation_males_01"] = {
-	    {0xC8589B09},
-	    {0x216BD66D},
-	    {0xECE383F6},
-	    {0xA5DA8AD5},
+	    {0xC8589B09}, -- re_townconfrontation_blw_man_01
+	    {0x216BD66D}, -- re_townconfrontation_rhd_man_01
+	    {0xECE383F6}, -- re_townconfrontation_sd_man_01
+	    {0xA5DA8AD5}, -- re_townconfrontation_val_man_01
 	},
 	["re_townrobbery_males_01"] = {
-	    {0x5C6C7BC6},
-	    {0x2ADA98A3},
+	    {0x5C6C7BC6}, -- re_townrobbery_01
+	    {0x2ADA98A3}, -- re_townrobbery_02
 	},
 	["re_townwidow_females_01"] = {
-	    {0x0F30BBF0},
-	    {0x400660FC},
-	    {0xEE7D62D1},
+	    {0x0F30BBF0}, -- re_townwidow_asb_widow_01
+	    {0x400660FC}, -- re_townwidow_rhd_widow_01
+	    {0xEE7D62D1}, -- re_townwidow_val_widow_01
 	},
 	["re_trainholdup_females_01"] = {
 	    {0x27B6C8B6},
@@ -5934,41 +5934,41 @@ local metaped_outfits = {
 	    {0x9ECAC7D8},
 	},
 	["re_trainholdup_males_01"] = {
-	    {0xD0FB56FD},
-	    {0xE2A67A53},
-	    {0xDA72DA30},
+	    {0xD0FB56FD}, -- re_corpse_engineer_01
+	    {0xE2A67A53}, -- re_corpse_engineer_02
+	    {0xDA72DA30}, -- re_corpse_passenger_01
 	    {0x7206EE02},
 	    {0x64D2D39A},
-	    {0xC03BAAD2},
-	    {0x0FC5C9B1},
-	    {0xE3BA71CF},
-	    {0xB56E9538},
-	    {0x6D638523},
-	    {0xD73258BF},
-	    {0xE5A7393E},
-	    {0x728EB1B6},
-	    {0x63B013F9},
-	    {0xDD6F4BAE},
-	    {0xCDB5AC3B},
-	    {0x77067EDA},
-	    {0x594B4364},
-	    {0x9473B9B4},
-	    {0x84AE1A29},
-	    {0xC891705E},
-	    {0xBACBD4D3},
-	    {0xAD24B985},
-	    {0x9D661A08},
-	    {0xADB5BAAB},
-	    {0x9FFB1F36},
-	    {0x8074E022},
-	    {0x72B3449F},
+	    {0xC03BAAD2}, -- re_trainholdup_corpse_passenger_01
+	    {0x0FC5C9B1}, -- re_trainholdup_corpse_passenger_02
+	    {0xE3BA71CF}, -- re_trainholdup_corpse_passenger_03
+	    {0xB56E9538}, -- re_trainholdup_corpse_passenger_04
+	    {0x6D638523}, -- re_trainholdup_corpse_passenger_05
+	    {0xD73258BF}, -- re_trainholdup_corpse_passenger_06
+	    {0xE5A7393E}, -- re_trainholdup_dead_engineer_01
+	    {0x728EB1B6}, -- re_trainholdup_dead_guard_01
+	    {0x63B013F9}, -- re_trainholdup_dead_guard_02
+	    {0xDD6F4BAE}, -- re_trainholdup_passenger_01
+	    {0xCDB5AC3B}, -- re_trainholdup_passenger_02
+	    {0x77067EDA}, -- re_trainholdup_passenger_03
+	    {0x594B4364}, -- re_trainholdup_passenger_04
+	    {0x9473B9B4}, -- re_trainholdup_passenger_05
+	    {0x84AE1A29}, -- re_trainholdup_passenger_06
+	    {0xC891705E}, -- re_trainholdup_victim_01
+	    {0xBACBD4D3}, -- re_trainholdup_victim_02
+	    {0xAD24B985}, -- re_trainholdup_victim_03
+	    {0x9D661A08}, -- re_trainholdup_victim_04
+	    {0xADB5BAAB}, -- re_trainholdup_victim_05
+	    {0x9FFB1F36}, -- re_trainholdup_victim_06
+	    {0x8074E022}, -- re_trainholdup_victim_07
+	    {0x72B3449F}, -- re_trainholdup_victim_08
 	    {0x3CC28B57},
 	    {0x4A84A6DB},
 	},
 	["re_trappedwoman_females_01"] = {
-	    {0x8755C192},
-	    {0x9914650F},
-	    {0x6B470975},
+	    {0x8755C192}, -- re_trappedwoman_01
+	    {0x9914650F}, -- re_trappedwoman_02
+	    {0x6B470975}, -- re_trappedwoman_03
 	},
 	["re_treasurehunter_males_01"] = {
 	    {0xCCA2839E},
@@ -5990,86 +5990,86 @@ local metaped_outfits = {
 	    {0x5DAA085E},
 	},
 	["re_wealthycouple_females_01"] = {
-	    {0xA756B629},
-	    {0xEFC6C708},
+	    {0xA756B629}, -- re_wealthycouple_victim_01
+	    {0xEFC6C708}, -- re_wealthycouple_victim_02
 	},
 	["re_wealthycouple_males_01"] = {
-	    {0xA756B629},
-	    {0xEFC6C708},
+	    {0xA756B629}, -- re_wealthycouple_victim_01
+	    {0xEFC6C708}, -- re_wealthycouple_victim_02
 	},
 	["re_wildman_01"] = {
-	    {0x5481797E},
+	    {0x5481797E}, -- re_wildman_01_outfit
 	},
 	["shack_missinghusband_males_01"] = {
-	    {0x76125E76},
+	    {0x76125E76}, -- shack_missinghusband_bystander_01
 	},
 	["shack_ontherun_males_01"] = {
-	    {0x20CF50FC},
+	    {0x20CF50FC}, -- meta_outfit_shack_ontherun_corpse_01
 	    {0x89B2F984},
 	    {0x030906B1},
 	},
 	["s_m_m_ambientblwpolice_01"] = {
-	    {0x28DF33C0},
-	    {0xF52ACC58},
-	    {0xBE01DE43},
+	    {0x28DF33C0}, -- re_publichanging_law_01
+	    {0xF52ACC58}, -- re_publichanging_law_02
+	    {0xBE01DE43}, -- re_publichanging_law_03
 	},
 	["s_m_m_ambientlawrural_01"] = {
-	    {0xAABD730B},
-	    {0x7D3597FC},
-	    {0x2EAEFAF8},
-	    {0x008C1EB3},
-	    {0x3A2038F2},
-	    {0x66EE928E},
-	    {0x9636711D},
-	    {0x6941DC26},
-	    {0x57773891},
-	    {0x666B5675},
-	    {0x5447B22E},
-	    {0x4B199FD2},
-	    {0xB791F8C5},
-	    {0x8CFAA397},
-	    {0x832D8FFD},
-	    {0xF05BEA58},
-	    {0xEAF1E104},
-	    {0xDBDD42DB},
-	    {0x8D96264E},
-	    {0x6EA26843},
-	    {0x40EB8CD6},
-	    {0xA33250E6},
-	    {0xB8EC7C5A},
-	    {0x9DD3D675},
-	    {0xB526C571},
-	    {0x0A01692D},
-	    {0x4E50F1D7},
-	    {0x42008CE1},
-	    {0x28DF33C0},
-	    {0xF52ACC58},
-	    {0xBE01DE43},
-	    {0x752E4C95},
-	    {0x8318E86A},
-	    {0x51BA85AE},
-	    {0x0B0E7B77},
-	    {0xFC4CDDF4},
-	    {0xA6723240},
-	    {0x1DB7A0B9},
-	    {0x75424FCD},
-	    {0x4A2D79A4},
-	    {0x0FBC04C2},
-	    {0xE7F2352F},
-	    {0x363851BA},
-	    {0xF261CA0E},
-	    {0x071D0A5C},
-	    {0x51531EC7},
-	    {0x23A2C367},
-	    {0x63AE4331},
-	    {0x11539E7D},
-	    {0x68A376A7},
+	    {0xAABD730B}, -- msp_mud3b_law_01
+	    {0x7D3597FC}, -- msp_mud3b_law_02
+	    {0x2EAEFAF8}, -- msp_mud3b_law_03
+	    {0x008C1EB3}, -- msp_mud3b_law_04
+	    {0x3A2038F2}, -- msp_mudtown5_deputy_01
+	    {0x66EE928E}, -- msp_mudtown5_deputy_02
+	    {0x9636711D}, -- msp_mudtown5_deputy_03
+	    {0x6941DC26}, -- msp_utopia1_law_01
+	    {0x57773891}, -- msp_utopia1_law_02
+	    {0x666B5675}, -- msp_utopia1_law_03
+	    {0x5447B22E}, -- msp_utopia1_law_04
+	    {0x4B199FD2}, -- msp_utopia1_law_05
+	    {0xB791F8C5}, -- msp_utopia1_law_06
+	    {0x8CFAA397}, -- msp_utopia1_law_07
+	    {0x832D8FFD}, -- msp_utopia1_law_08
+	    {0xF05BEA58}, -- msp_utopia1_law_09
+	    {0xEAF1E104}, -- msp_utopia1_law_10
+	    {0xDBDD42DB}, -- msp_utopia1_law_11
+	    {0x8D96264E}, -- msp_utopia1_law_12
+	    {0x6EA26843}, -- msp_utopia1_law_13
+	    {0x40EB8CD6}, -- msp_utopia1_law_14
+	    {0xA33250E6}, -- msp_utopia1_law_15
+	    {0xB8EC7C5A}, -- msp_utopia1_law_16
+	    {0x9DD3D675}, -- re_banditobreakout_law_01
+	    {0xB526C571}, -- re_banditoexecution_01
+	    {0x0A01692D}, -- re_law_driver_01
+	    {0x4E50F1D7}, -- re_law_driver_02
+	    {0x42008CE1}, -- re_law_passenger_01
+	    {0x28DF33C0}, -- re_publichanging_law_01
+	    {0xF52ACC58}, -- re_publichanging_law_02
+	    {0xBE01DE43}, -- re_publichanging_law_03
+	    {0x752E4C95}, -- re_publichanging_law_07
+	    {0x8318E86A}, -- re_publichanging_law_08
+	    {0x51BA85AE}, -- re_publichanging_law_09
+	    {0x0B0E7B77}, -- re_publichanging_law_10
+	    {0xFC4CDDF4}, -- re_publichanging_law_11
+	    {0xA6723240}, -- re_publichanging_law_12
+	    {0x1DB7A0B9}, -- re_publichanging_law_13
+	    {0x75424FCD}, -- re_publichanging_law_14
+	    {0x4A2D79A4}, -- re_publichanging_law_15
+	    {0x0FBC04C2}, -- re_publichanging_law_16
+	    {0xE7F2352F}, -- re_publichanging_law_17
+	    {0x363851BA}, -- re_publichanging_law_18
+	    {0xF261CA0E}, -- re_publichanging_law_19
+	    {0x071D0A5C}, -- re_publichanging_law_20
+	    {0x51531EC7}, -- re_publichanging_law_21
+	    {0x23A2C367}, -- re_publichanging_law_22
+	    {0x63AE4331}, -- re_publichanging_law_23
+	    {0x11539E7D}, -- re_publichanging_law_24
+	    {0x68A376A7}, -- re_valentinedoctors_01
 	},
 	["s_m_m_ambientsdpolice_01"] = {
 	    {0xC4B88EB0},
 	    {0xF1836845},
-	    {0x1BC66F6C},
-	    {0xD26BDCB4},
+	    {0x1BC66F6C}, -- msp_saintdenis1_bankguard_01
+	    {0xD26BDCB4}, -- msp_saintdenis1_bankguard_02
 	},
 	["s_m_m_army_01"] = {
 	    {0xAAD0FB5A},
@@ -6087,10 +6087,10 @@ local metaped_outfits = {
 	    {0x7C3336D1},
 	    {0x19E15926},
 	    {0xB626ECA6},
-	    {0x50A64D75},
-	    {0x633A729D},
-	    {0x34EF9608},
-	    {0xB7AB9B82},
+	    {0x50A64D75}, -- rcsp_monroe1_01
+	    {0x633A729D}, -- rcsp_monroe1_02
+	    {0x34EF9608}, -- rcsp_monroe1_03
+	    {0xB7AB9B82}, -- rcsp_monroe1_04
 	},
 	["s_m_m_bankclerk_01"] = {
 	    {0x12DCBFA6}, -- META_OUTFIT_BLACKWATER_VAR_01
@@ -6102,7 +6102,7 @@ local metaped_outfits = {
 	    {0x040F8AAE}, -- META_OUTFIT_SAINTDENIS_VAR_01
 	    {0x365E6F4B}, -- META_OUTFIT_SAINTDENIS_VAR_02
 	    {0x2582CD94}, -- META_OUTFIT_SAINTDENIS_VAR_03
-	    {0x5910CE40},
+	    {0x5910CE40}, -- meta_outfit_valentine
 	    {0xE60A141C}, -- META_OUTFIT_VALENTINE_VAR_01
 	    {0xF85438B0}, -- META_OUTFIT_VALENTINE_VAR_02
 	    {0x0D7C6300}, -- META_OUTFIT_VALENTINE_VAR_03
@@ -6131,21 +6131,21 @@ local metaped_outfits = {
 	    {0xAA680E6D},
 	},
 	["s_m_m_dispatchlawrural_01"] = {
-	    {0xD1E10EF4},
-	    {0x82867040},
-	    {0x0A01692D},
-	    {0x42008CE1},
-	    {0x6E92E605},
+	    {0xD1E10EF4}, -- re_chaingang_law_01
+	    {0x82867040}, -- re_chaingang_law_02
+	    {0x0A01692D}, -- re_law_driver_01
+	    {0x42008CE1}, -- re_law_passenger_01
+	    {0x6E92E605}, -- re_law_passenger_02
 	},
 	["s_m_m_dispatchleaderrural_01"] = {
-	    {0x8186A16E},
-	    {0x944D46FB},
-	    {0x2E087A73},
-	    {0x40CA1FF6},
+	    {0x8186A16E}, -- re_mounted_lawman_01
+	    {0x944D46FB}, -- re_mounted_lawman_02
+	    {0x2E087A73}, -- re_mounted_lawman_03
+	    {0x40CA1FF6}, -- re_mounted_lawman_04
 	},
 	["s_m_m_fussarhenchman_01"] = {
-	    {0x66072F01},
-	    {0x544C8B8C},
+	    {0x66072F01}, -- msp_fussar1_guard_01
+	    {0x544C8B8C}, -- msp_fussar1_guard_02
 	    {0x5CAE31A6},
 	    {0x4E88955B},
 	    {0xB9336AAF},
@@ -6155,21 +6155,21 @@ local metaped_outfits = {
 	    {0x2CF99923},
 	    {0x1F21FD64},
 	    {0xDA0B733C},
-	    {0x638EE7B7},
-	    {0x093DB316},
-	    {0xFBEF987A},
+	    {0x638EE7B7}, -- re_fussarchase_guard_01
+	    {0x093DB316}, -- re_fussarchase_guard_02
+	    {0xFBEF987A}, -- re_fussarchase_guard_03
 	},
 	["s_m_m_genconductor_01"] = {
-	    {0xD8E2EB71},
-	    {0xAB8D90C7},
-	    {0xBD5E3468},
-	    {0x861145CF},
-	    {0x2F8698BB},
-	    {0xCDC6794A},
-	    {0xA0089DCF},
-	    {0xAA39B231},
-	    {0x2693AADB},
-	    {0xF8DDCF78},
+	    {0xD8E2EB71}, -- meta_outfit_train_01
+	    {0xAB8D90C7}, -- meta_outfit_train_02
+	    {0xBD5E3468}, -- meta_outfit_train_03
+	    {0x861145CF}, -- meta_outfit_train_04
+	    {0x2F8698BB}, -- meta_outfit_train_05
+	    {0xCDC6794A}, -- meta_outfit_trolley_01
+	    {0xA0089DCF}, -- meta_outfit_trolley_02
+	    {0xAA39B231}, -- meta_outfit_trolley_03
+	    {0x2693AADB}, -- meta_outfit_trolley_04
+	    {0xF8DDCF78}, -- meta_outfit_trolley_05
 	},
 	["s_m_m_liveryworker_01"] = {
 	    {0x859C7EB7}, -- META_OUTFIT_ANNESBURG_VAR_01
@@ -6198,15 +6198,15 @@ local metaped_outfits = {
 	    {0xA1B476B1}, -- META_OUTFIT_VANHORN_VAR_03
 	},
 	["s_m_m_magiclantern_01"] = {
-	    {0x7EA05CC8},
-	    {0xA2EF2366},
-	    {0xB017930E},
-	    {0x4FC93532},
+	    {0x7EA05CC8}, -- magiclantern_projector_val_01
+	    {0xA2EF2366}, -- magiclantern_tickets_blw_01
+	    {0xB017930E}, -- magiclantern_tickets_sd_01
+	    {0x4FC93532}, -- magiclantern_tickets_val_01
 	},
 	["s_m_m_marshallsrural_01"] = {
 	    {0xB0CDEA98},
 	    {0x9D31C344},
-	    {0xD2964844},
+	    {0xD2964844}, -- msp_mudtown5_sheriff
 	},
 	["s_m_m_micguard_01"] = {
 	    {0xE9FE31A1},
@@ -6214,15 +6214,15 @@ local metaped_outfits = {
 	    {0x8D96FE7A},
 	},
 	["s_m_m_nbxriverboatguards_01"] = {
-	    {0x86A10E76},
-	    {0xF3A24DE4},
+	    {0x86A10E76}, -- meta_outfit_guard_dazed
+	    {0xF3A24DE4}, -- meta_outfit_guard_normal
 	    {0x38E1576F},
 	    {0x428A6AC1},
 	    {0x118288B2},
 	},
 	["s_m_m_pinlaw_01"] = {
-	    {0x346AD2FD},
-	    {0x42DAEFDD},
+	    {0x346AD2FD}, -- meta_outfit_finale1_01
+	    {0x42DAEFDD}, -- meta_outfit_finale1_02
 	    {0xD30EFF27},
 	    {0xF1605090},
 	    {0xF539F3D8},
@@ -6289,18 +6289,18 @@ local metaped_outfits = {
 	    {0x8BC37F92}, -- META_OUTFIT_STRAWBERRY_VAR_03
 	},
 	["s_m_m_unitrainengineer_01"] = {
-	    {0xD8E2EB71},
-	    {0xAB8D90C7},
-	    {0xBD5E3468},
-	    {0x861145CF},
-	    {0x2F8698BB},
-	    {0x6A918ED0},
-	    {0x7408A1BE},
-	    {0x5CE7F37D},
-	    {0xD0FB56FD},
+	    {0xD8E2EB71}, -- meta_outfit_train_01
+	    {0xAB8D90C7}, -- meta_outfit_train_02
+	    {0xBD5E3468}, -- meta_outfit_train_03
+	    {0x861145CF}, -- meta_outfit_train_04
+	    {0x2F8698BB}, -- meta_outfit_train_05
+	    {0x6A918ED0}, -- meta_outfit_train_06
+	    {0x7408A1BE}, -- meta_outfit_train_07
+	    {0x5CE7F37D}, -- meta_outfit_train_08
+	    {0xD0FB56FD}, -- re_corpse_engineer_01
 	},
 	["s_m_m_unitrainguards_01"] = {
-	    {0xF878B841},
+	    {0xF878B841}, -- am_robtrain_rear_guard_01
 	},
 	["s_m_y_army_01"] = {
 	    {0x6230D351},
@@ -6326,103 +6326,103 @@ local metaped_outfits = {
 	},
 	["u_f_m_emrdaughter_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_f_m_lagmother_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_f_m_nbxresident_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_f_m_tljbartender_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_f_m_tumgeneralstoreowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_f_m_valtownfolk_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_f_m_valtownfolk_02"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_f_m_vhtbartender_01"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_f_y_braithwaitessecret_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_announcer_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_armgeneralstoreowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_armtrainstationworker_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_armundertaker_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_asbgunsmith_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_asbprisoner_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6440,60 +6440,60 @@ local metaped_outfits = {
 	},
 	["u_m_m_bht_skinnerbrother"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x4F6FC389},
+	    {0x4F6FC389}, -- re_townburial_corpse_skinnerbro
 	},
 	["u_m_m_bht_skinnersearch"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xFB34FC0B},
+	    {0xFB34FC0B}, -- re_townburial_corpse_skinnersearch
 	},
 	["u_m_m_bivforeman_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_blwtrainstationworker_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_bulletcatchvolunteer_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_bwmstablehand_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_chelonianjumper_01"] = {
-	    {0x767B5886},
+	    {0x767B5886}, -- meta_outfit_dead
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_chelonianjumper_02"] = {
-	    {0x767B5886},
+	    {0x767B5886}, -- meta_outfit_dead
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_chelonianjumper_03"] = {
-	    {0x767B5886},
+	    {0x767B5886}, -- meta_outfit_dead
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_chelonianjumper_04"] = {
-	    {0x767B5886},
+	    {0x767B5886}, -- meta_outfit_dead
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_crdhomesteadtenant_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD2D8EAA6},
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
 	},
 	["u_m_m_crdhomesteadtenant_02"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0xD2D8EAA6},
+	    {0xD2D8EAA6}, -- meta_outfit_sleeping
 	},
 	["u_m_m_crdwitness_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6503,9 +6503,9 @@ local metaped_outfits = {
 	},
 	["u_m_m_emrfather_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_fatduster_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6533,9 +6533,9 @@ local metaped_outfits = {
 	},
 	["u_m_m_htlforeman_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_htlrancherbounty_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6577,102 +6577,102 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_nbxbartender_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_nbxbartender_02"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_nbxboatticketseller_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_nbxgeneralstoreowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_nbxgraverobber_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxgraverobber_02"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxgraverobber_03"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxgraverobber_04"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxgraverobber_05"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxgunsmith_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_nbxliveryworker_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxmusician_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxresident_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxresident_02"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxresident_03"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxresident_04"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxriverboatpitboss_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxriverboattarget_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_nbxshadydealer_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_nbxskiffdriver_01"] = {
-	    {0x64BA68C8},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
 	},
 	["u_m_m_oddfellowparticipant_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6680,13 +6680,13 @@ local metaped_outfits = {
 	["u_m_m_odriscollbrawler_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	    {0xE91919E0},
-	    {0xD7EB20F1},
+	    {0xD7EB20F1}, -- meta_outfit_no_hat
 	},
 	["u_m_m_racforeman_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_racquartermaster_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6698,96 +6698,96 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_rhdbartender_01"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_rhdfiddleplayer_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_rhdgenstoreowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_rhdgenstoreowner_02"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_rhdgunsmith_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_rhdsheriff_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_rhdtrainstationworker_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_sdbankguard_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_sdcustomvendor_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_sdexoticsshopkeeper_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0x84793D7F},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0x84793D7F}, -- meta_outfit_gala
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_sdpolicechief_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_sdwealthytraveller_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_shacktwin_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6800,63 +6800,63 @@ local metaped_outfits = {
 	},
 	["u_m_m_strfreightstationowner_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_strgenstoreowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_strsherriff_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_strwelcomecenter_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_tumbartender_01"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_tumbutcher_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_tumgunsmith_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_unidusterhenchman_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -6884,150 +6884,150 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_m_valauctionforman_01"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valauctionforman_02"] = {
-	    {0x0E812DF9},
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valbarber_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valbartender_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valbeartrap_01"] = {
 	    {0x4D6490E1},
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valbutcher_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valdoctor_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valgenstoreowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valgunsmith_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valhotelowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valpokerplayer_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valpokerplayer_02"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valpoopingman_01"] = {
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valsheriff_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valtheman_01"] = {
-	    {0xDF7C8828},
-	    {0xF2D32ED5},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0xDF7C8828}, -- meta_outfit_endless_summer_01
+	    {0xF2D32ED5}, -- meta_outfit_endless_summer_02
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valtownfolk_01"] = {
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_valtownfolk_02"] = {
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_vhtstationclerk_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_m_walgeneralstoreowner_01"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
 	},
 	["u_m_m_wapofficial_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
@@ -7036,122 +7036,122 @@ local metaped_outfits = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_o_armbartender_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_asbsheriff_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_bht_docwormwood"] = {
-	    {0x9E536031},
+	    {0x9E536031}, -- meta_outfit_decapitated
 	},
 	["u_m_o_blwbartender_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_blwgeneralstoreowner_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_blwphotographer_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_blwpolicechief_01"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_cmrcivilwarcommando_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_o_mapwiseoldman_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_pshrancher_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_rigtrainstationworker_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_valbartender_01"] = {
-	    {0x0E812DF9},
+	    {0x0E812DF9}, -- meta_outfit_casual
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_o_vhtexoticshopkeeper_01"] = {
-	    {0x0E812DF9},
-	    {0xAB992B5F},
+	    {0x0E812DF9}, -- meta_outfit_casual
+	    {0xAB992B5F}, -- meta_outfit_casual_injured
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0xAD8AE3AD},
-	    {0x628F82E2},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0xAD8AE3AD}, -- meta_outfit_endless_summer_casual
+	    {0x628F82E2}, -- meta_outfit_endless_summer_casual_injured
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_y_duellistbounty_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
 	},
 	["u_m_y_emrson_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_y_htlworker_01"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_y_htlworker_02"] = {
 	    {0x027DA60F}, -- META_OUTFIT_DEFAULT
-	    {0x64BA68C8},
-	    {0x688EE140},
-	    {0xCB8509D4},
+	    {0x64BA68C8}, -- meta_outfit_endless_summer
+	    {0x688EE140}, -- meta_outfit_endless_summer_injured
+	    {0xCB8509D4}, -- meta_outfit_injured
 	},
 	["u_m_y_shackstarvingkid_01"] = {
 	    {0x47A5A864},
