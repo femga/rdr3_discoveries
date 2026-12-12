@@ -1,111 +1,3 @@
--- Here i will be posting all natives that were discovered by modding community, but by some reason, not added to the base by UnknowModder
--- and its clones (by Vespura, LMS etc). UnknownModder` requirements to commits are too high. I am very lazy person to WORK for my HOBBY;)
--- But dont want this natives were gone in discord archives. If someone will make commits to his base (or others), i appreciate it.
-
-------------------------
-------------------------
-------------------------
-0x923583741DC87BCE
-0x89F5E7ADECCCB49C
-these set a stance/walking style for peds
-in my testing, after using any of the "injured_" ones, I had to use arthur_healthy to remove them.
-
-typical usage in rockstar scripts
-Citizen.InvokeNative(0x923583741DC87BCE, PlayerPedId(), "default")
-Citizen.InvokeNative(0x89F5E7ADECCCB49C, PlayerPedId(), "dehydrated_unarmed")
-
---[[
-0x923583741DC87BCE = {
-    "default",
-    "gold_panner",
-    "lone_prisoner",
-    "lost_Man",
-    "rally",
-    "default_female",
-    "murfree",
-    "angry_female",
-    "primate",
-    "old_female",
-    "algie",
-    "waiter",
-    "lilly_millet",
-    "casual",
-    "john_marston",
-    "guard_lantern",
-    "free_slave_01",
-    "free_slave_02",
-    "war_veteran",
-    "arthur_healthy"
-}
-
-0x89F5E7ADECCCB49C = {
-    "depressed",
-    "spool",
-    "stealth",
-    "panic",
-    "intimidate",
-    "brace",
-    "angry",
-    "normal_basic_idle",
-    "default",
-    "action",
-    "nervous",
-    "injured_left_leg"
-    "injured_general",
-    "injured_right_leg",
-    "directional_nervous"
-    "scared",
-    "very_drunk",
-    "default_brave",
-    "injured_left_arm",
-    "injured_right_arm",
-    "default_nervous",
-    "agitated",
-    "normal",
-    "chain_gang_legs",
-    "sad",
-    "cry",
-    "injured_torso",
-    "lost_man_normal",
-    "cautious",
-    "piss_pot_b",
-    "piss_pot_a",
-    "combat",
-    "rally_sad",
-    "intimidated_on_feet",
-    "intimidated_on_feet_reaction",
-    "shocked",
-    "searching_high_energy_indirect",
-    "searching_low_energy_indirect",
-    "cower_known",
-    "slightly drunk",
-    "chain_gang_catchup",
-    "chain_gang_normal",
-    "dehydrated_unarmed",
-    "bucking_high",
-    "carry_pitchfork",
-    "moderate_drunk",
-    "normal_town",
-    "incombat_low_intensity_longarm",
-    "incombat_zero_intensity",
-    "marston_cautious",
-    "snow"
-}
---]]
-
-------------------------
-------------------------
-------------------------
-0x89F5E7ADECCCB49C
-So this is actually the new ped movement clipset native
-_0x923583741DC87BCE
-And I think this is ped weapon clipset
-PED::_0x923583741DC87BCE(&(iLocal_263[0]), "cowboy_f");
-PED::_0x89F5E7ADECCCB49C(&(iLocal_263[0]), "very_drunk");
-
-------------------------
-------------------------
-------------------------
 0x595478B3BBC3076D
 returns an int of the closest fish
 
@@ -293,6 +185,95 @@ end
 
 // 0xFD1BA1EEF7985BB8     By @Bossman
 float _GET_PED_FACE_FEATURE(Ped ped, int index);
+
+
+
+
+
+
+
+
+
+
+------------------------
+------------------------
+------------------------
+
+// 0x92DB0739813C5186    (By Maniac)
+TASK_MOUNT_ANIMAL(Ped ped, Ped mount, int timer, int position, float ped_speed, int mount_style, float unk1, float unk2)
+
+mount_styles enum {
+     normal = 1,
+     backfirst = 8,
+     warptohorse = 16,
+ }
+
+// timer: Timer in ms, if it reaches 0 it will auto warp the ped to the horse
+// position: -1: main seat on horse, 0: back of horse
+// ped_speed: How fast the ped will go
+// mount_style: changes the way the ped gets on the horse (1, 8, 131072, 73, 1025, 16, 64, 513)
+
+// Tried lots of variables for unk1 & unk2, nothing changed. All instances of this Method ended with 0, 0 from what I saw.
+
+------------------------
+------------------------
+------------------------
+
+0x304AE42E357B8C7E  (by Jonaskii)
+
+TASK_FOLLOW_TO_OFFSET_OF_ENTITY(Ped follower, Ped target, float offsetX, float offsetY, float offsetZ, float var1, float var2, float minDist, BOOL b1, BOOL b2, BOOL walkOnly, BOOL b3, BOOL b4)
+
+follower - The ped you want to follow somebody
+target - The ped you want the follow to follow
+offsetX,Y,Z - Offset from target the follower will stand
+minDist - Minimum distance the follower can be from the target (-1 for auto, 50f is max)
+walkOnly - if true the follower can only walk
+
+var1: found in scripts (-1, 1f, 1.2f, 2f, 2.5f )
+var2: found in scripts (-1, 1.0)
+Unsure what they both do, I cannot seem to find any difference when raising and lowering them. Maybe you need to have one of the Booleans active for them to take effect?
+
+------------------------
+------------------------
+------------------------
+
+0x316cdb5b6e8f4110 (by Anthony229)
+
+if you want to use the native to attach a horse in to a vehicle in MP
+N_0x316cdb5b6e8f4110(horse,veh)
+
+then when you create the ped(horse) put false in p6 (i think is "isNetwork")
+CreatePed(pedHash, x, y, z, 0.0, false, true, true, true)
+
+Third parameter in
+Citizen.InvokeNative(0x316cdb5b6e8f4110, horse, wagon, position)
+
+(position) is an int starting from 0, where you can choose, at what position the horse should be standing, if there are two and more horses can be attached.
+
+------------------------
+------------------------
+------------------------
+
+0xd4f5efb55769d272  (by Anthony229)
+Detach wheels from vehicle
+
+N_0xd4f5efb55769d272(veh,0) -- left wheel
+N_0xd4f5efb55769d272(veh,1) -- right wheel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ------------------------
 ------------------------
@@ -536,70 +517,7 @@ BOOL IS_MODEL_A_HORSE(int hash)
 0x30a768c30d385ec5    (by Anthony229)
 Citizen.InvokeNative(0x30a768c30d385ec5,ped) -- make the ped bleed and die after 2 seconds ¯\_(ツ)_/¯
 
-------------------------
-------------------------
-------------------------
 
-// 0x92DB0739813C5186    (By Maniac)
-TASK_MOUNT_ANIMAL(Ped ped, Ped mount, int timer, int position, float ped_speed, int mount_style, float unk1, float unk2)
-
-mount_styles enum {
-     normal = 1,
-     backfirst = 8,
-     warptohorse = 16,
- }
-
-// timer: Timer in ms, if it reaches 0 it will auto warp the ped to the horse
-// position: -1: main seat on horse, 0: back of horse
-// ped_speed: How fast the ped will go
-// mount_style: changes the way the ped gets on the horse (1, 8, 131072, 73, 1025, 16, 64, 513)
-
-// Tried lots of variables for unk1 & unk2, nothing changed. All instances of this Method ended with 0, 0 from what I saw.
-
-------------------------
-------------------------
-------------------------
-
-0x304AE42E357B8C7E  (by Jonaskii)
-
-TASK_FOLLOW_TO_OFFSET_OF_ENTITY(Ped follower, Ped target, float offsetX, float offsetY, float offsetZ, float var1, float var2, float minDist, BOOL b1, BOOL b2, BOOL walkOnly, BOOL b3, BOOL b4)
-
-follower - The ped you want to follow somebody
-target - The ped you want the follow to follow
-offsetX,Y,Z - Offset from target the follower will stand
-minDist - Minimum distance the follower can be from the target (-1 for auto, 50f is max)
-walkOnly - if true the follower can only walk
-
-var1: found in scripts (-1, 1f, 1.2f, 2f, 2.5f )
-var2: found in scripts (-1, 1.0)
-Unsure what they both do, I cannot seem to find any difference when raising and lowering them. Maybe you need to have one of the Booleans active for them to take effect?
-
-------------------------
-------------------------
-------------------------
-
-0x316cdb5b6e8f4110 (by Anthony229)
-
-if you want to use the native to attach a horse in to a vehicle in MP
-N_0x316cdb5b6e8f4110(horse,veh)
-
-then when you create the ped(horse) put false in p6 (i think is "isNetwork")
-CreatePed(pedHash, x, y, z, 0.0, false, true, true, true)
-
-Third parameter in
-Citizen.InvokeNative(0x316cdb5b6e8f4110, horse, wagon, position)
-
-(position) is an int starting from 0, where you can choose, at what position the horse should be standing, if there are two and more horses can be attached.
-
-------------------------
-------------------------
-------------------------
-
-0xd4f5efb55769d272  (by Anthony229)
-Detach wheels from vehicle
-
-N_0xd4f5efb55769d272(veh,0) -- left wheel
-N_0xd4f5efb55769d272(veh,1) -- right wheel
 
 ------------------------
 ------------------------
@@ -754,6 +672,36 @@ Citizen.InvokeNative(0xC412AA1C73111FE0,mount,itemHash,albedo,normal,0,param5)
 
 
 
+
+
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+
+// 0xF7424890E4A094C0
+ _GET_ENTITY_FROM_DOORHASH(doorhash,0)
+
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+
+    // 0x66B2B83B94B22458
+_GET_ENTITY_FROM_MAP_OBJECT(map_object hash)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 -- Here i will be posting all natives that were discovered by me. UnknownModder`s requirements to commits to his base are too high. I am
 -- very lazy person to WORK for my HOBBY;) But dont want this natives were gone in discord archives. If someone will make commits
 -- to his base (or others by Vespura, LMS etc), i appreciate it.
@@ -879,19 +827,7 @@ Citizen.InvokeNative(0xFB4891BD7578CDC1 ,PlayerPedId(), 0x9925C067)  -- for exam
 
 //0x66B1CB778D911F49 _REMOVE_PED_WOUND_EFFECT(ped, 0.0)
 
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
 
-// 0xF7424890E4A094C0
- _GET_ENTITY_FROM_DOORHASH(doorhash,0)
-
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
-
-    // 0x66B2B83B94B22458
-_GET_ENTITY_FROM_MAP_OBJECT(map_object hash)
 
     -------------------------------------------------------------------
     -------------------------------------------------------------------
@@ -900,4 +836,111 @@ _GET_ENTITY_FROM_MAP_OBJECT(map_object hash)
    //SET_PED_CONFIG_FLAG        Citizen.InvokeNative(0x1913FE4CBF41C463,created_object, 263, true); -- headshot immunity
 
 
+
+
+
+
+
+
+0x923583741DC87BCE
+0x89F5E7ADECCCB49C
+these set a stance/walking style for peds
+in my testing, after using any of the "injured_" ones, I had to use arthur_healthy to remove them.
+
+typical usage in rockstar scripts
+Citizen.InvokeNative(0x923583741DC87BCE, PlayerPedId(), "default")
+Citizen.InvokeNative(0x89F5E7ADECCCB49C, PlayerPedId(), "dehydrated_unarmed")
+
+--[[
+0x923583741DC87BCE = {
+    "default",
+    "gold_panner",
+    "lone_prisoner",
+    "lost_Man",
+    "rally",
+    "default_female",
+    "murfree",
+    "angry_female",
+    "primate",
+    "old_female",
+    "algie",
+    "waiter",
+    "lilly_millet",
+    "casual",
+    "john_marston",
+    "guard_lantern",
+    "free_slave_01",
+    "free_slave_02",
+    "war_veteran",
+    "arthur_healthy"
+}
+
+0x89F5E7ADECCCB49C = {
+    "depressed",
+    "spool",
+    "stealth",
+    "panic",
+    "intimidate",
+    "brace",
+    "angry",
+    "normal_basic_idle",
+    "default",
+    "action",
+    "nervous",
+    "injured_left_leg"
+    "injured_general",
+    "injured_right_leg",
+    "directional_nervous"
+    "scared",
+    "very_drunk",
+    "default_brave",
+    "injured_left_arm",
+    "injured_right_arm",
+    "default_nervous",
+    "agitated",
+    "normal",
+    "chain_gang_legs",
+    "sad",
+    "cry",
+    "injured_torso",
+    "lost_man_normal",
+    "cautious",
+    "piss_pot_b",
+    "piss_pot_a",
+    "combat",
+    "rally_sad",
+    "intimidated_on_feet",
+    "intimidated_on_feet_reaction",
+    "shocked",
+    "searching_high_energy_indirect",
+    "searching_low_energy_indirect",
+    "cower_known",
+    "slightly drunk",
+    "chain_gang_catchup",
+    "chain_gang_normal",
+    "dehydrated_unarmed",
+    "bucking_high",
+    "carry_pitchfork",
+    "moderate_drunk",
+    "normal_town",
+    "incombat_low_intensity_longarm",
+    "incombat_zero_intensity",
+    "marston_cautious",
+    "snow"
+}
+--]]
+
+------------------------
+------------------------
+------------------------
+0x89F5E7ADECCCB49C
+So this is actually the new ped movement clipset native
+_0x923583741DC87BCE
+And I think this is ped weapon clipset
+PED::_0x923583741DC87BCE(&(iLocal_263[0]), "cowboy_f");
+PED::_0x89F5E7ADECCCB49C(&(iLocal_263[0]), "very_drunk");
+
+------------------------
+------------------------
+------------------------
 
