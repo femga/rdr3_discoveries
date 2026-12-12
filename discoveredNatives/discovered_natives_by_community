@@ -1,111 +1,3 @@
--- Here i will be posting all natives that were discovered by modding community, but by some reason, not added to the base by UnknowModder
--- and its clones (by Vespura, LMS etc). UnknownModder` requirements to commits are too high. I am very lazy person to WORK for my HOBBY;)
--- But dont want this natives were gone in discord archives. If someone will make commits to his base (or others), i appreciate it.
-
-------------------------
-------------------------
-------------------------
-0x923583741DC87BCE
-0x89F5E7ADECCCB49C
-these set a stance/walking style for peds
-in my testing, after using any of the "injured_" ones, I had to use arthur_healthy to remove them.
-
-typical usage in rockstar scripts
-Citizen.InvokeNative(0x923583741DC87BCE, PlayerPedId(), "default")
-Citizen.InvokeNative(0x89F5E7ADECCCB49C, PlayerPedId(), "dehydrated_unarmed")
-
---[[
-0x923583741DC87BCE = {
-    "default",
-    "gold_panner",
-    "lone_prisoner",
-    "lost_Man",
-    "rally",
-    "default_female",
-    "murfree",
-    "angry_female",
-    "primate",
-    "old_female",
-    "algie",
-    "waiter",
-    "lilly_millet",
-    "casual",
-    "john_marston",
-    "guard_lantern",
-    "free_slave_01",
-    "free_slave_02",
-    "war_veteran",
-    "arthur_healthy"
-}
-
-0x89F5E7ADECCCB49C = {
-    "depressed",
-    "spool",
-    "stealth",
-    "panic",
-    "intimidate",
-    "brace",
-    "angry",
-    "normal_basic_idle",
-    "default",
-    "action",
-    "nervous",
-    "injured_left_leg"
-    "injured_general",
-    "injured_right_leg",
-    "directional_nervous"
-    "scared",
-    "very_drunk",
-    "default_brave",
-    "injured_left_arm",
-    "injured_right_arm",
-    "default_nervous",
-    "agitated",
-    "normal",
-    "chain_gang_legs",
-    "sad",
-    "cry",
-    "injured_torso",
-    "lost_man_normal",
-    "cautious",
-    "piss_pot_b",
-    "piss_pot_a",
-    "combat",
-    "rally_sad",
-    "intimidated_on_feet",
-    "intimidated_on_feet_reaction",
-    "shocked",
-    "searching_high_energy_indirect",
-    "searching_low_energy_indirect",
-    "cower_known",
-    "slightly drunk",
-    "chain_gang_catchup",
-    "chain_gang_normal",
-    "dehydrated_unarmed",
-    "bucking_high",
-    "carry_pitchfork",
-    "moderate_drunk",
-    "normal_town",
-    "incombat_low_intensity_longarm",
-    "incombat_zero_intensity",
-    "marston_cautious",
-    "snow"
-}
---]]
-
-------------------------
-------------------------
-------------------------
-0x89F5E7ADECCCB49C
-So this is actually the new ped movement clipset native
-_0x923583741DC87BCE
-And I think this is ped weapon clipset
-PED::_0x923583741DC87BCE(&(iLocal_263[0]), "cowboy_f");
-PED::_0x89F5E7ADECCCB49C(&(iLocal_263[0]), "very_drunk");
-
-------------------------
-------------------------
-------------------------
 0x595478B3BBC3076D
 returns an int of the closest fish
 
@@ -162,63 +54,63 @@ var exp = Function.Call<int>((Hash)0x7D6F58F69DA92530, fireCoords.X + 10, fireCo
 Citizen.InvokeNative(0xD80FAF919A2E56EA, [vehicle], [component hash])
 hash list https://pastebin.com/v7TtqTgE
 
--1010941253,    Luggage
-    697798539,        Luggage
+-1010941253,    Luggage -- pg_re_odriscollwagon01x (0xC3BE42BB)
+    697798539,        Luggage -- pg_veh_germfam_wagon04x_01 (0x29978F8B)
     1642867136,        Luggage
-    -1504084621,    Boxes
+    -1504084621,    Boxes -- pg_re_checkpoint01x (0xA6597D73)
     -121035631,        ??? Can't move
-    1291266059,        Produce barrels
-    1014756160,        ???
-    582515068,        Luggage & barrels, side hung barrel
-    695546590,        Lanterns, not sure about which wagon
-    986026237,        Shine bottles & a box, works well with cart03
-    -195275427,        Cargo under seat
-    903797443,        Bunch of arrows stuck into shit, raided supplies, don't think it's meant for moving wagons
-    589459952,        Luggage & side hung barrel
-    1793592017,        LOTS OF MOONSHINE
-    -509228265,        Moonshine bottles
-    -581069256,        TONS OF MOONSHINE
-    -488847186,        Supply cargo
-    1044628870,        Supply cargo
-    -1577381472,    Logs for LOGWAGON
-    -447665150,        Box cargo
-    1242644044,        More Logs
-    -106866375,        Milk jugs
-    -1970994897,    TNT
-    -2039290623,    Ship cargo
-    -1938677009,    Ship cargo
-    -1272014121,    Cargo wiht side hung barrel
-    -1742109836,    Large cargo, boxes, barrels and canvases
-    1996806757,        Small luggage cargo
-    1306345203,        Luggage, perfect for UTILLIWAG
-    -81834080,        Same as above
-    -973836254,        Minimal cargo UTILLIWAG
-    -1021554967,    Planks
-    41200892,        More planks
-    -336173860,        Even more planks
-    -323839510,        Cotton(?) bails
-    -276407448,        Camp cargo
-    -1238570474,    Large camp cargo
-    -759553808,        Cargo for living out of wagon?
-    -906226543,        Large camp cargo
-    2121258366,        More camp cargo
-    1490711830,        Boxes
-    -1031124636,    Boxes marked CONFISCATED
-    1476777884,        Looks like this shit belong to a barn
-    1897620770,        More barn shit
-    -1891768214,    Explosives for UTILLIWAG
-    2031331786,        Produce
-    1259608942,        Moving cargo
-    -2103461291,    Protest posters (union)
+    1291266059,        Produce barrels -- pg_re_checkpoint02x_food (0x4CF7280B)
+    1014756160,        ??? -- pg_re_deadbodies01x_lights (0x3C7BF340)
+    582515068,        Luggage & barrels, side hung barrel -- pg_re_fleeingfamily01x (0x22B8797C)
+    695546590,        Lanterns, not sure about which wagon -- pg_teamster_chuckwagon000x_lightupgrade1 (0x297532DE)
+    986026237,        Shine bottles & a box, works well with cart03 -- pg_re_moonshinecampgroupcart01x (0x3AC590FD)
+    -195275427,        Cargo under seat -- pg_veh_cart06_2 (0xF45C555D)
+    903797443,        Bunch of arrows stuck into shit, raided supplies, don't think it's meant for moving wagons -- pg_re_savagewagon01x (0x35DEDAC3)
+    589459952,        Luggage & side hung barrel -- pg_re_weaponthreat01x (0x232271F0)
+    1793592017,        LOTS OF MOONSHINE -- pg_mission_brt1_tomansion01x (0x6AE80AD1)
+    -509228265,        Moonshine bottles -- pg_mission_brt1_jump01x (0xE1A5CB17)
+    -581069256,        TONS OF MOONSHINE -- pg_mission_brt2 (0xDD5D9638)
+    -488847186,        Supply cargo -- pg_mission_brt2_escape01x (0xE2DCC8AE)
+    1044628870,        Supply cargo -- pg_teamster_chuckwagon002x_gen (0x3E43C586)
+    -1577381472,    Logs for LOGWAGON -- pg_veh_logwagon2_1 (0xA1FB11A0)
+    -447665150,        Box cargo -- pg_mission_cornwall1_01x (0xE5512C02)
+    1242644044,        More Logs -- pg_veh_logwagon_1 (0x4A113E4C)
+    -106866375,        Milk jugs -- pg_delivery_dairy01x (0xF9A15939)
+    -1970994897,    TNT -- pg_mission_tntwagon01x (0x8A85012F)
+    -2039290623,    Ship cargo -- pg_veh_shipguama02_storm1x (0x8672E501)
+    -1938677009,    Ship cargo -- pg_veh_nbdguama_01x (0x8C7222EF)
+    -1272014121,    Cargo wiht side hung barrel -- pg_veh_chuckwagon000x_2 (0xB42E9AD7)
+    -1742109836,    Large cargo, boxes, barrels and canvases -- pg_ls_soldier2_01x (0x98298374)
+    1996806757,        Small luggage cargo -- pg_cs_marston101x (0x7704DA65)
+    1306345203,        Luggage, perfect for UTILLIWAG -- pg_mission_marston1_supplies01x (0x4DDD3EF3)
+    -81834080,        Same as above -- pg_mission_marston1_supplies02x (0xFB1F4FA0)
+    -973836254,        Minimal cargo UTILLIWAG -- pg_mission_marston2_postoffice01x (0xC5F47022)
+    -1021554967,    Planks -- pg_mission_marston7_lumber03x_doneloading (0xC31C4EE9)
+    41200892,        More planks -- pg_mission_marston7_lumber02x (0x0274ACFC)
+    -336173860,        Even more planks -- pg_mission_marston7_lumber01x (0xEBF664DC)
+    -323839510,        Cotton(?) bails -- pg_veh_wagon05x_cotton (0xECB299EA)
+    -276407448,        Camp cargo -- pg_mission_mud1_wagon02x (0xEF865B68)
+    -1238570474,    Large camp cargo -- pg_mission_mud1_wagon01x (0xB62CEA16)
+    -759553808,        Cargo for living out of wagon? -- pg_mission_mud1_wagon03x (0xD2BA20F0)
+    -906226543,        Large camp cargo -- pg_mis_mud1_wagon02x (0xC9FC1491)
+    2121258366,        More camp cargo -- pg_mission_mud1_jackwagon01x (0x7E6FD57E)
+    1490711830,        Boxes -- pg_mission_mud4_strauswag01x (0x58DA7516)
+    -1031124636,    Boxes marked CONFISCATED -- pg_mission_mud4_strauswag02x (0xC28A4964)
+    1476777884,        Looks like this shit belong to a barn -- pg_veh_horseboat_1 (0x5805D79C)
+    1897620770,        More barn shit -- pg_veh_horseboat_1_wreckage (0x711B6522)
+    -1891768214,    Explosives for UTILLIWAG -- pg_mission_native2_01x (0x8F3DE86A)
+    2031331786,        Produce -- pg_delivery_orange01x (0x7913A9CA)
+    1259608942,        Moving cargo -- pg_sp_marstonswagon02x (0x4B141B6E)
+    -2103461291,    Protest posters (union) -- pg_rc_beauandpene201x (0x829FBA55)
     -1174840184,    Bottles o' blood
-    100192451,        Army cargo
-    733112176,        Lanterns
-    -1818274469,    Boxes
-    174891252,        Boxes and bags
-    2053409431,        MP Moonshine cargo
-    1848755277,        General goods
-    -1311425568,    Hot coals?
-    -851220308        ??? Can't move
+    100192451,        Army cargo -- pg_rc_exconfederates1_01x (0x05F8D0C3)
+    733112176,        Lanterns -- pg_teamster_chuckwagon002x_lightupgrade3 (0x2BB26770)
+    -1818274469,    Boxes -- pg_rc_monroe1_01x (0x939F555B)
+    174891252,        Boxes and bags -- pg_rc_nativewagoncornwall01x (0x0A6CA0F4)
+    2053409431,        MP Moonshine cargo -- pg_rc_ridethelightning01x (0x7A648A97)
+    1848755277,        General goods -- pg_rc_saddiesupplies01x (0x6E31C44D)
+    -1311425568,    Hot coals? -- pg_veh_privatesteamer01x (0xB1D53BE0)
+    -851220308        ??? Can't move -- pg_mission_utp2_coachlockbox (0xCD4368AC)
 
 ------------------------
 ------------------------
@@ -293,6 +185,95 @@ end
 
 // 0xFD1BA1EEF7985BB8     By @Bossman
 float _GET_PED_FACE_FEATURE(Ped ped, int index);
+
+
+
+
+
+
+
+
+
+
+------------------------
+------------------------
+------------------------
+
+// 0x92DB0739813C5186    (By Maniac)
+TASK_MOUNT_ANIMAL(Ped ped, Ped mount, int timer, int position, float ped_speed, int mount_style, float unk1, float unk2)
+
+mount_styles enum {
+     normal = 1,
+     backfirst = 8,
+     warptohorse = 16,
+ }
+
+// timer: Timer in ms, if it reaches 0 it will auto warp the ped to the horse
+// position: -1: main seat on horse, 0: back of horse
+// ped_speed: How fast the ped will go
+// mount_style: changes the way the ped gets on the horse (1, 8, 131072, 73, 1025, 16, 64, 513)
+
+// Tried lots of variables for unk1 & unk2, nothing changed. All instances of this Method ended with 0, 0 from what I saw.
+
+------------------------
+------------------------
+------------------------
+
+0x304AE42E357B8C7E  (by Jonaskii)
+
+TASK_FOLLOW_TO_OFFSET_OF_ENTITY(Ped follower, Ped target, float offsetX, float offsetY, float offsetZ, float var1, float var2, float minDist, BOOL b1, BOOL b2, BOOL walkOnly, BOOL b3, BOOL b4)
+
+follower - The ped you want to follow somebody
+target - The ped you want the follow to follow
+offsetX,Y,Z - Offset from target the follower will stand
+minDist - Minimum distance the follower can be from the target (-1 for auto, 50f is max)
+walkOnly - if true the follower can only walk
+
+var1: found in scripts (-1, 1f, 1.2f, 2f, 2.5f )
+var2: found in scripts (-1, 1.0)
+Unsure what they both do, I cannot seem to find any difference when raising and lowering them. Maybe you need to have one of the Booleans active for them to take effect?
+
+------------------------
+------------------------
+------------------------
+
+0x316cdb5b6e8f4110 (by Anthony229)
+
+if you want to use the native to attach a horse in to a vehicle in MP
+N_0x316cdb5b6e8f4110(horse,veh)
+
+then when you create the ped(horse) put false in p6 (i think is "isNetwork")
+CreatePed(pedHash, x, y, z, 0.0, false, true, true, true)
+
+Third parameter in
+Citizen.InvokeNative(0x316cdb5b6e8f4110, horse, wagon, position)
+
+(position) is an int starting from 0, where you can choose, at what position the horse should be standing, if there are two and more horses can be attached.
+
+------------------------
+------------------------
+------------------------
+
+0xd4f5efb55769d272  (by Anthony229)
+Detach wheels from vehicle
+
+N_0xd4f5efb55769d272(veh,0) -- left wheel
+N_0xd4f5efb55769d272(veh,1) -- right wheel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ------------------------
 ------------------------
@@ -536,70 +517,7 @@ BOOL IS_MODEL_A_HORSE(int hash)
 0x30a768c30d385ec5    (by Anthony229)
 Citizen.InvokeNative(0x30a768c30d385ec5,ped) -- make the ped bleed and die after 2 seconds ¯\_(ツ)_/¯
 
-------------------------
-------------------------
-------------------------
 
-// 0x92DB0739813C5186    (By Maniac)
-TASK_MOUNT_ANIMAL(Ped ped, Ped mount, int timer, int position, float ped_speed, int mount_style, float unk1, float unk2)
-
-mount_styles enum {
-     normal = 1,
-     backfirst = 8,
-     warptohorse = 16,
- }
-
-// timer: Timer in ms, if it reaches 0 it will auto warp the ped to the horse
-// position: -1: main seat on horse, 0: back of horse
-// ped_speed: How fast the ped will go
-// mount_style: changes the way the ped gets on the horse (1, 8, 131072, 73, 1025, 16, 64, 513)
-
-// Tried lots of variables for unk1 & unk2, nothing changed. All instances of this Method ended with 0, 0 from what I saw.
-
-------------------------
-------------------------
-------------------------
-
-0x304AE42E357B8C7E  (by Jonaskii)
-
-TASK_FOLLOW_TO_OFFSET_OF_ENTITY(Ped follower, Ped target, float offsetX, float offsetY, float offsetZ, float var1, float var2, float minDist, BOOL b1, BOOL b2, BOOL walkOnly, BOOL b3, BOOL b4)
-
-follower - The ped you want to follow somebody
-target - The ped you want the follow to follow
-offsetX,Y,Z - Offset from target the follower will stand
-minDist - Minimum distance the follower can be from the target (-1 for auto, 50f is max)
-walkOnly - if true the follower can only walk
-
-var1: found in scripts (-1, 1f, 1.2f, 2f, 2.5f )
-var2: found in scripts (-1, 1.0)
-Unsure what they both do, I cannot seem to find any difference when raising and lowering them. Maybe you need to have one of the Booleans active for them to take effect?
-
-------------------------
-------------------------
-------------------------
-
-0x316cdb5b6e8f4110 (by Anthony229)
-
-if you want to use the native to attach a horse in to a vehicle in MP
-N_0x316cdb5b6e8f4110(horse,veh)
-
-then when you create the ped(horse) put false in p6 (i think is "isNetwork")
-CreatePed(pedHash, x, y, z, 0.0, false, true, true, true)
-
-Third parameter in
-Citizen.InvokeNative(0x316cdb5b6e8f4110, horse, wagon, position)
-
-(position) is an int starting from 0, where you can choose, at what position the horse should be standing, if there are two and more horses can be attached.
-
-------------------------
-------------------------
-------------------------
-
-0xd4f5efb55769d272  (by Anthony229)
-Detach wheels from vehicle
-
-N_0xd4f5efb55769d272(veh,0) -- left wheel
-N_0xd4f5efb55769d272(veh,1) -- right wheel
 
 ------------------------
 ------------------------
@@ -754,6 +672,36 @@ Citizen.InvokeNative(0xC412AA1C73111FE0,mount,itemHash,albedo,normal,0,param5)
 
 
 
+
+
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+
+// 0xF7424890E4A094C0
+ _GET_ENTITY_FROM_DOORHASH(doorhash,0)
+
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+    -------------------------------------------------------------------
+
+    // 0x66B2B83B94B22458
+_GET_ENTITY_FROM_MAP_OBJECT(map_object hash)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 -- Here i will be posting all natives that were discovered by me. UnknownModder`s requirements to commits to his base are too high. I am
 -- very lazy person to WORK for my HOBBY;) But dont want this natives were gone in discord archives. If someone will make commits
 -- to his base (or others by Vespura, LMS etc), i appreciate it.
@@ -879,19 +827,7 @@ Citizen.InvokeNative(0xFB4891BD7578CDC1 ,PlayerPedId(), 0x9925C067)  -- for exam
 
 //0x66B1CB778D911F49 _REMOVE_PED_WOUND_EFFECT(ped, 0.0)
 
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
 
-// 0xF7424890E4A094C0
- _GET_ENTITY_FROM_DOORHASH(doorhash,0)
-
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
-    -------------------------------------------------------------------
-
-    // 0x66B2B83B94B22458
-_GET_ENTITY_FROM_MAP_OBJECT(map_object hash)
 
     -------------------------------------------------------------------
     -------------------------------------------------------------------
@@ -900,4 +836,123 @@ _GET_ENTITY_FROM_MAP_OBJECT(map_object hash)
    //SET_PED_CONFIG_FLAG        Citizen.InvokeNative(0x1913FE4CBF41C463,created_object, 263, true); -- headshot immunity
 
 
+
+
+
+
+
+
+0x923583741DC87BCE
+0x89F5E7ADECCCB49C
+these set a stance/walking style for peds
+in my testing, after using any of the "injured_" ones, I had to use arthur_healthy to remove them.
+
+typical usage in rockstar scripts
+Citizen.InvokeNative(0x923583741DC87BCE, PlayerPedId(), "default")
+Citizen.InvokeNative(0x89F5E7ADECCCB49C, PlayerPedId(), "dehydrated_unarmed")
+
+--[[
+0x923583741DC87BCE = {
+    "default",
+    "gold_panner",
+    "lone_prisoner",
+    "lost_Man",
+    "rally",
+    "default_female",
+    "murfree",
+    "angry_female",
+    "primate",
+    "old_female",
+    "algie",
+    "waiter",
+    "lilly_millet",
+    "casual",
+    "john_marston",
+    "guard_lantern",
+    "free_slave_01",
+    "free_slave_02",
+    "war_veteran",
+    "arthur_healthy"
+}
+
+0x89F5E7ADECCCB49C = {
+    "depressed",
+    "spool",
+    "stealth",
+    "panic",
+    "intimidate",
+    "brace",
+    "angry",
+    "normal_basic_idle",
+    "default",
+    "action",
+    "nervous",
+    "injured_left_leg"
+    "injured_general",
+    "injured_right_leg",
+    "directional_nervous"
+    "scared",
+    "very_drunk",
+    "default_brave",
+    "injured_left_arm",
+    "injured_right_arm",
+    "default_nervous",
+    "agitated",
+    "normal",
+    "chain_gang_legs",
+    "sad",
+    "cry",
+    "injured_torso",
+    "lost_man_normal",
+    "cautious",
+    "piss_pot_b",
+    "piss_pot_a",
+    "combat",
+    "rally_sad",
+    "intimidated_on_feet",
+    "intimidated_on_feet_reaction",
+    "shocked",
+    "searching_high_energy_indirect",
+    "searching_low_energy_indirect",
+    "cower_known",
+    "slightly drunk",
+    "chain_gang_catchup",
+    "chain_gang_normal",
+    "dehydrated_unarmed",
+    "bucking_high",
+    "carry_pitchfork",
+    "moderate_drunk",
+    "normal_town",
+    "incombat_low_intensity_longarm",
+    "incombat_zero_intensity",
+    "marston_cautious",
+    "snow"
+}
+--]]
+
+------------------------
+------------------------
+------------------------
+0x89F5E7ADECCCB49C
+So this is actually the new ped movement clipset native
+_0x923583741DC87BCE
+And I think this is ped weapon clipset
+PED::_0x923583741DC87BCE(&(iLocal_263[0]), "cowboy_f");
+PED::_0x89F5E7ADECCCB49C(&(iLocal_263[0]), "very_drunk");
+
+------------------------
+------------------------
+------------------------
+
+
+
+
+
+_ADD_WEATHER_TYPE_INTO_RANDOM_WEATHER_CYCLE
+MISC::_0xD3F943B88F55376A(weatherTypeHash);
+allow this weather in random list
+
+_REMOVE_WEATHER_TYPE_FROM_RANDOM_WEATHER_CYCLE
+MISC::_0x2916B30DC6C41179(weatherTypeHash);
+prohibit this weather in random list
 
