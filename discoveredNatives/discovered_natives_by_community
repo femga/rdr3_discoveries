@@ -944,3 +944,15 @@ PED::_0x89F5E7ADECCCB49C(&(iLocal_263[0]), "very_drunk");
 ------------------------
 ------------------------
 
+
+
+
+
+_ADD_WEATHER_TYPE_INTO_RANDOM_WEATHER_CYCLE
+MISC::_0xD3F943B88F55376A(weatherTypeHash);
+allow this weather in random list
+
+_REMOVE_WEATHER_TYPE_FROM_RANDOM_WEATHER_CYCLE
+MISC::_0x2916B30DC6C41179(weatherTypeHash);
+prohibit this weather in random list
+
