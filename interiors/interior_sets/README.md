@@ -335,7 +335,7 @@ Interior id | Interior typehash | Interior typehashName | Interior set name
 14338 | -1183976406 | abe_farmhouse_int | ABE_WORKROOM
 14338 | -1183976406 | abe_farmhouse_int | clean_abe
 14338 | -1183976406 | abe_farmhouse_int | l_002efa71vb
-14338 | -1183976406 | abe_farmhouse_int | l_005ae1effe
+14338 | -1183976406 | abe_farmhouse_int | abe_mp_armoir
 14338 | -1183976406 | abe_farmhouse_int | p_lamphanging04x
 14338 | -1183976406 | abe_farmhouse_int | p_washbasinset01x
 14338 | -1183976406 | abe_farmhouse_int | ransacked_abe
@@ -432,7 +432,7 @@ Interior id | Interior typehash | Interior typehashName | Interior set name
 22018 | -1893439765 | cat_house_01_int | cat_house_whiskey
 23042 | -2077231866 | arm_sheriff_int | arm_sheriff_int_abandoned
 23042 | -2077231866 | arm_sheriff_int | arm_sheriff_int_normal_mp
-23042 | -2077231866 | arm_sheriff_int | l_0000cc70lj
+23042 | -2077231866 | arm_sheriff_int | arm_sheriff_int_normal
 23554 | -1385690961 | shack_lt_int | lt_corpsenecklace
 23554 | -1385690961 | shack_lt_int | lt_int_occupied
 23554 | -1385690961 | shack_lt_int | lt_int_squatters
@@ -554,7 +554,7 @@ Interior id | Interior typehash | Interior typehashName | Interior set name
 38146 | 1789596391 | l_07_cave_int | mp_tre_int_eastwatsons01
 38402 | -578836113 | new_shady_shop_int | new_shadyshop_cheatcode01
 39682 | -1759714232 | new_pie_tunnel_int | l_00273181op
-39938 | 666254892 | pro_worker_house_int | l_0085992ajt
+39938 | 666254892 | pro_worker_house_int | pro_worker_tabledressing
 39938 | 666254892 | pro_worker_house_int | pro_int_shaving
 39938 | 666254892 | pro_worker_house_int | pro_worker_bedmade
 39938 | 666254892 | pro_worker_house_int | pro_worker_bedunmade
@@ -566,7 +566,7 @@ Interior id | Interior typehash | Interior typehashName | Interior set name
 40194 | 997531175 | rho_sheriff_int | rho_sheriff_int_JBO1_02
 40450 | -926611940 | dis_grz_preskull_int | dis_grz_preskull_cheat01
 40706 | 1996001058 | com_muleshed_int | com_muleshed_int_ladder_broken
-40706 | 1996001058 | com_muleshed_int | l_00c4586fzn
+40706 | 1996001058 | com_muleshed_int | com_muleshed_int_ladder
 40962 | -49123512 | tan_house_int | tan_evelyn_2
 40962 | -49123512 | tan_house_int | tan_evelyn_3_4
 40962 | -49123512 | tan_house_int | tan_evelyn_5
@@ -903,7 +903,7 @@ Interior id | Interior typehash | Interior typehashName | Interior set name
 73730 | 933851390 | shack_sk2_int | stranger_cryptic_lives
 74241 | -109235898 | mp001_mp_charcreate_int | mp_char_female_mirror
 74241 | -109235898 | mp001_mp_charcreate_int | mp_char_male_mirror
-77313 | 855142338 | mp006_moonshine01_int | l_007be336qs
+77313 | 855142338 | mp006_moonshine01_int | mp006_mshine_theme_naturalist
 77313 | 855142338 | mp006_moonshine01_int | mp006_mshine_band1
 77313 | 855142338 | mp006_moonshine01_int | mp006_mshine_band1b
 77313 | 855142338 | mp006_moonshine01_int | mp006_mshine_band1c

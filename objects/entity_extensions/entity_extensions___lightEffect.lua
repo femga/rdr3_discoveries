@@ -30,19 +30,19 @@ local entity_extensions__lightEffect = {
 	},
 
 	["mp005_p_mp_candlegroup03x"] = {
-		"l_0096b559ca",		-- fake hashname for entity extension hash 0xC83E0983
+		"p_mp_candlegroup03x",
 	},
 
 	["mp005_p_mp_candlegroup05x"] = {
-		"l_0064ace1vm",		-- fake hashname for entity extension hash 0xCF2819B7
+		"p_mp_candlegroup05x",
 	},
 
 	["mp005_p_mp_moundbase3x"] = {
-		"l_002f0663yn",		-- fake hashname for entity extension hash 0x387FB587
+		"p_mp_moundbase3x",
 	},
 
 	["mp005_p_mp_moundbase9x"] = {
-		"l_005b0a3cvd",		-- fake hashname for entity extension hash 0x102B0BCF
+		"p_mp_moundbase9x",
 	},
 
 	["new_tailor_fittin_wall_hdref"] = {
@@ -721,8 +721,8 @@ local entity_extensions__lightEffect = {
 		"ann_coalchutes_supports",
 	},
 
-	["l_0172dcefbt"] = {	-- fake hashname for entity model name hash 0x96769FAE
-		"l_0172dcefbt",     -- fake hashname for entity extension hash 0x96769FAE
+	["cal_tabacco_01_lod"] = {
+		"cal_tabacco_01_lod",
 	},
 
 	["bra_cornmill_lightboxmain"] = {
@@ -1002,7 +1002,7 @@ local entity_extensions__lightEffect = {
 	},
 
 	["mp004_p_torchposttall01x"] = {
-		"l_00bcdd3bqp",     -- fake hashname for entity extension hash 0xC5F4663F
+		"p_torchposttall01x",
 	},
 
 	["tum_barn_lightbox"] = {
@@ -1726,11 +1726,11 @@ local entity_extensions__lightEffect = {
 	},
 
 	["mp001_mp_charcreate_lightsholder"] = {
-		"l_0057aa86gh",     -- fake hashname for entity extension hash 0xB7A2D817
+		"mp_charcreate_lightsholder",
 	},
 
 	["mp001_mp_charcreate_lightsholder02"] = {
-		"l_003533bcbj",     -- fake hashname for entity extension hash 0xA6610A99
+		"mp_charcreate_lightsholder02",
 	},
 
 	["pro_workshop_lightbox"] = {

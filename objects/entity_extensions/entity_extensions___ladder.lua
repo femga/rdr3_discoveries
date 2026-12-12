@@ -730,14 +730,14 @@ local entity_extensions__ladder = {
 	["mp001_p_fort_modular_05"] = {
 
 		{
-			extension_name = "l_009fc196ko",		-- fake hashname for entity extension hash 0x1A6657F2
+			extension_name = "p_fort_modular_05",
 			offsetPosition = {x="-2.61074800", y="-1.97259500", z="2.47639400",},
 			materialType = "METAL_SOLID_LADDER",
 			template = "default",
 		},
 
 		{
-			extension_name = "l_009fc196ko",		-- fake hashname for entity extension hash 0x1A6657F2
+			extension_name = "p_fort_modular_05",
 			offsetPosition = {x="2.60232500", y="1.31213400", z="2.47639400",},
 			materialType = "METAL_SOLID_LADDER",
 			template = "default",
@@ -2091,14 +2091,14 @@ local entity_extensions__ladder = {
 	["mp001_mp_scm_amb_horseboat"] = {
 
 		{
-			extension_name = "l_001b3f90cq",		-- fake hashname for entity extension hash 0x7B1E8374
+			extension_name = "mp_scm_amb_horseboat",
 			offsetPosition = {x="-1.72631800", y="4.79101600", z="3.23591600",},
 			materialType = "METAL_SOLID_LADDER",
 			template = "default",
 		},
 
 		{
-			extension_name = "l_001b3f90cq",		-- fake hashname for entity extension hash 0x7B1E8374
+			extension_name = "mp_scm_amb_horseboat",
 			offsetPosition = {x="-1.72619600", y="-10.40637000", z="3.23592400",},
 			materialType = "METAL_SOLID_LADDER",
 			template = "default",
