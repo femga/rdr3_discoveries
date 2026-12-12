@@ -9,6 +9,10 @@ local animpostfx = {
 	"1P_GlassesDark",
 	"1P_HatDark",
 	"1P_MaskDark",
+	"BlackFadeOut_01Sec",
+	"BlackFadeOut_02Sec",
+	"BlackFadeOut_03Sec",
+	"BlackFadeOut_04Sec",
 	"BlackFadeOut_Sick",
 	"CameraTakePicture",
 	"CameraTakePictureAdv",
@@ -438,7 +442,6 @@ local animpostfx = {
 	"l_0064ab49vk",			-- fake hashname for animpostfx hash 0x93686084
 	"l_00167798of",			-- fake hashname for animpostfx hash 0xED5EDDCD
 	"l_007da16dgf",			-- fake hashname for animpostfx hash 0xB9780019
-	"l_005da236zb",			-- fake hashname for animpostfx hash 0xFDBD6D60
 	"l_003c8d4fmv",			-- fake hashname for animpostfx hash 0x035ADCF0
 	"l_0052eeb5qe",			-- fake hashname for animpostfx hash 0xCA760C0F
 	"l_001944a9sa",			-- fake hashname for animpostfx hash 0xF9526F20
@@ -473,13 +476,10 @@ local animpostfx = {
 	"l_00435c7bbu",			-- fake hashname for animpostfx hash 0x90C56746
 	"l_015e94c4ok",			-- fake hashname for animpostfx hash 0x2DA24F2D
 	"l_003b75afhe",			-- fake hashname for animpostfx hash 0xAF80803D
-	"l_00e9f1e3et",			-- fake hashname for animpostfx hash 0xAE46FB30
 	"l_003d2690lo",			-- fake hashname for animpostfx hash 0xA3148DB8
 	"l_02a07dfcuh",			-- fake hashname for animpostfx hash 0x432C68ED
 	"l_00ca802euq",			-- fake hashname for animpostfx hash 0x13F25B38
 	"l_002e6e7amu",			-- fake hashname for animpostfx hash 0x3632435E
-	"l_016077ecfa",			-- fake hashname for animpostfx hash 0xFC1BDDE9
-	"l_0084e3fdpv",			-- fake hashname for animpostfx hash 0x72CABE38
 	"l_00bc1659ly",			-- fake hashname for animpostfx hash 0x587F0F3E
 	"l_00c61769ar",			-- fake hashname for animpostfx hash 0x708472EB
 	"l_00e81774pg",			-- fake hashname for animpostfx hash 0x4B6A5B23
