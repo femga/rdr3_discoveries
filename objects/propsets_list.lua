@@ -5319,23 +5319,23 @@ local propset_names = {
 
        "pg_mp007_naturalist_camp01x",
           -- CONTAINS OBJECTS:
-              -- 0xCE048389
-              -- 0x74911793
-              -- 0x08B83C47
-              -- 0x08B83C47
-              -- 0x08B83C47
-              -- 0xA8270D70
-              -- 0x8B27378A
+              -- 0xCE048389    -- mp007_p_nat_table46x
+              -- 0x74911793    -- mp007_p_bed_nat01x
+              -- 0x08B83C47    -- mp007_p_nat_chairfolding02x
+              -- 0x08B83C47    -- mp007_p_nat_chairfolding02x
+              -- 0x08B83C47    -- mp007_p_nat_chairfolding02x
+              -- 0xA8270D70    -- mp007_p_table_nat01x
+              -- 0x8B27378A    -- mp007_p_nat_cupboard04x
               -- 0x849A2221    -- p_trap01x
               -- 0xE84672E8    -- p_teatraycombo01x
               -- 0x617D9726    -- p_kerosenetablelamp01x
-              -- 0xE07ACC6F
+              -- 0xE07ACC6F    -- mp007_p_nat_lamp30x
               -- 0xFEF3E686    -- p_sidetable13x
               -- 0xE5EC607D    -- p_sketchbook02x
               -- 0x3067BE45    -- p_doc_botset15x
-              -- 0xBDBD1325
+              -- 0xBDBD1325    -- mp007_p_nat_oldscale01x
               -- 0xD9955618    -- p_ledgerset01x
-              -- 0x28DE519C
+              -- 0x28DE519C    -- mp007_p_nat_books01x
               -- 0xD1E397E9    -- p_barrelgroup01x
               -- 0x68EFE70D    -- p_paperdrafting01b
               -- 0x3D4D3B15    -- p_paper03x
@@ -5343,26 +5343,26 @@ local propset_names = {
               -- 0xAB3169AB    -- p_inkwell06x
               -- 0x3A75AAE1    -- p_belljarplant01x
               -- 0xF057D7CD    -- p_magnifyingglass01x
-              -- 0x76B027B1
-              -- 0x9AEEEBDA
-              -- 0x34E8220E
-              -- 0x878645E9
-              -- 0x2B110F40
-              -- 0xC426440C
+              -- 0x76B027B1    -- mp007_p_nat_pictureframe02x
+              -- 0x9AEEEBDA    -- mp007_p_nat_pictureframe06x
+              -- 0x34E8220E    -- mp007_p_nat_pictureframe04x
+              -- 0x878645E9    -- mp007_p_nat_pictureframe07x
+              -- 0x2B110F40    -- mp007_p_nat_pictureframe05x
+              -- 0xC426440C    -- mp007_p_nat_pictureframe03x
               -- 0x3D12DC48    -- p_mortar_01
               -- 0xD5326DE3    -- p_pestle_01
               -- 0x47EAE229    -- p_merchbox01x
               -- 0x47EAE229    -- p_merchbox01x
               -- 0x3AD08638    -- p_ambpack02x
-              -- 0x1A8072B3
+              -- 0x1A8072B3    -- mp007_p_nat_pictureframe01x
               -- 0xAEC3ABEF    -- p_herbsdry02x
               -- 0xAEC3ABEF    -- p_herbsdry02x
               -- 0xCACBD933    -- p_chuckwagonbreak01x
-              -- 0x32295882
-              -- 0xE41F129F
+              -- 0x32295882    -- mp007_p_mp_naturalist_chest01x
+              -- 0xE41F129F    -- mp007_p_naturalist_birdcage01x
               -- 0x8DB4B2F6    -- p_trap02x
-              -- 0x86C881AE
-              -- 0x9D97B2E8
+              -- 0x86C881AE    -- mp007_p_nat_fancycage02x
+              -- 0x9D97B2E8    -- mp007_p_nat_fancycage01x
               -- 0xF09E876B    -- p_file01x
               -- 0x4B1752D1    -- p_bag_leather_doctor
               -- 0xBD64E8F9    -- p_jarspecimen01x
@@ -5373,91 +5373,91 @@ local propset_names = {
               -- 0x130132B7    -- p_hammer02x
               -- 0xC9A79447    -- p_cratetools01x
               -- 0x090EB67C    -- p_brush01x
-              -- 0x2D30C6B4
-              -- 0x90D1DD22
+              -- 0x2D30C6B4    -- mp007_p_mp_jarspecimen03x
+              -- 0x90D1DD22    -- mp007_p_nat_dustpan01x
               -- 0xF0D636DA    -- p_cauldron02x
-              -- 0x68E4D566
-              -- 0x45CFF9DF
-              -- 0x9BECEEB2
+              -- 0x68E4D566    -- mp007_p_nat_box01x
+              -- 0x45CFF9DF    -- mp007_p_nat_fancyplate01x
+              -- 0x9BECEEB2    -- mp007_p_nat_fancycup01x
               -- 0xBD64E8F9    -- p_jarspecimen01x
-              -- 0x4F478441
-              -- 0x794F6270
-              -- 0x1E044BF4
-              -- 0xD92D31DE
-              -- 0x2FB743DD
+              -- 0x4F478441    -- mp007_p_mp_jarspecimen05x
+              -- 0x794F6270    -- mp007_p_mp_jarspecimen06x
+              -- 0x1E044BF4    -- mp007_p_mp_nat_deskshelf01x
+              -- 0xD92D31DE    -- mp007_p_mp_nat_filecabinet01x
+              -- 0x2FB743DD    -- mp007_p_mp_jarspecimen04x
               -- 0x5B92AF8D    -- p_microscopecase01x
               -- 0xAEC831FB    -- p_package09
-              -- 0x46B41DC1
+              -- 0x46B41DC1    -- mp007_p_mp_naturalist_table01x
               -- 0x74E151B3    -- p_candlelamp01x
-              -- 0x73647BCD
-              -- 0x1A1BFF8A
-              -- 0x8A485B4D
-              -- 0x8A485B4D
-              -- 0xB4FDFABE
-              -- 0xB4FDFABE
-              -- 0xB3BD7401
-              -- 0xB3BD7401
+              -- 0x73647BCD    -- mp007_p_nat_microscopeslides01x
+              -- 0x1A1BFF8A    -- mp007_p_nat_flwr_stack01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0xB4FDFABE    -- mp007_p_nat_flwr_petunia01x
+              -- 0xB4FDFABE    -- mp007_p_nat_flwr_petunia01x
+              -- 0xB3BD7401    -- mp007_p_nat_flwr_poppy01x
+              -- 0xB3BD7401    -- mp007_p_nat_flwr_poppy01x
               -- 0xAEC831FB    -- p_package09
-              -- 0x8A485B4D
-              -- 0x8A485B4D
-              -- 0x8A485B4D
-              -- 0x8A485B4D
-              -- 0x53ADE046
-              -- 0xF488E990
-              -- 0xFE1AA9F2
-              -- 0xE006C4EB
-              -- 0x96BCC8F5
-              -- 0x037EDE82
-              -- 0x8A485B4D
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x53ADE046    -- mp007_p_nat_bottles01x
+              -- 0xF488E990    -- mp007_p_mp_tonicbox01x
+              -- 0xFE1AA9F2    -- mp007_p_nat_walkboard01x
+              -- 0xE006C4EB    -- mp007_p_nat_trapcloth01x
+              -- 0x96BCC8F5    -- mp007_p_nat_carpets01x
+              -- 0x037EDE82    -- mp007_p_nat_tent_awning03x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
               -- 0xEB3A280B    -- p_herbsdry01x
               -- 0x8F93FCE8    -- p_basket06bx
-              -- 0x2E32086C
-              -- 0x32158CE7
+              -- 0x2E32086C    -- mp007_p_nat_plate_02x
+              -- 0x32158CE7    -- mp007_p_nat_plate_01x
               -- 0x76B9CEC6    -- p_ambforage02x
               -- 0x8F93FCE8    -- p_basket06bx
-              -- 0x8A485B4D
-              -- 0x8A485B4D
-              -- 0x4C127A95
-              -- 0xDAA1B6D9
-              -- 0xDAA1B6D9
-              -- 0x4C127A95
-              -- 0x79DA54A0
-              -- 0x79DA54A0
-              -- 0xA0849D89
-              -- 0xB53E2F72
-              -- 0xB53E2F72
-              -- 0x16035FF9
-              -- 0x16035FF9
-              -- 0x16035FF9
-              -- 0xB53E2F72
-              -- 0xED157943
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x4C127A95    -- mp007_p_nat_basket_shrooms01x
+              -- 0xDAA1B6D9    -- mp007_p_nat_shrooms01x
+              -- 0xDAA1B6D9    -- mp007_p_nat_shrooms01x
+              -- 0x4C127A95    -- mp007_p_nat_basket_shrooms01x
+              -- 0x79DA54A0    -- mp007_p_nat_bushleaf01x
+              -- 0x79DA54A0    -- mp007_p_nat_bushleaf01x
+              -- 0xA0849D89    -- mp007_p_nat_pine01x
+              -- 0xB53E2F72    -- mp007_p_nat_ivy01x
+              -- 0xB53E2F72    -- mp007_p_nat_ivy01x
+              -- 0x16035FF9    -- mp007_p_nat_palm01x
+              -- 0x16035FF9    -- mp007_p_nat_palm01x
+              -- 0x16035FF9    -- mp007_p_nat_palm01x
+              -- 0xB53E2F72    -- mp007_p_nat_ivy01x
+              -- 0xED157943    -- mp007_p_mp_microscope01x
               -- 0xE1FB46EC    -- p_mortarpestle02x
-              -- 0x9E70BFD3
+              -- 0x9E70BFD3    -- mp007_p_tentharriet01x
               -- 0x350AAB66    -- p_pot_plant_05a
               -- 0x3B887390    -- p_pot_flowerarng10x
               -- 0x8CE060F5    -- p_pot_flowerarng09bx
               -- 0x3B887390    -- p_pot_flowerarng10x
               -- 0xB59EC339    -- p_pot_flowerarng17x
-              -- 0xE41F129F
+              -- 0xE41F129F    -- mp007_p_naturalist_birdcage01x
               -- 0xD08DA708    -- p_bottlecrate02x
               -- 0x19C6D2FD    -- p_debrispile05x
               -- 0x7C319425    -- p_debrispile04x
               -- 0xF2E5ABA3    -- p_crate04x
-              -- 0x76B027B1
-              -- 0x76B027B1
-              -- 0x76B027B1
-              -- 0xC426440C
-              -- 0x2B110F40
-              -- 0x9AEEEBDA
-              -- 0x2D30C6B4
-              -- 0xB53E2F72
-              -- 0x8A485B4D
-              -- 0x8A485B4D
-              -- 0x9C2F374D
+              -- 0x76B027B1    -- mp007_p_nat_pictureframe02x
+              -- 0x76B027B1    -- mp007_p_nat_pictureframe02x
+              -- 0x76B027B1    -- mp007_p_nat_pictureframe02x
+              -- 0xC426440C    -- mp007_p_nat_pictureframe03x
+              -- 0x2B110F40    -- mp007_p_nat_pictureframe05x
+              -- 0x9AEEEBDA    -- mp007_p_nat_pictureframe06x
+              -- 0x2D30C6B4    -- mp007_p_mp_jarspecimen03x
+              -- 0xB53E2F72    -- mp007_p_nat_ivy01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x8A485B4D    -- mp007_p_nat_flw_lupins01x
+              -- 0x9C2F374D    -- mp007_p_mp_jarspecimen_group01x
               -- 0x631680F0    -- mp006_p_mp006_cratecover07x
               -- 0x37E13F7D    -- p_journal01x
-              -- 0x71090A26
-              -- 0xD366689D
+              -- 0x71090A26    -- mp007_p_nat_ropehangin01x
+              -- 0xD366689D    -- mp007_p_nat_awning04x
 
        "pg_mp_abandonfugitive01x",
           -- CONTAINS OBJECTS:
