@@ -358,8 +358,8 @@ local animpostfx = {
 	-- fake hashnames for unknown animpostfx hashes, but they work as well
 
 	"l_0031b5e0ie",			-- fake hashname for animpostfx hash 0x99BC067A
-	"blackout01", -- 0x9AFCA251
-	"killcamout", -- 0x007A1D91
+	"Blackout01", -- 0x9AFCA251
+	"KillCamOut", -- 0x007A1D91
 	"l_00074543df",			-- fake hashname for animpostfx hash 0x7C67F9D4
 	"l_00063d86eg",			-- fake hashname for animpostfx hash 0x0F2ABAD6
 	"l_007750b0qk",			-- fake hashname for animpostfx hash 0xEA7E27D3
@@ -381,7 +381,7 @@ local animpostfx = {
 	"l_0038e224ca",			-- fake hashname for animpostfx hash 0xA395E21B
 	"l_0038e224cb",			-- fake hashname for animpostfx hash 0x75180520
 	"l_006ee5c2ae",			-- fake hashname for animpostfx hash 0x29398035
-	"eagleeyetrail", -- 0x79244C29
+	"EagleEyeTrail", -- 0x79244C29
 	"l_002c3a6fdh",			-- fake hashname for animpostfx hash 0xC604C46D
 	"l_006718c9mj",			-- fake hashname for animpostfx hash 0xBF5822F3
 	"l_007f1ffdvp",			-- fake hashname for animpostfx hash 0xB0E6A811
@@ -394,9 +394,9 @@ local animpostfx = {
 	"l_00029adfjs",			-- fake hashname for animpostfx hash 0x6017A122
 	"l_0259bacboi",			-- fake hashname for animpostfx hash 0xDAA5C101
 	"l_00a24a3fla",			-- fake hashname for animpostfx hash 0xB4667D1B
-	"pedknockout", -- 0x93686084
+	"PedKnockout", -- 0x93686084
 	"l_001b0d80me",			-- fake hashname for animpostfx hash 0x46816BF1
-	"eagleeyeempty", -- 0x30940FD1
+	"EagleEyeEmpty", -- 0x30940FD1
 	"l_00167798of",			-- fake hashname for animpostfx hash 0xED5EDDCD
 	"l_007da16dgf",			-- fake hashname for animpostfx hash 0xB9780019
 	"l_005da236zb",			-- fake hashname for animpostfx hash 0xFDBD6D60
@@ -426,8 +426,8 @@ local animpostfx = {
 	"l_0064a093bi",			-- fake hashname for animpostfx hash 0x2C6D2EF9
 	"l_001cf6f3jy",			-- fake hashname for animpostfx hash 0x45B89295
 	"l_0026b817ml",			-- fake hashname for animpostfx hash 0x32FF82A8
-	"cheatplatinum01", -- 0xB58DC917
-	"cheatfilm01", -- 0xC1ABC141
+	"CheatPlatinum01", -- 0xB58DC917
+	"CheatFilm01", -- 0xC1ABC141
 	"l_00cbc8c6ee",			-- fake hashname for animpostfx hash 0x405609BF
 	"l_0034b485un",			-- fake hashname for animpostfx hash 0xBBD109DF
 	"l_0034b485uo",			-- fake hashname for animpostfx hash 0x1200B641
@@ -449,8 +449,8 @@ local animpostfx = {
 	"l_00bc1659ly",			-- fake hashname for animpostfx hash 0x587F0F3E
 	"l_00c61769ar",			-- fake hashname for animpostfx hash 0x708472EB
 	"l_00e81774pg",			-- fake hashname for animpostfx hash 0x4B6A5B23
-	"odr3_ext01", -- 0xDC5FFF24
-	"odr3_ext02", -- 0x5973794D
+	"ODR3_Ext01", -- 0xDC5FFF24
+	"ODR3_Ext02", -- 0x5973794D
 	"l_0010742crm",			-- fake hashname for animpostfx hash 0x23F543BA
 	"l_00bcdc3esw",			-- fake hashname for animpostfx hash 0xFB924DE7
 	"l_000d676ebf",			-- fake hashname for animpostfx hash 0xAD1345E5
@@ -458,7 +458,7 @@ local animpostfx = {
 	"l_006d48b6ph",			-- fake hashname for animpostfx hash 0xEA822F5A
 	"l_006e9c48mw",			-- fake hashname for animpostfx hash 0x9A26CB99
 	"l_001a2fddln",			-- fake hashname for animpostfx hash 0x0280B3A8
-	"1p_bandanalow", -- 0x4B979F4C
+	"1P_BandanaLow", -- 0x4B979F4C
 	"l_002e3896nw",			-- fake hashname for animpostfx hash 0x4A3F8C4C
 	"l_0024e3b2wi",			-- fake hashname for animpostfx hash 0xE03D361E
 	"l_00250aa8zq",			-- fake hashname for animpostfx hash 0xC3BA9EBA
@@ -476,35 +476,35 @@ local animpostfx = {
 	"l_00584ddfsy",			-- fake hashname for animpostfx hash 0xB1750D32
 	"l_00da0482sw",			-- fake hashname for animpostfx hash 0x3762F224
 	"l_001b9a5fti",			-- fake hashname for animpostfx hash 0x6321D4CB
-	"mp_trans_scenetophoto01", -- 0x4152B776
-	"mp_trans_phototoscene01", -- 0x0A43AD97
+	"MP_Trans_SceneToPhoto01", -- 0x4152B776
+	"MP_Trans_PhotoToScene01", -- 0x0A43AD97
 	"l_003d94afli",			-- fake hashname for animpostfx hash 0xD86E9AD7
 	"l_001bfa4fss",			-- fake hashname for animpostfx hash 0x17188D2B
 	"l_000af25btf",			-- fake hashname for animpostfx hash 0x75FC6062
 	"l_0041e621oh",			-- fake hashname for animpostfx hash 0x7371DD69
 	"l_0059c974yq",			-- fake hashname for animpostfx hash 0x3C7AFED1
-	"mp_charactercreatorphoto01", -- 0xCF5D33C1
+	"MP_CharacterCreatorPhoto01", -- 0xCF5D33C1
 	"l_001ac65epo",			-- fake hashname for animpostfx hash 0x38503414
 	"l_001ac65epp",			-- fake hashname for animpostfx hash 0x15E0EF36
 	"l_001ac65epq",			-- fake hashname for animpostfx hash 0xE05B842C
 	"l_001ac65epr",			-- fake hashname for animpostfx hash 0xF23627E1
-	"mp_charactercreatorphoto02", -- 0xBF6393CE
-	"mp_charactercreatorphoto03", -- 0xDBAACC5C
-	"mp_charactercreatorphoto04", -- 0x89C3A88F
-	"mp_trans_phototoscene02", -- 0x9C82D213
-	"mp_trans_phototoscene03", -- 0xAEC0768E
-	"mp_trans_phototoscene04", -- 0x3DE714DD
-	"mp_trans_scenetophoto02", -- 0x8F76D3C1
-	"mp_trans_scenetophoto03", -- 0x6A6F89B3
-	"mp_trans_scenetophoto04", -- 0x77CEA471
+	"MP_CharacterCreatorPhoto02", -- 0xBF6393CE
+	"MP_CharacterCreatorPhoto03", -- 0xDBAACC5C
+	"MP_CharacterCreatorPhoto04", -- 0x89C3A88F
+	"MP_Trans_PhotoToScene02", -- 0x9C82D213
+	"MP_Trans_PhotoToScene03", -- 0xAEC0768E
+	"MP_Trans_PhotoToScene04", -- 0x3DE714DD
+	"MP_Trans_SceneToPhoto02", -- 0x8F76D3C1
+	"MP_Trans_SceneToPhoto03", -- 0x6A6F89B3
+	"MP_Trans_SceneToPhoto04", -- 0x77CEA471
 	"l_0116b1fawp",			-- fake hashname for animpostfx hash 0xFAB94639
 	"l_001969b0ij",			-- fake hashname for animpostfx hash 0x5D48929B
 	"l_00220bd1pw",			-- fake hashname for animpostfx hash 0x87D66614
 	"l_0026a09djq",			-- fake hashname for animpostfx hash 0x7E924DC8
-	"mp_trans_winlose01", -- 0x8DAC149F
-	"mp_trans_winlose02", -- 0xC0097959
-	"mp_trans_winlose03", -- 0xB22EDDA4
-	"mp_trans_winlose04", -- 0xC1367BAF
+	"MP_Trans_WinLose01", -- 0x8DAC149F
+	"MP_Trans_WinLose02", -- 0xC0097959
+	"MP_Trans_WinLose03", -- 0xB22EDDA4
+	"MP_Trans_WinLose04", -- 0xC1367BAF
 	"l_006952c8yn",			-- fake hashname for animpostfx hash 0x8E7CBCE6
 	"l_0080d998kc",			-- fake hashname for animpostfx hash 0xAD5DE50A
 	"l_005397f9yt",			-- fake hashname for animpostfx hash 0xB9C18AF7
